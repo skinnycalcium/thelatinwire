@@ -1,11 +1,12 @@
 {
-  "at": 1795888780426,
+  "at": 1795908977964,
   "held": [
     {
       "section": "politics",
       "outlets": [
         "WBKB11.com",
-        "nwitimes.com",
+        "Casper Star-Tribune",
+        "Lincoln Journal Star",
         "Tulsa World"
       ],
       "lines": [
@@ -14,33 +15,130 @@
       "titles": [
         "The next Congress will look more like America than ever before",
         "The next Congress will look more like America than ever before",
+        "The next Congress will look more like America than ever before",
         "The next Congress will look more like America than ever before"
       ],
       "links": [
         "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVHRLSFpTcl92aU5TWHlvU0VkMXNvcUUzbTlCODI3SlJrSXNRNVNDMWd3TXdPNEZpN3FIeFlxWm54MGR2cy12ZTRPWFZQcUtSYy1IY2dzM1M2YlZUX00yLVNqUkYydlpWY1UwX0xmclppS1Atd1pXa0xZMVpSNHRackNhRTVIanBhUmxsSUl3N0VwWk9nS3VNdmt0d01ZcVVfTllFSlNKaldZZGNfaWd4a0k3QXlDdVpKZFlxVzVIeVduZFA2cjBWSkJ1Qlg3M1NXMXdPR2dxNzBkNklzSUdzRXFKTTY2RFhKYUQtOTFtNk5mRGN4UUNKclY3VQ?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0I4b0gwS2k1NDBPRnFWWDEzNWh2c1FfSk84VkVLeXloM1dGNTdlZEJ2ZElJVVdabGIyNnNQTkNON3QwZXFkWkhBUXN3Y1M3OFZmRkhjZkhsYXRydzVQS0RxUUVrVVJ1aHN3RjAxaWgtR0dWM1dDd2RXd1JmSHNGTDdqaFJhQVAtWU1xYlllMklkMlBsWDdoWmNPT0N3TXJPbkowVDJkcWYxeWtZ?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkpLNV9pZlVnZlR6RU9uVW00emdJVXNaYldManZza3ZaVGV6SDdjdktZcm1lVzZHcDNic0JzN3ZDQ1BsOTBGWVhtbkZSZ2E0MWhONTU0UW5oOW5PQllMV3RQNHF1LXBrQUoyZFA4RUZHSi0xdGVuakFvWTdndTR3LXhhcV8waWFuTk5pcFRLU21JTmZDZUF5Q0FHM2lySkdwc0ZJWWdGcw?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHNDM2N0MFpBbzlBejVtbmFTZTNtSV85NWVOcy1ydld2cnR0blhFQkd3ZjJNUHFKeTVNUmxwaUhpUHU1cl9HWFRaSFlQTW03ZFE4QkFPeFROckttV2N2Q1N0MlRVVm5oSG1rUFpEYnNGa0IyclM5aUFENmg3cEdaYjB0VmM2RGFNU2QzcWRUa0ppMTNNT05CU3VyVW9RRTcwRlI3d0hrQk96RXlCUVpUcQ?oc=5",
         "https://news.google.com/rss/articles/CBMirwFBVV95cUxOXzRNU2g4UFlPNThkMERDN2ZGQUhEUVVpZTVLVjBSUHJPdmJBSEFPdVlQOFBvUjItNVRVQUpZT00yX3JHYnhBejRaVmFGRXhmeEdVNWd6RUZMOWJfMTB0NlFYUVIxSVp6SzAwMnVYb2kyN0RVdER0WDA5NDlRNVlkNnUyZFNXd2lFWVE3eGM1MHdjZG9SVTh2aUM2bVpfZzRyc3c5emZsYld6N2ZhVS1B?oc=5"
       ]
     },
     {
       "section": "politics",
       "outlets": [
-        "Euronews.com",
-        "Inquisitr",
-        "voz.us"
+        "AFP.com",
+        "Reuters",
+        "AP News"
+      ],
+      "lines": [
+        "wire"
+      ],
+      "titles": [
+        "UN rapporteur arrives in Mexico after being barred from Costa Rica",
+        "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
+        "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+        "UN rapporteur to leave for Mexico after halted at Costa Rica airport"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRFNzQkJJS2o1ZFNvb1JUa3E1ZF9SQmxoQVlrUFhpX0diYzRQa05iTk42bkF5SjNkYk9BT2hmS0pqSXFMVzNaeTJBNk1YUW9JN1FRQXN2UFM0UGxKaC1RdUtYWllrUFc1ZEVmZFJFcUlmMFlCRVhkY0VaYVp6bzVrX3YxX0h6SlRJ?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUIwQ1J2dkNNdWRFZjJjbU5LYmpxQzZ2Yi1YQzVLZ3ZGc0JsdG1fazZtajBIbUliZk91bUR4SmdlamIyLVJlZ3VZQ19KS1MwR004bXljWnJ0VVAybVhjbEdKUmJzXzBoYjFGV3QzVm83VmZERHJ4bDU3eWNxU2ctNm5wTDFwc29Z?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "news.sbs.co.kr",
+        "The Globe and Mail",
+        "The Motley Fool"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Mexico lodges formal complaint over US hotline for cartel tips",
-        "Mexico files formal complaint over DEA's Sinaloa cartel tip line",
-        "Mexico files a formal complaint with the US over DEA channels to report the Sinaloa Cartel"
+        "Jensen Huang Returns 11 Days After Resignation... First Explanation at Open Senate Hearing",
+        "What Nvidia Investors Should Watch During Jensen Huang's Senate Hearing",
+        "What Nvidia Investors Should Watch During Jensen Huang's Senate Hearing"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEZhZU5aQzhiVFJ3U2lmUnJsS2owQzBWWmtJQ3J6UUVFY0szMzkwQV81aHYwb1J5aWg4YWlBREtkVUFRQnM1T3FZZ3N6Ml9pek9GUUxBUHVCaElrMnliamJUX3lqdXNYak1pYTlqWXZXc3VHR1FZQzM3LVBhd1lnQ2hVQVB6UGk0SHNsaVJab19VQWF6S0ptZV90R1RYOVhYYXVvRkI5bC1kOHBla1lhVVI3YndtR3M?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jQ0Jpb3d0LURoZVlJdkRtYjlMNG5Vb3g1RlNZNG5mODhYMzZfX2lLMWJYa2NRd2ppQnZSWWZIQzlXOXZGcE9aZjBfRmpBS3k1c0RfQVZUTDJmS1Nib1g5dThGdENYX00?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNlhiTXNMWWxwaE9WaHNvTDBob3FlU0pNeExFYlNqc3kxU2I1Z2xzY1A3NnVYQzl6VVJoSE42RW1neEdGZ0d4ajJpcDBrOVdLSTlBVURSUTVlQTZTU1NWcENWYjRHM0RzdnJic3JrejZxZ0NLSGtJQUFKWG1Xa2lTcXZ2MGItT0pxaGlkSXdCSV9EMnMtUkNrTG9uTS1ZTWI2S2NWY2F3MFhYdmZoOFM0UXBqNmMxLWYyM1p3cTEyOVhDME9OZDcxQllmNTRBX2c?oc=5"
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yOFdpS2UzT25adjNvODRVRFNSY2kzczU5MmZQR1dXQmtaTVdVUC0zR3htWVlZUkpCa2ZrcmtNYVZGcUxrNFpPdUlLSTR2b0cyaHFvOW5PQUhwUk8ybG9oVUh5YUIyVklwVUlvS3dR?oc=5",
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOTRrVjVVdFNJbWJTbTFnaFB2bzFYQlVqR1k5MzFwMWZva0hTTVNsdDJzY2tJSEpYNC1ua1pQbXJZaWxXblVBQ0NBNjlNN3lyZUY3clpkMDFuX08tU2NDOGNpRWdFRlNBTERjOTdSaDBnU2trVDZfdEdCMmZYRzNJQVpZMno3c3NKYmZtaEdldHNwaWFmNkNsZlhIRFdJR0FZUm5KTjlVQk5nYmpXNEhyMEdmU29INHctZHk2bUZJZGVmTG84YWVBNm5CR3RTWV9NMGpiTlk3bnVpanljT2xub1Ewa2tsRkRxUDBoajln?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUF6aDY3MXp4WVlqV3NHNUhoV0FmQ1VNcHBrajRGN2xVal9XZlZERVFWaFRRd0x5ZlJSZ1NROWtTNUR1U2JqWFdOaXlick0tcWkzVmVIcE9hMVdiaTVhb1FuTXlycUljSTVGb2poNGVHTVAtYTFGcC1YaF9YeHEtZUJkZlZ0bVA2c0JpckQzT3c3SC1mTmRaM05VaXFGV2w4VTBwUUNUajN6bVZJY1JJSTRibW0?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "indianola-ia.com",
+        "NEWS10 ABC"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "UPDATE: Governor orders Dec. 15 special election for state Senate District 11",
+        "State Senate succession, Westchester special election after Andrea Stewart-Cousins’ death"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVUNaSXN2RTNiYkJIMkJkcFFNMVRLU2NUZW9MUG5aczNPakFQWDhQVzVGVU1TZDJuVFpVZFFiS1lqSmpsdkl2b1JmU1FkTGg0OG9jOFpnWTBOTzhaYmlYbG1obm4yMXBKMFdEWVVlYzdmZVZ2WHBHNnZLVVoyZVVaQ1VQc2xIeWx1OEU0SDcxRTNFS0t5VVdKZGlCek1vcXFyVFNTTmFscGpGSExSQmR3bXA1SGQwWUxmNWs2a3pyVkJ5MFRsZWR5ZjF1aWM2dFZEMlhycG41VGVoc2hocjdWNFhhbE9KVUo2Q2c4dVFTYWtLUXpMQmQ1dnZ3YnNPdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclNBakRLUWE3dUgzeWc0OXU3SmNRdFNjaTliZlhxSG54eVlZQTFiYUNVTnkybmtRcDN6MkZhdFhkbWZpZzhNekpULXJzX0JaTElTTWdUZkVldGc1MWgzLWhQTWFrOHpjYTJ2WlQxNnF3WTAxSjIybDNQSnZXOVVhakx30gGHAUFVX3lxTFBWS3RmQm9oWklFa0c5aGVtTklKMWd5Z1hnY21zUW9TZFN1a1dQSlU4ZWRtSE4yNmVULUZxM28yWTFFSGFhbWpDWndfQ1JXVGx0cS11b1FjcTVJeVpEa3ZBY3hOMkpkQU5EVlI4S3R0R3hoM001aXNnYUROX2hZVjgyYkhTNGlhbw?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "Edmonton Journal",
+        "AuroraToday.ca"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Lorne Gunter: Supreme Court of Canada ruling recognizes its own limits to power",
+        "LETTER: Supreme Court ruling leaves minority rights vulnerable across Canada"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQam1tQ21qYTZGRlZVMXBRNnFGb2o1dEZnM2V0aE1XX1FtT1R1X0RjS01WZzh4NWtHQ0lfRG9pTVhWaUpwUGJvY1c0blJDMWxUTHFXckdMM05tYk1idzJJTkI5M3VZQkNwUjJvZFZ3REVvR19ESW0yeTZ3N19VaGNBQVJtOFd2UWpXLXJCX1JBZkdjb1JXa0NRcVpidERWeXJDRFE2bTd6NTg?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaHpDdWh2Y2lRNFlhWWV5ZENvMC02cGxkVFphT3B2bUFMQnNKVjd5TEJMMl9mNEIwVzA2aGlISUdOVWdzaVJya2RSRUxnN2lFNzA4S3BJdHZDcDNXdUhtS3FUOFBNWmx1enVldE5zWGNLTWpheW1lMGpEaEl2dHpNdHNGQURocHF6NU4ta0lMQ3ZXVDgxaVd6cG5fSWhVUHdCS3F4U1daVVIyeGQ3Z1pLQUJDU3owVzBsWlJHZkxSeTNuXzhsODBhNHo5ajdKUQ?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "AP News",
+        "Reuters"
+      ],
+      "lines": [
+        "wire"
+      ],
+      "titles": [
+        "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+        "UK pensions department says cyberattack hit services, payments unaffected"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "CBC",
+        "Brandon Sun"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "The possible fallout of the Supreme Court’s decision on Bill 21",
+        "Kinew disappointed in Supreme Court decision on Quebec’s secularism law"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MM3hQRVM4cHVOdlZqVzJGWS10TDRydHdMRXFLcWFrMTF2TEVPc01mZUJhWHpweGdXUmRnTzZWeGxNci02OVFuNV9CV2w2OGtyOXhNa3FsZlZEdw?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2VlVzdoc3QwamxhZDEtYm1UVmtVS3RlbnRiUlBMV2Z2QmZzSU8yTEdCVFB3VmpCVmVVRVZzUHJ5WFlFbHZTMmtpam1IcThqc253bDh5YTBXQWlNT25BeDdMSTh5eUhLQzdNUWVQZUZ5MnhabVZ3S19DU2ltTG42UzU1T3ZSMWpJVkJFVEwxeTFtUEppV0RIaFBIYlJSeVlwVXc3T3J0dkxwdzFDdkN2a2x6Vmg?oc=5"
       ]
     }
   ]
