@@ -1,150 +1,40 @@
 {
-  "at": 1795987071995,
+  "at": 1796007105545,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "Ticker News",
-        "Newsweek"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "Trump and Vance golf as Nvidia CEO prepares for Congress hearing",
-        "What Congress Should Ask Jensen Huang After Trump Says Nvidia CEO Exonerated"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY1lVN3A2aS01cl8zMTBTTnhwa29OTUVTZWF0eFZJM2J0NE9FSGJ1VXA4YlYxa3llNkN6M2JRTmgtU0Y5Y3lxVVNfaVNuMEo3X2lTMFlpWExkTmlGc1hqM0pLTmctUEg3SnZiTV8ybUcwT1dVYmZ5RjdGNnlCREJqN1I1UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWWRoNTVxRVEzV0VEM1cwMnNSbExlVXBYbnBNVU1Ud1JwTWtMUk1wbkdYbk94RzdLODhMUEU5ZFpuX0lYUlg1UHVsLTcxUlhtTW9QalRZelp1ZlRjWTFiaXVCRVo1VjRZY2lFYm9iTXVFWVZidjJreTc0TWd5a3E2d0JGOGhfVEtsRlNUT0FCSHU?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "The South First",
-        "Deccan Herald"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "DMK says a firm \"No\" to Congress-led INDIA bloc outreach to defeat delimitation Bill",
-        "DMK extracted a 'price' to back Delimitation Bill; Congress 'clueless': K Annamalai"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHFEVjlFMW93UDBMRi1SN29BMDg1NmxDTTJQN2FZVnY2Rm0yRVdqUGw0UjBtcG5SX0h3aC1JNzhySmpuLXRLcXVrd3A0VTByUGh1dk5xX3dHeC1fSkNFRDlMN3JSdVBuYldaOW9ScThVLU9KdFNMQ3lEbVB2azBEazg4YjNBb21ZV2R6a1Q3bmROWlFtT2RlUnktM01jVjk3TWI3dFZOZ19HT254SEx0TFBHRExjUTJkZnc?oc=5",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVA4bzB0d2IydHdPVDVNdDF4X3paQ18zU0Y4cGNvYWtQeW5rdXJMZHR4bkhZNm16UENQVjFZS1RmTkV0djgwbHJkcFlkeEtTSEloYVZVTE9Tdk1EWTBiMldGOG00bkZwNTNRaXR6b2JkeW5VUWY3VFhQSG9xZzFpd1BkSzh5T3E5OGhHT29kNDZDWGRETUxibnZiUjIzLVFfRUZobWEyd0dlYzd6bThxbGxCVnJ4RENyUnQ1X194V0VUendDcHdvTzZscw?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "DNE Africa",
-        "Hiiraan Online"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "Somalia cybersecurity bill clears Upper House by 27 votes to none",
-        "Somali Upper House approves cybersecurity bill to strengthen digital security"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSk0zUTZVSmRuNms5aTRETi0xNWoteGs5UHd3dG0zNE9zZHpJaVNvNzEtcEtwYTFjcTVMR3dlUVpfV3hCdmdpcGpBdE5aV0JXSDYxNjFRWHBxZlppUFBValdxWGFRaVJjSWUxQWdB?oc=5",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVkyZFpYalBlcEZNbUF4cEVUWE9IYU5MWm1waTdnbEZ6QmM4VGpuRmpSaHBVcVo1TUthbTRLc1FsNmQxN25PbklXQmlhZGFvekQySnBIb05qd1JSWFdGZk85dHF5WXVGekJURHRKempxbk1GRnZmZHpXWS1tU1dRTFNxM01vZkppYmJoOV9TbUdNVlcxc25oNUUzX0ZDRzV2VGJHbm9GcEl3ckdpaVJkeGFEUGJsaTVlT0hfaTZPZGJnUDB3M1lR?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "Reuters",
-        "AP News"
-      ],
-      "lines": [
-        "wire"
-      ],
-      "titles": [
-        "Gunmen kill 11 coal miners in Pakistan's Balochistan",
-        "Gunmen kill 11 in ambush on vehicles carrying coal miners in restive southwestern Pakistan"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTWVZdWxqMFFvS0kyeGRMSWhOYlRUMnJOb3NWeEZycDBWT3g0dlZTeTRySS1jOVBQRVdsU1ZsVXVfdk5fdC1CSzU5Z0g5YkFQOEZsMl8ycnJQaGNFRllHNUJQV2JtQ2J0ODFsMXZzSmoxV2dSbzVFajItOXFKQWhQZUdBNzBwTkFmamlrczg2S0JuR196VU9KcWlTVXV4WE1kNk5USVp4QkNLLUcwc3ZXc1lGSGRqdw?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "Grande Prêmio",
-        "la Repubblica"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "FIA president Mohammed Ben Sulayem sparks controversy with Qatar, Mexico and Brazil safety comparison",
-        "Gaffe by FIA President Ben Sulayem: “Is Qatar more dangerous than Mexico or Brazil?”",
-        "“What is more dangerous?” FIA president takes a swipe at Brazil and Mexico while defending Qatar"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWUs5SUVsMkVoX2FobDhBN0tCNm5VRXJLZDNIOVR1OGUtSGcxOUVkTUVTSlRmMjZzTW9zT2UzeE9MSVRfZ19oRTFOY0s1THotcXN3ZGU3Vm4wZnhjMXJzaER0ZzBaY2VkLTVjNjgxT0RrUG5kYXRMeExDaElqR0NhVWRZZHVFSHpPUXlwNWtCeGc4LU1EekVRaURiMWV2QVNlRkExVFhOeHRYNTllTG1tUG90cUpFcHdROUJGMlZYaUd2dzd0TFNHQWt3YS1nY3Y4SXNQWTVJa3U0UFE?oc=5",
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQclhUWVlCMUN2QXY1M3l2bzdBN3RFc3ZuNXpzbml0Ny03R0ZrVF9PQTE4eGgtT21JRFZITlRhZWstTDJLVmtYVzI3bXoyVE1mZl9XX1F5WWppalpXOHJYLTFJcVpJR2d2eVNQb2k4WEllNzh4elRURUlqSTJBT0Z2V2ZEWHdzRHhzVTBNWVhiX19RNzBmQmp0QXdKYjUxcTJJUEszWFptUEVzSWJ4ZzJCeFo2R0M3Q3N6SE5UT0paY0F2cTF5bkFlc3E0QUJpLU5LazlhWmY1RGlSelhUR1ZzbTlkUmFyRkxPQlE?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcGQzLWxjcWU3TWQyeVN1ZHNuSEpwbmNobUhuRkhvY3UwRmY5ZTFnNzdKVV96bEFYamh4bkI2bGpLeUUtTE9wWElUbU1MQ0FqTnRkZ1RkY1RWdHd0eW5EMW1jLXVZc2lFemJ5dUZHandGLUZWeXExZjhJYnV2NlFOUGNwVVQzQi1IRl9lTHZvV3A4NTc4YnVHZVpSSHkwWnpTOGRKRzNFNnU3bnd3WGY5UWY1S3V1MFNNc3RxQTA3eXBpekU?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "Channel Africa",
-        "EWTN News"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "Tanzania High Court rules X ban unconstitutional",
-        "Canadian bishops ‘deeply concerned’ after high court rules in favor of religious symbol ban"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1JHMXBzamRCTGpZNlQ2ZDJSVl8tTEZZeU9DdWk2c0psZXE1YTN3VnF6SVFnNEp5ckhXWHpESFZ1WWNpVjRWN1FMaExpM0lxU0FsQUtlY0lySTFpTnU0ZXd0ZDU0Qi1yTjdHdllwU0F0U1FFcUNnbFU5R1pYeEFFdVVSTnVlMFlrYnRsU1dOTjM4TmYwSGsxdXNXT3RtcmZwZmc?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUEExVTRjbjExeFJIS0Q1aldMQ1pqQ1pJbE9HY0lvdXg2Qi1YWTJjbklSRVRQcDBwMVNSOVp5ekg3Y0tCYl9IeXlNYm95TW53RDdVQ3VfeEQwTmR6eTNkOS02NjEtaTdiRkxoRnhKOGU1TXIzdlZycEVKbWMwLUdjM1VqQnIxX1MzcVVtZWJRbGt6ZTdJb2dNaWJXQ1ZIYWpQR3QyZVlkNWRwWkR4em51c3ltakliTlpNNmdJMDBSMlJFYldUZVZ2bA?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "CTV News",
+        "CBC",
         "CityNews Ottawa"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Tom Mulcair: The Quebec Supreme Court ruling was the tip of the intolerance iceberg",
+        "B.C. rights and religious groups raise concerns after Supreme Court upholds Quebec's Bill 21",
         "Quebec premier criticizes Wab Kinew over reaction to Supreme Court ruling on Bill 21"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM2lEVlhlOEdrbzBhTW1ZQjVjNFR3ZUNZUDRIRzkyOFRnRkRIWDdhZWlOeWpJa3lVUlFPTHU3ak9jbWhCWXBmQnlJaVdjSndRQTB2M0RfODBTZldTVUlOVldsbE1mR1VzdDZRQzN1czBVUFBGdDJkT1Y2UWRJMDRkWFh4QldpaUhxb25qVlI0ZTNlY2JQUU5wOFRFWlBvQVNNUzRfNGdua2R2YUNfeUNyVVBmZC1tVnoyTHBuRnFOMzA?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkcwQUxDWTl0aHZDclpCcUhTWHM2WEQ5aldfa18yN2NQa3NXaHdSNzVfSFlOeVVDWF80MURNY2poTFNSSkU5bUNmcnR0M0NOWDBOLXlsNjk5UWNxUVRQc3VDZjdaQkZHNWFOVEJhSENteTdNYUVmdXFzUGFQWTBrWkI2d0xrNG5UNXExY1dtMElTOVA1OHZrbkNFbw?oc=5",
         "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUG1wendtbVh4Njc4S29SSGV4VEg0Zk1QM2VzRnBlZ0ZLY054a1JUZUZDempUdGtOeWRNWG1yOVJRQ1lQQ3Y0U0UtS1A3RElUZDV6Z3JnYTYza1VNeXlXSnpEd2JhLUJaOU1DX21fUUZpaTRjeVRNSXUzd1ZrNkFpRk1ZLTBUOUNCMHBOOS10eVVPRENndXBtXzBMWUFxaUNRTEFTWnlzcXNsZzd4SU1ydm9zQWpGekZuWENOQ3Q3aWc?oc=5"
       ]
     },
     {
       "section": "politics",
       "outlets": [
-        "The Quint",
-        "The Hindu"
+        "Axios",
+        "Politico"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Congress Tries to Persuade Stalin to Reconsider DMK's Stand on Delimitation Bill",
-        "Delimitation Bill: Stalin firm on party’s stand as Congress leaders approach DMK"
+        "Under pressure from U.S., Israel approves Gaza peace force deployment",
+        "Israel says it will accept international force in Gaza"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaW56RjJxT290OVdqeEFyZXlXay02YnUyTWV3bW1tT0YzdU8xNTlid092UWRWYmNDc1FMQnByR2NYMk5iSkxBbklaYk54SUJOVkw4SDBlcWNOdmtVbGhHaWdOV2sxejVyem9XaHpnUjNBaHRQdk9wMjlkbVRIZzI0aFFQQ2dKVy1hYkNYZWRUcnEzWFhOa1pVeXFWdTFaT2fSAawBQVVfeXFMTWd2SEViYUpfSDh3WEtWX0NpNlY3SDZJbUIwU2JpN3JmN0NjakNsYjQ5SzE2ZkQ5VG1seDcyVC1CdjJPemlnU1RLME9iVXpxSXJsbW10R1NLb0ltSU9QeDNPN3JXU2xkcGVkek92ZG04OW5ZX1NSSE9SUVlFWTBfdU1jQTF2Q0NKZ0dfRDdTRkN5d2JPdVJDbU9SLTV5QTZ2TTEtTGdMcWJaSFcwUg?oc=5",
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMkpkY2Jyay1JaHJVS2htb0VnR1dxRVFvWEZ2NG1oNmJYazJscm90T2dFemk1UTJzcXVpcW9ZZUxodHNhR1NVNHN0TTRUTUVqMzBEcU5CQjVyeXlYTW5oTnhfOVdtempGMkIxb1E4UmkzR0xodU9nbTFxOC1ZVmtTME1BYmZjakp6WmUwNkVNOHZVZzF5YmRYTmR1WWJ0N3VDUVl6UFA0R2xMRXFnN0N0Zmg2X19rS21VU2xhcVBJRUhQWEgxNDMxLVNwbnpWQ0FyeXQ3SElHQ1E2dkxNY2RlNlFNMUFqelA4b2k1a29Rc3hsZ9IB-AFBVV95cUxQZ1BnaGpsRmpJU1Y4ZlE0U1ZjQkJ1Sk9oMmZUdkdvcV9KSmxRMldKZXJDeTNZaFBlSGoyYmpFOUtsMGNyd2s1RWZweERCN0RLSnJWTlVlXzZqQW1yMnd2bWlsaTVrV2F4TlNIaTN3enh6NG5aUWFHZGlyU3QzTGJMdzNkaEM3NzVBM21GdWRVcGw0dE1kVVh3N2U0VmZyekpLVmNLVG9xb0ZiZEJ1bS1lTlQtSzJmaERPcGlrN2d3ZE5pODdyWXpjUnppWWg0MV9LSkMxbVdRVWFZU05TbDBmSGJid2w0bkNuNkRVaGl4TGxtV1c0YkNNZg?oc=5"
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa1NDVVdZZUpFZXg4UDZJQnYxU0lpeXMyeGJ1YjBSOVBRNlBWcHZ4NFg0WDV1WUN2NmctbzhHMlZQRU10TXo0WGk3NFgwZ09UaHVSUmhTOV9oeFAxTzBGUmU4bzhqVEIwM25LbFlXblVmZl81UDRHSWtLVG1DbWkzUVM2dkZQMV9haTZ5NA?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSE1lWjBpMF8wYlgyU29TcG5DUEhtRzdnQ2kyZi05NDNySDBpZER2VTRoamlZeFhLWk9tc3F0MFgxbVVfbC16a2xuaWNTeDEzc3d4dzZBTW1xQlhVYlNWaTVzb3BOU3gxU2ZFQVZhdXpfODEzOGF2dF9GVndacnQ2MjZDMmJjbGFyb0pNenZ2SWlUeTFOaFVIMU5B?oc=5"
       ]
     }
   ]
