@@ -1,40 +1,79 @@
 {
-  "at": 1796007105545,
+  "at": 1796043915958,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "CBC",
-        "CityNews Ottawa"
+        "WCTI",
+        "WCAX",
+        "fox8live.com",
+        "WTOC",
+        "WITN",
+        "WSOC TV"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "B.C. rights and religious groups raise concerns after Supreme Court upholds Quebec's Bill 21",
-        "Quebec premier criticizes Wab Kinew over reaction to Supreme Court ruling on Bill 21"
+        "NC Senate Bill 177 becomes law without Governor Stein's signature",
+        "Senate Bill 177 to become law without Gov. Josh Stein’s signature",
+        "Senate Bill 177 to become law without Gov. Josh Stein’s signature",
+        "Senate Bill 177 to become law without Gov. Josh Stein’s signature",
+        "Senate Bill 177 to become law without Gov. Josh Stein’s signature",
+        "Senate Bill 177 to take effect without Gov. Stein’s signature"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkcwQUxDWTl0aHZDclpCcUhTWHM2WEQ5aldfa18yN2NQa3NXaHdSNzVfSFlOeVVDWF80MURNY2poTFNSSkU5bUNmcnR0M0NOWDBOLXlsNjk5UWNxUVRQc3VDZjdaQkZHNWFOVEJhSENteTdNYUVmdXFzUGFQWTBrWkI2d0xrNG5UNXExY1dtMElTOVA1OHZrbkNFbw?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUG1wendtbVh4Njc4S29SSGV4VEg0Zk1QM2VzRnBlZ0ZLY054a1JUZUZDempUdGtOeWRNWG1yOVJRQ1lQQ3Y0U0UtS1A3RElUZDV6Z3JnYTYza1VNeXlXSnpEd2JhLUJaOU1DX21fUUZpaTRjeVRNSXUzd1ZrNkFpRk1ZLTBUOUNCMHBOOS10eVVPRENndXBtXzBMWUFxaUNRTEFTWnlzcXNsZzd4SU1ydm9zQWpGekZuWENOQ3Q3aWc?oc=5"
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDJyUXhFdll5eHM3cEI0QXJsUW1JU2NzX3JTSFpKRlpmLTJJNjhtM1p1OTBuTUpPUS1UcTFibllMdUlNeVpGdjV0WFZ4ZGRubnB5THhUVWY0S3NpdzF3d09TOVQ4cUxnTktOd2ctTUNhNFE1X2U2YWx3NkNnN0JjY1JuV1JwdGdLUDlxdGVEd0ZMWG5LelVHU3pn?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbElVckdwTndJNEtoa2ZibzBvX0l3dmVTTmRVY0pTVW1GY0Q1bWVDZW1OUENjM1Rra21uRElmTXVveUpKcHY0bjRwTHJpYWFDeUl3SEJLejkxc182MDdvenVDLUJRcnE4ZkxaeF9XYThySDIwNVFORUJKM1NhOGVBQnpiakJiUV9DQXpnSTZ0SlFUU25lT0V1ODN0WDAxUTJB?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzlKVkphdllGTVFLUTJwVkpmMmJiMlo2cXRWMk5kdk9BMTJHdXNiRmtZQV9oRkJud3k3MDh2WG9iLVlzU082VXdVLTNGQUpyWC1RY0xTVDJXLURzVUFTUXlORjRlb2FfRzhlNTV0eGZ6RWJ5UmlMeXdRQ0RQM2JtNjh3by02TkdiMDZKZEtzZWltZEpUSFV1QXBvdWl5dGlCSkhQU01B?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1Zxc3gyWkJrUnlsOFVEMUNNUno0VlZDa256RFVkUkY3dmdzcXNDd0NJeURHWXRsOWxOQXBCQjJiN1Y2Rm5Sb3ZFUmRIWlprWjNOWjdUMlpFdEQtS1dEQnEtNEN2dmJUVFYwV1Rqc0dyLS0zaC1QU0VjR2tjdm9MRlVaQkxQTWZXNnJmcmRMNTYzbUMxVkpxcGJodG9oOVJS?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPalUyVy0wVGZSUXhEdVRXOGZIdlBDZmpGd3hvc05xeVpSS0w5TG1ENXJzTGpZYW80c1Rad3VzRUpSUnAxX0hDMld3X3RLWGR5N2lOUmpEMmFhOVI5VzdHUTlMdUNJR3RDMlBWUWdiaWdIaUlTbDNfYV81bExuaFVwal9acWtDVXA2dHdzQ0F0Zm9XdzdobXdDS9IBrAFBVV95cUxOMFhfalNJdTBrVW9OdTl4LVlBZ2tDWndPMUNaRkNKSkJrWDkxdHFhZUdPZy1mNjNWYkotclNyOVlFVHhsUm9Vbk1WTnpLU1lSMVI2cExCcWt0akZMMUFWLVdsejhaQ1pRT1hYYkgxSnIzekRyRllPZXhES3kyenRaNVd1LWlILUcyQ3BvbGpNVmNNRGozZnRqM3lEcmZrR2dkVmNSVGdOMlQ0WEJW?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMHRmenhZTWFLR2Y1bkQtS011Sm9EejFfRzBqSGxtTUJOZ19nYU9la0syendvbkhJVTJvU2FudVFaQk1KSk5pVXR5WlJDX1JKVUdUSkRjQUVWWU1YMVVtYnh5cVNoZ3NBVnZXT05aMVl1OUVpeFdjRGFTUTFlVzNLTjdZMkIxLVFaVW5pRm9jUUFzVDljVnBSNF9CS3VnSzB6SUR2SU45ZVdQUkFOS3Q1Tl82WTBBOUVJa1HSAc4BQVVfeXFMUDEwRzEwSTkwaWNJUE15LTFNUEVLZUhMRldpMlZTbEl6RXZtVy1EVlJRMy1UdDEzNTNvNDRCbldqOUsxTGhmeTlfeFVOVjJTMWl3elk3MEtQM19CSFZqTm9rTHNWUGdPNm1lZ0RCMWJLYnRJZ2JoOG85LUxvQmhZNjFqX3MtUHpLS2hRV1h5M0k1WnpMYXpWSDFFQVl3VEVuRktxRWRUSEdrcHdBYVNUc1ZGVThCa3A2Uzl1M1o0ZUhJbDUyNFpoNW11NldOVHc?oc=5"
       ]
     },
     {
       "section": "politics",
       "outlets": [
-        "Axios",
-        "Politico"
+        "Outlook India",
+        "Wisevoter",
+        "The Financial Express",
+        "The Daily Jagran"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Under pressure from U.S., Israel approves Gaza peace force deployment",
-        "Israel says it will accept international force in Gaza"
+        "Trump Calls Modi ‘Great Leader’, Says ‘I’m A Big Modi Fan’ Amid India-US Trade Tensions",
+        "Trump Praises Modi as Great Leader",
+        "‘I’m a big Modi fan’: Trump calls PM a ‘great leader’ amid India-US trade talks",
+        "Trump Declares Himself A 'Big Modi Fan', Praises India's Economy Amid Trade Deal Talks"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa1NDVVdZZUpFZXg4UDZJQnYxU0lpeXMyeGJ1YjBSOVBRNlBWcHZ4NFg0WDV1WUN2NmctbzhHMlZQRU10TXo0WGk3NFgwZ09UaHVSUmhTOV9oeFAxTzBGUmU4bzhqVEIwM25LbFlXblVmZl81UDRHSWtLVG1DbWkzUVM2dkZQMV9haTZ5NA?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSE1lWjBpMF8wYlgyU29TcG5DUEhtRzdnQ2kyZi05NDNySDBpZER2VTRoamlZeFhLWk9tc3F0MFgxbVVfbC16a2xuaWNTeDEzc3d4dzZBTW1xQlhVYlNWaTVzb3BOU3gxU2ZFQVZhdXpfODEzOGF2dF9GVndacnQ2MjZDMmJjbGFyb0pNenZ2SWlUeTFOaFVIMU5B?oc=5"
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWmN6WDdndHBCNzRRZldDMm03YzE2VHdpazYySUlVVjZuSGxEVXpOUTFsaXpvTnJldUo0TjVGQW1DbFFWYmJKenpBV05yS0N2MzVvUmhlUzZEQlpnRURzLU1TWGl6Wmg2LVM3TGx2NjlWREhnWGdDRTVXcmFRVHhhQnFMRWdCdTFISzJyNEc5cDFKVHZSRk9GRzVzYmZzWlhsZEJXcHVXR3lBVWxab2lHVVdWUXFVUTRvQTYzS2FNWW9sd2VhblBOb1BCNNIB2AFBVV95cUxNMXdmN2l1V2JhUEU5WTd1WUNwNldvS0IxcFZtTlNPYzlRUDk2U0gyUzFHLVdNWmtzcVpXemJlaTZHZEUzWkNOS1BGQlpZczdhVi1sNW8zOGROWW9BaG5KOTlwLVJjQXlpWkdTTUtqRTczai1HMkhfd0tFelJMd0JpVUJCN3pFWkxnZHcwaUF4VFBLc0dHU2dEZ1hYd3AzRlFkWXBQTHgySUVUT0dnLW5ITHdKcmEydnA0R3NYNVJFN09kNEpTOG1wbDVlb0QyQzhyY1lYaFp3Nmk?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMDZiM0l6RHJlelhwSlhzNlh5Zkd6clVPbmRyaWZZSnZOTmppM0pNYXA1Y3hHTEhNS013SnRMUmRXYTQtN1lZbi1uSnZRU0F0UUo1VDFCam43RXA0aF8wSnBxakZTWnl2RUdUNW5MTmpaeTRBVmNxV2RpZHluWGpQWlZQV2x6eXVi?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVVdoa2oydEp1YTh2Ti1PeXVtRDFlTW96dGhrdWJMQWJsUHVLa2lZWjZIQkZJc2JCWGRUV1JJdXlIYVdxSlU5dHczeHdJc2dPSk1fdC1CTXp6bFo5WFBFaUhfYm1IY3J6MGFxLTUxNWVxZnVaX19RN2NGbENYT05UVjc3Rnk3VV9pdm9BQmhTcVVnSEd5Qm9XS1ZKMTl0QWt5Sk5peEtuaTk2d2drZ242MkF6Sm5iSjhOdmhJdFF4Q0lmYTRadTZEUXp6c21yMDjSAdYBQVVfeXFMTlpSbkxHX2lQWm83eFVoRjcwN3VWd0RTMGVfUnFDUmJ1bVVzLWlMNS1oajhmSndXY2E3aGkwZ05GRVo1Z3dOdExjWmdqUE5qU2xmeks2UkpZc244cEJSUjU3Y25mT2RWLWdmMld4TXpMOW4wZWUzUE15TmVwRDJuQ3JSWEM1LWlCaFd5SE1aVHVNMVVXclVaWEg3YmdMVmFBWmE5bzdYajlpdDRHT3RBTlhIdUtEeW05bklQdjNETFBkQkhLMG9KRnRodzlGb2pwczE4Tko1QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOX3BsRWl3azVfeUJmLUV1ZVpIb0ZyQ3IteTRUdElwMFh4cmIzQTFUZEhFdXRoLVE4MVRTbE14YnRXX2hGVGpFc0NGeHpXcFpyY05ETXJxbkZXcHpiVXo0UVNKRFpwUnpDcjJPVnNwWWUxc0VUNEtTVmxPYWhfanNuYTBpcUJwLWhhU1NrdkFTZFFrRnZsOGM0UmVTb0l2cHY0QlpNQnFkTk9UbVFMZU5mOFVGbzBKZV9SNEFXOXYxaXpnR25vNmNMMjd6eDRubU14WTZ3ZTQ0YnhfS0d0Zi1aSS1ITFN6NmY4cjhBcU95VWtya0Ffb1HSAfwBQVVfeXFMT3AyTDVxUlgzbFdwSzA4UG94SGU1bXAxS0lCQkhLWnkyaFNSMFFQU2RIdXowQUlEM1YzcXpSMjFZY2lkU2xna0Q4ZFZGU3NmeFBaSUxiM0VfS293em1TY3RvNDhLX2dFbXM3WkVUaFJ3RGdjYVg1dEltZFZvczB1NEhnRVZOYkFUREJkQ1RpQUxtRDRJcC1uMFExWW9hS25ua0hqWXN0cm9qbnU3UzFxSy11ckliYWtTVlJQOXVPdFlkc2x0NmZENlFtUzdKcW1hSGxyZEhHWGMwbUlXNXg3MWxWeTBTaloyTFRjZ2tIbVI4UDhqc2FJdEFGNm96?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "CNBC",
+        "Crypto Briefing",
+        "CoinGape"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+        "Nvidia CEO Jensen Huang reinstated amid bipartisan criticism, faces Senate hearing",
+        "Nvidia Stock Price Outlook Ahead of Jensen Huang’s Senate Hearing This Week"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeExhbTlWdUdTUF9NODFlUVFrejc5Z0tYb3ZHTDNHNEdiOEREMl93MlpnUUxWV2tLS1Z1bm53QlN6cTVUa2RDTEh2VHFMeVQ2bkZ1cGhWazdtcngxSGUtejk2UmxwZlBQYy05cXoxRWpGdWlMOWRvMlpPYk5vbUFHQ05yX040U0XSAYwBQVVfeXFMT2lqMlJOdERlTjdtcy1UYjZKN056azNkdVRILXBkeVlCWTFzVGFQeGxCa2dhWUxMVnhSS282UkhVTTdTSzBEejJXaDVLbEl6aEpCRTdVZjhiNWlHMjZJN0tsdmhuZXUwVTZteTlHeFJ3N0VpczNMZEF3QW5xMEZwblRka2NwUkNaMlhWOGE?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRzA3OGNUdTlUR1k1US1QNHB1LUVHUGJsUE1ZcVJYUUp2a1dON1lRc1dlWm55NF9lQVlVdnF0ZllxSE5vMUdtcGVrMDYweWp0OEc5UmhTX3M1bURON2YycUY2ckpnUXh2eEVaTHVwcF82QTA3OHh1bW4wVUcyM2NvMXNJNWUxZ24wQ2pBSU15VG9FSVIzOXE4UzJrTmdJU0htS29z?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGczRTNRRi1zTHVhM2RGUk5oS0lqWkQ3VDFFeGxxRTB6UHY4X21EdF9OWFZvRFNOVTg4QXMxS0w5TGgwa3V0cWtNY2JGWFgwWWI0TmpKV1ZXOVZnTGFoTHpIeWMtcS1JRS1JTV95SEZqSnBmc1UwSkFvam5xV2JNcDRyYVJtSEY1dnM0bGl5VDRnZXBvdmctUWdHQm1jNHM3VTFSVGJ5Zw?oc=5"
       ]
     }
   ]
