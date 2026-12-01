@@ -1,97 +1,64 @@
 {
-  "at": 1796097112083,
+  "at": 1796163528125,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "KTVF Fairbanks",
-        "WSMV",
-        "KMVT",
-        "ABC7 WWSB",
-        "fox10tv.com",
-        "WLOX",
-        "KSNB",
-        "KCTV",
-        "WMTV 15 NEWS",
-        "WOWT",
-        "AZ Family",
-        "WBNG",
-        "hometownstations.com",
-        "KY3",
-        "KWCH",
-        "WTVA",
-        "Higher Ed Dive",
-        "Jurist.org",
-        "KOTA Territory News"
+        "Mezha.net",
+        "Yahoo",
+        "Scripps News",
+        "KPAX News",
+        "WSAZ",
+        "Gray TV",
+        "WABI"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Supreme Court to hear Alaska beer case",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears asylum case on path to green cards",
-        "Supreme Court hears key case on how far Title IX extends",
-        "US Supreme Court hears case on Title IX employment discrimination claims",
-        "Supreme Court to hear Alaska beer case"
+        "California Supreme Court to hear arguments on Newsom’s plan to commute 548 death sentences",
+        "Supreme Court set to hear arguments on AR-15 bans",
+        "Supreme Court set to hear arguments on AR-15 bans",
+        "Supreme Court set to hear arguments on AR-15 bans",
+        "Supreme Court to hear challenge to semiautomatic rifle bans",
+        "Supreme Court to hear challenge to bans on certain rifles",
+        "Supreme Court to hear challenge to bans on certain rifles"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnZWWTlDMlVtX1lvV2ljZnRtcDBjcU5WcnluSjR0SExRUTItZldkaDhGSDEtMjIyQnZtbGNZTDBYQjhNV0RJVTNNRWEwalVEUlZfNFNPOWhVbkhjXzVMM0F2ZHc0aVVOSm4yS2Y4dWgyeVZCaldGcGxQUGxGWlFwc1BmMW1aOFhWMUdVX2FDX3BlZw?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2w5Z1daaTN4ckxBeVJTYzVUT2tWZmtabWJva19tR2NrVGlTWHlqUUtZOHYxUWRNQlBnU1JKYnpTNDZhZ1VCZktmUlFkcUVHeEZITjc3YlQ0bDdYaG0tVWl5VlJvY2lncXdIUEotZXVFZFN4c2lVX3plbVdXSW5XMHlwVnItckRLekh1dDlQSWQ?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaDJnWEptZUtKZUZVWEhqSVdVLWJ6ZVhpY2NvWGxTQnlJS2VqV1pPeGMtYi1JTkU5SFRtTFRBS1ROS1VWdWhsWHBIc0lZRUNkN3RvYkF5UFdsb3FOYVJIV1ZuWWJZREI4UUVpdXplcG9TTl9ZMi1MSzJ0MjNKemhjLU4xZ1VrYzI2OVhtemhxd1c?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0JZWHczQWVKZUh0M2oybWVZRXpNdFlLWTJJR1BkWDhYX0xlaG5OM2phQ1FfN3JFeklOVFBQY0hEV2NVOXlzQmt4bXJvbUtfdXF0dnhITTRGbV82dWFvMGR4ZWRVYlMyVEtEamxCMXlGaVllNUVKcUVDRjczcEk2M1Z6R2o5ODRSeXJob2pnY3ZpR2pIMEo1Sw?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWREeUpmSmtzbWcwTHVtT3BEeklZMHNqdjVqYjRyd3pFbFg5UlgweHVKTXZGeHhiWHZZWkJDbUlaR3ZCU2lYeGk1U1ZXTXlIc3psTjJfVjZGZTNOdGV2YnJWUldBdFc5WDNKdzZCbkRjSk5wbThlbmVERGhydEZXZXR3NHZLV2VlVW0yVzBEQUJEZUlC?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcy0wQUVIbVBXVmVyWTh1V2ktSGRNTDhQY3k3bzdWa3F4cndvZmU0eVZ3QUd0c1pHRVc2WW9meUlMQXdWVHBreGswWmhkM3I0blI2WW1OYUk0cVNjYmxZYm1DVDMxNjBndldSNnRkRU9zYmNBbTlDdFhKY0MtbHRYWkc0TnVTWWZIMVR1aUcydEo?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWl9VckdkQUlrd1BQVk5id0Jvd3NfMHhQeXY0RldwbXpjeVlwXzdKWVJKaVZmSjVWdGltbnZyWW81MnRjR3BOWFZBcEZadFhnS0hsYTZFczFMTnk0LUhyMXBXWm1udHlWLV9Jb3B2YmItcloybDZVSmRNaE9pb1lubzBoZXdrS2FrN0dhUkNWQ3VXTXdGY040aA?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzZzdE5NSjhVZm0wS0ZvOHJKR05YN1hRVkNSejNCT25JcDlOZENfekR3b253RmVHcWpYYU9WellJaDVoVHBacXNadmdyQXhKQVl0NWUtYlFGc0RKNlpodUtJcy00VFM0bXM1LTZTN25MUVpUZkRTQ3NMclNlZWZjVFRlSEZmc0llOHpxVTV5Zm5HQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1hMOEd3T3ZTd001N1Jsb09KZG12Ujc4VDBrOWxDLXZOaEFYQkVPbWhvanZfTTJuTXN3ZDBuQ0FlS3RSejZ3b1NnTXpFOC1JOE5NU3BWZ0FCNHRWQnJ3UUhQakduWnF6dk5FRFN0ZVdGTUZPTGdKWndXUzduaHA4Z3k4RWRNZ1BCUEhyTGRBZHd2b1N3SjB4dA?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWhsSFNMNjRuMUFGcDM1VDRCV3pWdkRaMHlacW91RmtyOWlMS3lKa1VYWmk4X2V2c09DM1QxYWhTZ3F5UzltekZyc0RCMFViWng5OUh1QWRFSmFNOGNlb0hMV2ttT0RfM2xmdDVFeVVjeEozcmZka1VfQXBUSG1tSm50ZktnazRMMlZIRWE1OXc?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXgzb19zbmx4NDlkbEtoaFRvbkJqNnhqMkxwOVlXRS1SRXpWWTltMjV0ZGVLaXRlS2twVENBdmkwQmNtb24xLTBxcTd3WjNPLXNRZFV3N1JVdVFmTXF0R0hDbFU4dzZUR1Zwa2dycDBzaGpGNWJzNmVJX1pUSDJSbFBSMW04WmJ6VTA2MDdZMlA3UE8xYXc?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxObDlWQ005aWtaUU9acDJVWG85TndYWHJRb3lmemNaSXJZM29XcUVGY2FUcjcxZmctajJwOThFQ2FtQlFDNGgwcnppb2VyUmJwWFBMR1VDcHBEckJBQnBvWkN4R0swNkQ5N2pvSGpWWlhkNVRUVm9FWE5oTERrb1B6VHRYMTNtcm44T2RPY3A4ZUc?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODYtUzlDMlpOUjUtOENZeUhXbW43MWlrOVVzT3VtUWpUM2VTci02UllQa1dfamtLT1JCSVQweHBZSHU4cmJRd29oUVZRMW8xOFMzci1xNkNoME9ibk1LZmtIb2pFQzJKZkNFMGdiQ3RfTGJqU1k3OUFucWg1aW1pbEZaTDA5N29Id0ZLSHd1M0xBVVFFemlqUEFYMzB0TEtu?oc=5",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOHJseUhSRm1PQnpGem41WkdWemREWm5aQTN1alhLY3RIRVBQRDVuU2l5eEZrSTAtakJXOXloSmJxN2t2WWxmU1BIWGhNSjA4UkluUkJJNUFaa05wWVZaSkR3a0VmMk9VYXlCbjFjZG5ybGwwRUxCRjNDamdhYVFyaUV0RkpRdUh4eFdzdUYxQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOTJ2ME9rUms2WXd1VXd1d3l0MW9reUc5bUhjeF9BQ1Z4bkZ1TjFIcnhLVlBzSENfeWl5Y2N4Wm93LUlocjhrQ3lEMllaSkZieWk0YXVXcE1Jcm50eFZ5bmlUUTFreEgwYTN3SUdmX1ZJWkI4bXExRkJHNDhna2FlUUFVeXpjaTdxbHZyU3hWSU4?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdFEzcFVfcDBoV3pCLUw1UDBTaFd5YmphUlBhbWJNaVk2VzRHTUR2ZTZMMy1Ta0dvWEp5ZFVvYlNOSUhkOVRGS3VjYms5R1dzbV96ckRyT3VuNk1oOHlBN251MV81ZUpyQ1Jqc0hEM1JBRjRMTzZRbWpTcVVXVDZTQzExWHdabUs5bS1pVU1pV2Q?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3lJV2l6cFRuV2VZaDBQLWtrODhKcWx3dUEyOUhLODNPaXNTWTVBSF9meF9RTVlEWmhTeV9IVk01VGh0MmMwMVhVZW1sZG9hZDd2S3oydTk5aWZqcjd5enZZay1sM3FQM1BmaER2NVFzVVJZbExkd042Y1JMWmZ6elU1Yzl3V3AtdVJzcXZjMVhlRndXM0VpRy1YdGdsUWM?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdUFGM3huOXljRTEwNUVEcHZPbXdWbGVqaUt5OEZCQVZWcm13UDhqYnEybS1XenFtODBEaDU4WGpSVkttNUxPTlJpTzYyYmJVWnNoVjRBakE0TGxROWIzOExid0VCYnM5NGhFeUx2czJuc2R2cE02T0hSMGtQSmRVdXNnZXk1c0QydUhYcDZHbV9XbU1Xb0FvS1JWUDVfWUZwNXl5VUE1d1k5Zkhjc3c?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVbGZOeFA2MVB6YnI2Z3Yyd3R6bFNGY2dPU2NNQTRuYUdDdFZ2Z0lDbTc4NUNvdG1FRjF2cUR1OXVuYlhwYTI2ZFpyMmRSN3NjeERFNFhiQ0xCV0p5elJsbGtVUjVGQXZRd1pHOWRQVDRNUVVHajlTUEVB0gGOAUFVX3lxTE52cFdZTnl6aTBmXzduUnJnal9wUXkzZktYSThSakxjLTRSY19GeXU2dEl4VG9jOEpkZUlZa01aNmhwS0NITmJhelF1NWE0NE5CNUJ0VjdXSzlnQVhoNVctMzJJdmxNamc5eDF2VXdEYzVRTmJTaFh5eXBoejFVaHlocDZQajBKN1RKLUdDNnc?oc=5"
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMUVVOWN3WVhtMnZjZHlYWE5iazRaemRDZ1JVekRQZkFoMy1meC1pdEpnYUp0Y0JXOEY4dVBMM0I4TVQ3WlhhR050RWdxYzZfNUphSUdORnA4eGlIRC1TSXdibnMwVkJLN2JiTW9nbWJGUjd4QWkxWXVGQXNjUmJ5NkI1S0ltZ3VMbTdR?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHp0cndVV2pYamNWRnVMczhueldLZlk0S0ViUDZnRmFxU0tQTnJPclpPV0UtdjNrX1JIaThjclpBMVR4dkJEbDBCcDIzWVdsMFU4aUhDWlFUWlRFVmk2N3Y0OERMUHFidlFadVRqZmlsTllTWG5ROU9TdHRBVnRVVHF0S1AxWEhy?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzBjSktfOVE1QTJ1dThsWmJjNWhFZjhQcEcwWUtEQkpjVEd5SnVTSS1jd3REbmJzZGg5UnRyQXpVclFoWVJyaU1rWm00MW54UWdGN1JEWHhEVThhbV9IalQ0RHZfVHpEMTExOTM2X3h0SVloV1hxX2pxYWwwa3NqYjVES0tVZjdTSlFLNjJxSzE4QktBUFFfeEVOLUE5T0FCR2c?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa0tfR1ZmZ1JObHNiVlRPS2Q2QlV4UXRPTHdnenMwRUQ2VTFEa1IwTXctSEF6NlhDVWpKY0J5eWVkUk9OM0hGY0hkYUJSYkhoSDZpb1dFaXRiRmVlanVpcmtKNWZqeUtOMEpjcWFBM25rbHVHU25IcHBETjMyMGVmUDRqbkNfUkV3Sl9tQXU5M2VpSmhTM3c?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVkFmaFJnVHE1WDJESUN4WHJXRGVrVGpjNm9BbUQ3LUVWLVdiNmY1WGFZR2lsSXBfbWlFNmJkUEFJalZLOVNKV1RSSTNMdS1QSERRTXRhcjRMRG1SMm1nc180VlBVc3k5VUg3UEpRS3M4M2I0TXdEaUtOUEVhSE9RSGJHSzdVdUJpbEl3eVJXa9IBowFBVV95cUxNV01vSDQ5V3BkNnU0a1ZHeXY1WU1ZaWZXdUZJMkp2dDFhdzg0Qk9lWjBRZ0hraW83M3B3ZGVza2t4bERGR1ZycW5ReUhSREdXMWFkcnhDc2dQamYtNnlnakdkOXhyQWoxejlYNHJ0Q1pCUnhWbEZEZjlIUmYweEZzZjdBTTBCbVpvZHZPX2xDQmF3RzZmdWVqMHZzMDZVOVJyX2Jj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYmszdTNYcU5VaExTdXVjREtKTkN0LWctQXgtUEZhU2lpWGRUN0VJVmJocGtaaG1kbjVvVEJXenAtUHBjcVd1cTRYczRoZzNJMlp2OHVWZGpXalJiLWVfVzBtMGVMT01VOGd4bThyTXlJdUFTOFRJRzNaVGd3c3RpNEhDNVlZdFplbW5Oa1BSYXRqSmtWZks5QWEtTkE?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWhaMHFncEJsQUNtUXVQNVIwbHBJZUpTRlFBVVV3VmN3X2pFdUxMYVVwa1JlSEl6YUxFeFdNVlRxSDVqUG9BV1ZFR0ZVZlNucUk0dUN6aU5Tai15TEQ0NFl1Um9PaVpTcmo5OU9QQzNwNEdBOTc1TFkwYnRRTkFndFVsM1pjNlZIWXhZRmY5Yw?oc=5"
       ]
     },
     {
       "section": "politics",
       "outlets": [
-        "WBAL-TV",
-        "weareiowa.com",
-        "The Hill",
-        "FOX 5 New York"
+        "Rhode Island Current",
+        "Chicago Tribune",
+        "KOMO",
+        "FOX 13 Seattle",
+        "FOX 32 Chicago"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Vote preview: Van Hollen, Schumer battle for Senate Democratic leader",
-        "Senate Democrats to vote on new majority leader",
-        "Van Hollen memo lays out reforms he would make as Senate majority leader",
-        "Senate Democrats to vote on leader: Will Schumer win?"
+        "Gun safety advocates defend RI’s assault weapons ban ahead of US Supreme Court hearing",
+        "US Supreme Court to hear oral arguments on Cook County assault weapons ban",
+        "Washington state officials to speak on assault weapons ban ahead of Supreme Court case",
+        "WA leaders defend state assault weapons ban ahead of US Supreme Court arguments",
+        "Highland Park mayor and advocates speak ahead of Supreme Court gun case"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWszZkU2cmxydGFwelhtV3FjTjk0QnBoOEdkTi16WUpzUlVycDRkdTJZMU1RYW1xMWZfdUxIQ2x2ajAybExjaktvdFlFbFNWZ3F4VE5HNHNMT1VHYzhqQ1dfa0FjdHgxN2hWRDhXX25yeWFxZzRqSjdoSGRYYXNfTVVSMnpZNWoxa3pzMExrUkZ4cG8?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS0hDT241VFEtRkVBWFBPaW1tY3YyWnJVU0ZmNTlMNDAwZW8zN2dtRlFMenlWT2VqWEM2Rk1NWU9qNkJ5ak5oTnB6V1BwUmFtNi1rdXptXzItNC1jdVNpV3ZFMFRJU00zeFp1VlNNVTFRVUxkRHd1STU1TmRsVHZTbkZBcVhTX0hTajF6SFVnb0E3dWd3UHFMX3pSdUl3ZjNDcmp6WElyV05icUJodk1DY3NnZzF1cDJwMWlCLThXSTB4OFhoY3JzTWdqWFRsYnM?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE12azg0TXA3RW5NN1FTczc3OTE2YUhuVHZRb21yVTVkcmUyQ2pXdmxEWnQ2cWdGZm12VHhwVUFWd2pLWXlKNFZjN0ZqQmxiUEk4aXd2MXpVWFV5QVZ6WXFtM3JzblVRVWJRODNZMVNyOHZTcjNBZGM5UUo2TdIBgAFBVV95cUxOcUVZbkhSZFQyWEdpYlA2Wks0eU80UUlodDlLQXd3NXpLeHR5dEI1bV9rWm4wZkd2X25ZNXR4MzNVNHctazZLaUNJQVJ0LWVWcXFJQVY4QWp2dk9yZGJGMzJfb05kRHU5SFNpdkFHdUI5Rm9TNHg2b3dIcUtMaEoxdA?oc=5",
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DN25HUklJdk42R1FYek5xVmlINkkybnM2WHEtSktWVlJaTE1YX3ZNUERfWE05b2ZZbVFqaFl0blpkRldoV1hiUWZDZ0FNSXprQzNaV09aYnFlZlpteVHSAWNBVV95cUxQa185R1pLT2k2T01YTmw1ZmdJcFlsTW12anA4MDdXQWJWQW1TdlVyZ0hKSm9BRm02NzBHV0N5eWFTckNGTG1aU1lGQ284TUdtTTFkbHYySTRFMnNWTUNMZWpJc0k?oc=5"
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSlZBa3RGbzFiX3duNDZWRUp4aEhOVm1menBKZlNXZHlmTEhRbXpTOG03N2FVNjBRdi1BODNQcXNOby0wTzM0cFZkWVdKcnY3dzRSOGlLNHZNbmlTZE02QVE0WXZodjItVGR3YTYxdFU1TjUwSy1pNWZuOFM3MHRjeDNoblVPdzd5aDVybEIzenRBMnpWWWU5Z2piN21OWDlaZU1ZWFhFdmtqemQ1ODY2dDh6eXRFS2xNcjNmNmJpZUFCY3JBMFRN?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyOU9oTlhZRGJhUVBQTlZ5cjh1RUdFSDRxSDM2NUkyRHBkZ2IxN0N6UEZLY0I4UlFWMzVNa2dIN3BFTGwybWFPVXdJejVtZVJwekJCRUdtOV9sbmZPWHJoc0x3ZHFZa1JFaTA0VzBTRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMDZ1eHdBbF9RdDRNY1NHdG9QUkZOX1BvTnNKbldkbnBnbm5EV2k3ZUlKMUZVOXV4WGp4NzZVRzZpMnQzTlVfeW82LVhsMEhEQTRlc0JiR2Qyb2JsOFQxWW5BbVd4cnhZYmdsbV85TGlxZUtpRm00NlRaM2RYSkZfSzdjNko1S0NIdWRSX2ppbmtvZFFXVVUxUnpLbkdUbFRNUWhubUFXREhKWWR6TzZoZk1uaU4zNFMzeVE?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFMmhNUVNra2VHS1hseUNoWHBMY0NzdU1FTzZpRF91TllmdjFIY1ZxaklNQnRNbTZXbmpLcFVmaDRMc0ZqNVVBaFBBS01zUG5nMzJLRmhpOHZHODljd3hlWWdjX2hodjdTRkR1REJMbG0?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa3BSOXo0clpqMjJlWGxTOG9nRi01MFpJb2tpU20yOEpRN0Y0RzVrWDZxc0M3S1FTdkJsUm5fSmt5NTM1bUF5UWVvdms0d1gtZDc0U01pRUxzeUExdnZ4WGJ0djlzS2V0QlVCODhYTGhpSVc5WlNJd0RGRlFGenpnN0RRaHlpSWN2N1k2QXdCRGhrQVdXLWtTU2tFVTROUl9GSEtCWWl0cEo?oc=5"
       ]
     }
   ]
