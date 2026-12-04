@@ -1,4 +1,138 @@
 {
-  "at": 1796324688579,
-  "held": []
+  "at": 1796378141983,
+  "held": [
+    {
+      "section": "politics",
+      "outlets": [
+        "WSMV",
+        "WABI",
+        "WVLT",
+        "Atlanta News First",
+        "FOX5 Vegas",
+        "WAFF",
+        "KOTA Territory News",
+        "WIS News 10",
+        "WTVA",
+        "Hawaii News Now",
+        "KOLD",
+        "WMTV 15 NEWS",
+        "WBNG",
+        "WLBT",
+        "KCRG",
+        "KTRE",
+        "WITN",
+        "FOX19 | Cincinnati",
+        "WLFI",
+        "WVIR",
+        "WWBT",
+        "WVVA",
+        "WNEM",
+        "Northern News Now"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips",
+        "Recount prompted after state house race flips"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWpBZEcwemVnTkNEZEUzeF9ZSml0SjBjbEFkSXNpb0wzMFgyRGItRU5JQWZYanRzRHVUajdMa1JGVmhEblJocEN2M1Q4Vkctb0swTmFvbEJteDlNS3Z3YUZiTi0tWjMwb3pTYUI2TUdjQUd3Rnd0b3YyZGd1YjR0UjdSbkRxMC1pQUpfbg?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPemxhYTJ6WTcwTXliQzZBbkpORVlOOThXMXNqXzRfcDBJTjNyVGpEYTFXZl9WSTRNNWdvVjVNWDBXa3N5NTYxSHhlNG8tTk9pTVV2TDFmRWFrbGo5MnE4Q3lyNVNJNHJMeFZQbUkyZ1YwSXJ0eW9WR2JXY1k5a0dJRnRhUFQ1b0RZbHBN?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGRsZG1XUU8xcVdEcWpuQ2M5VjdKakRlUjRyS2NrbkQ3OVByZU9obGsyRTVjVUk5aUlvbFJONkhoMExmcGVZYUpkTUdHV1V0cmFDbDNUeHNzSHRGOHo5NUcxam5OOWFXRnktM1kwTHVMRy1jTzk2aUxzcnY1SGtlYWExc29jVEViUTZj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXh5d0luWmk0WUExV1BvU01kaWxrZEVYeXJCUDRoVHNISXRfd3NTM0l3Ti1xQ3BqR0JrMEZwaV90UFM3TG1ncFdYTWQyOW1fUUZMZkVQNFI4bHJzNXZUZmc0czdFeUJUdDZRZVdOTHlPYWZXd0pjYThzUjlBQUdjTjFXZWxxT2l5aEZIV2MzanRjWk8zMTNvZk84RHM?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHFsNmVRc0tYeEN4V05fR0lWSkZ1cExYTXBrNDUzX0NiV2daVVBlMlhMWGFFNWdLcFJESUtKdU5Gdjlxd0dIXzF6MlJGdm0xT1hobzRQaWdfV3YyVVl3Y1ZWVUx6bHg2Vl9RdVhTN3ltNkRzQ1pPemM3cjJpOXFDMlJHY3U0bGtERGJWelFzamF2UWs?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTG1nZUY1V0JsU3dkVVlaV1YwSUZuMjNYdkZrXzNvMnFpWHpWVEVMTU5TVDQ1YmVyTDhUQmxub3Y5cTloRXFNZUpuRWVJbEZ2NzB5eFZEczVfS0w5YTVzeld2RE5zTVFZbmpZa2lXWTJMZVhVOGQ0cHlrWEgxN3N1a3BVSk1RYmQ0YzdXNg?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjViZVNocEREZUdlQ2xKYnI3MzlJcUFFenNiTjl5VTRRaWFpclU3TU42VXdReC1lb01lYjhyYlphc0g3NV9pa2ZCZFN3OHpFTVh2Z01tbHZ1MkZXMzFOejBtZGtLakRuM1hld1hocGNxajIxQlo4dnQ5NmlMNUF4d3VEMFVOdUN2c3Z1aUJYcw?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjhwUDdXRUJCRFJQbkxDLXRVUklLYk90YzAtdjcwaDAxNnJtTG9hekZneTJkVG13YksxWmo3bDl6TVBPUy1pcEw4SmFvdnJTbGVsWmFmSWk3dFpzQzFRZVVGM25rTWlUX2pqaXRQVVUxUUJQMW1QdzdFeEhiMTRTRlJ2WXNVTHR6Q19XZ3JR?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOekUzMlBRaTdFS0tfWUNYU3NtejBwbFd6TFJVa0xtUFpINXNVenAtaVB0UFZNajFlYTZaT1ZaZlJCVGtXMG5ncmxISkFiTm9rRVdUNGlCMnhvRGRwSi03NnVsX2N1c2Vyam9DSkhaeGozWDVXWjhUSzliMTNNUTJhQ2RUMW5ObGM0SUx0WA?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFFjdE1ud3pncm4zLWRFd1VoN25CUVJvMDlUM2xPZWhLUVI2TnpLMzl3Ymp3ZXA1cTkyNGI2MWprZGZub1dTd1hkYjVxYUlEZENTV0FsRGY3T0hhS19SbEtFWmc2T1VRaGNsM0V1UjdTMXdKSm4xWW1MZllRV0N6QVBBSnlCeklDRkpRZjYxcUhZeDZwNTMySQ?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWVViRktFZW9RX1dZNnlySWQzOHFoWmJuZkJUeWk0STVqSWVBU3BETld4REhna3FEakdTY3hRcFVCRWI4S2o4OHpId25iQUVFcjVNbDdlenEwZV93bWdWUWZkcFBkWDlqN0NNRlZDYlgzdmE5SFNlVzhYNXo2bWx0Xy11M0hZdnJRVE5BYw?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTlNSbXlZc3NaZjBUQjZ1RTJ4SFpDVjh5R182ckg1WkJDeTJiUW82cnlpaWt6dVNQVVR5dUotZklNRW1yZkpqM3hsLUZ6N19XbnV1dWgzbm0zb3gwek9zN0c5Nndwc3NjRVdGQ2haMjRYYWI0ZXBsRkF1WEhTUmw0U3d2NlIxekl0ZHRXT3VDVlBjbG1o?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzZGY0NaSUNFbEpPZ2tHQ0cwTGFUNkdtSTBXdmV3N0lDRk5Jc2llNlBHUHAtcVFHWXk1ZVphREpzQzM0OFNHQ3p2R2hGNlFZNjlmbjdJQUhoN19UM3dFOVdSdzRNLWE0Q25GaVRkWjBNUWI0Zi1ZZHdTQnItTEJ1WXlLdEV1WC1UcXdMRg?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkdEZFhiY09jU2I0cEZ1eDI2WlFqWWZSaWZ6eGI3MkZocWVJcTRCV0VJT0xYMlRZR0l3VWJoUmgydnNTVHl0RFJ4WS0zSFpFQU9xeVZZdVFMRE9fcTY0VGJWU2MzNTBwQl9mSDdlSWc5S1Nsa3dJQVBvak1TeC1pdVpfMjZDZDY1cG5vXw?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb29sdy1rVHk1Nm1PSTNjMjVpYkxCQUdxd2JGWk1HbEYyU2t5MlJsM19JZ0hhaVh1TmJ5NDFzakJKVFpZSTI2WVpTUVlKNTlxWkFuQl85cFJYb1VaRG1YWjE3ZHRMUGRJYmpoaGw2U2U2TDdMQ1RuQVRLUGNkTnhCR29naWUtR0hOSWQwMg?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjh0NTQ1RDROa0QzYVhJRGNzcS1VQlJRR0E1WGxMUVd0X3pPbGwyWDhCcVE1bnA3cWQyeWVkeVBVUUhZd25OOEQxRGxJTzlNel8zbWR6TVhXd0daa1dadHBaUXFraXlhMjZTNTB4SEpDeFhTLUhyTVVrOGxwREhqclZ2WDQ0azB5QTVfbg?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVlyS2p6bFhicGY4Y1owazN4YTdkV2cwYndkbVlNZjR1SFM4aWlNWkxJdWczeFJ4aXJyS2VnT2ZpcXN5YzJvNlBFVFBaUWZsVS0tT3Y4cE5ObzRETkh2bmxnaUp3UkFaSmpWZmJBdWtfZklzdG9RNHJlTE5VZWZEM1dpWkFra0pna2NWRw?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQndwbkdsSExFRE4wSzI5NnpVbTNZYTJzWWhERUxUaGJMLVF1OUc1a3JBd0R6UUNnZFh4MXdRc1JQUmlUcE95ZnhZUWJNcnktRk50M0lVOFFqWnBvT3FtSzNuVnNqeDJVeDBuZG1YdFBLanlQR3JseVYwa1l1OTZvd1lvUG14Y0ZtS3dYZDhR?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaExuNmRwcnBiUEFwcmRodlktM3RiZHJoQkNkTFIta2ZFUXl6bWxHRDRHX0otcFpZM3BxQTUtX2F0WU0tNC1ueWxxYnV0RlFWUzQ2TWQ4bmFkUnZMLWdGWll4YWl3R0JfY3NnbVp4Q0h2YUtZQTBiTHM2ZVhxUDBNYWZwSkhYSVFGU0FiQg?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOczFJQmJpSlZ4Z1V6aERtbXNXMVcxakd5blVzRTQ3VlNOZHlmakJxeGVYeFlIck5SclF3S3VkN2NCTXA2a1ppZWRYeEJZak1aajRXaUVsUVM1Ynpxb0VsTlNPTHdJdTZnZGVYdWdOem5hWGpiTE9VUDhrVEhoOFBQX3FyeEpkV1U5TkFyODNWOA?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWGUwQlE5UkFzdjVKTnY1Y2lDR2dUdVY4OUVWUldITmtSLXM1c1hNc3gzTWppVTZSQWdVT0JaMGpGMm9YcXhSdXZVRXVxZEJQYmRMVW1WbkxJRVE5VUxwUmJyd3ZjY3dBZkozdXh0TDJ5RDRVOEZCeTVjRmxmMzI2ckUxX0Z2YlNsVVRYTERIZlJUajJtQVNF?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkVfVUhWTUJoMXRzVk0ybUU5OFB3SHZ5MXU3SG5yclNMWDhxY1dRcHdnYXZRaXlaWEt1N1dsUlJUbW8yd0dZaGg1RWZMVGhQZlNyMGc3azU0YnhWdHhnNGkybXFKZUdfVEhSMEg4ZUd6aDFWV25mR0tpU2tkTVFuY29YbkljTHBLeVZuVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcDEyV21rWUJFSEJUZ1VJSGpETnNTT1lMMTFUNVItMUV3X08wZUI5TllJb3NaeUNSZTZabWVBcEYtalJvaVBYbHFtTXhkRi1oa0RCZm1hY1VtZGs1eW1NZXU2VHlPNjB1Z0lWYXJLdGs5R1RZUThRUWFPei0xbUtMWmt5TF80OUlIRFNtdg?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT3Q3UGxEUmROdi1nLURHSVlESFVMdWN1QWZ0RDRQWEo1M2J4ajBrdjh3U0ROalhKdzJEcnVTRUtKdnk5TGNCMVBxcjhsVWZmUnhYSHZsWjZKV0FHWUJLeWhZaXBMc0V4MHMyRHdYRjRPdkxUdW9wVmE0UWM0MmkwQjYzX0w3bTg2ZHZMOG5TQzlGY1hiVm5TYnN2bw?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "Radiology Business",
+        "McKnights Home Care",
+        "VitalLaw.com",
+        "WBNG"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "US House passes radiologist-backed bill to cut red tape in Medicare Advantage",
+        "House passes bill that would cut red tape for nurses working in multiple states",
+        "HOUSE NEWS: House passes Medicare Advantage prior authorization bill (Dec 3, 2026)",
+        "House passes Medicare Advantage prior authorization bill cosponsored by Rep. Josh Riley",
+        "House passes Medicare Advantage prior authorization bill cosponsored by Riley"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYTZoTGl5Ukl0UjB0Y1VRa2NIM2RVT3lNNUxjQmJBNmFTT25NaHFPTnVROWlXdjJrS09pYmg2Rnl3d0Y1YzBXaDJpdU9FZDdJWDZTcDhyMElHYTd1N1ptdFp3QkpJZGZzSGlWVHdvMjc0Q095cHZxYWhEUjlRQzVBUzkxa3h6TWJBNkd4dE1yUWFXRzhvRlhjaXlDQzdvN0xMWHNwNlZmSXdmU0x1OUNtRHN1NHVDbnV0XzFtWG43eGw1YklCODc5aXJvWUVGYWlZNFVRRUFwdnFCS2FrbjN2d2t3?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWJMN2IxWmE0eE5wN2hqOTFLd3I3V2x1YUljV3hoN3habU1ia3hrR1ZNbGkwQjM5b0xFYngxN3QwUVR1dWpyLTB6cGNuNEY4Y0F2M2xwcXRQaU0xMnF3Ml9DcFl2ZDV1VXVCNm1QRFZwR2s4NzNrVEUwYmFLdXBzVXNGOW9qQ2p5SGdXUEVIeFdRUzVVeFBHOVUzU1hzS0hHTHBtYk5UaWdua08zaGFxeUpaRHNadkNOb0JF?oc=5",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmVkOVZUdm1vNGdpTjdyUzFkTndqalV3MUM2aThDRE1CYl9yVkpJUlVDZkE3cGdVMkFObjIxOGpjeWRrZ0NUR3RiYUlFN1BiVERiMEZzUDdMMm5FTThuNVFnUkFlOTRRUDhqRUJjSmRvcTdyeTNmMjgybHY1aGpKVDQ5ckhvdTNqdlcwQzBtb1h5aVJBMlBjRV9DRjUxa1F6cUszQ1JlM3JtTFJkOVViejdYbE1xOXZ3MWx6b1JKclREX3lUTkMyanNkZ2hCbTBk?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1Jc3hKSjZoSUZ4b2toNkRETzI1cUZucS1zZWxsWkhldE5vNm5XeURmOENxMDJxZG9RaHV0YjRwUFVtV1JTS1VJU1NvRWRWdkNLQzktbHIxcHJ1Y1hudnc2YkNuTDRMRXI4RFR3REVPM3pYUDRvT25qdjdLanVIYkpDdWxNM2VZNVJjZE00SU12TEJzUTc2RWxGYkFUXzlPa19TTzExN2pXZ1J1Z0JsSG5scFBQT1VfU0o00gHPAUFVX3lxTFBmNE1VbzE3V1oxMHF1NVFyTjAxNGZLaDhDNm1oYmkxQ2JkcnR3YldKZFR0UWhwanl3OWdVbEtxRzhXM1dZM25aRHZiYVpYX2VfRG1OaFRvNnlZUS0ya3BlWWR4MEZ2bkktSWtaOWMwZGRzWWd1TVNJd3B0czRiS3ZKR3lxa3JuMmk1MHVuN0pSbGhMTTRzYjViVS0zRHdtaXlncE5hclNyZDRHN284ZWpES0FGY052ZnJnaXpnSm1ZbXhZVENNUE9tTldyX3hDdw?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2F2OVVRbF9sRzZ3YXZJMWZ2REVWeXRyMkU0YlJLUGpNWERCLVh0RGRLaFJnRlhzOGVNd2dMRTA3ZkhTWkFmYUktZ3hUMXZuZzlKdVljZ0pwdW1PNEgyQ3Jwd1ZYYkRGWDFlWHhpMnBlNDFQSW9SY2hzZ0RRT0Jjd0MxUlNNeDFKQUp2akpSNVBLbFdUbTFtY2xKSGNBRndLYXVrQzRHSTZjOFA4SUpzVmx3TmgtOXM?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "KATU",
+        "Oregon Public Broadcasting - OPB",
+        "The Source - Bend, Oregon"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Oregon Supreme Court strikes parts from gun law Measure 114, including firearm class",
+        "What the Oregon Supreme Court’s Measure 114 ruling means",
+        "Oregon Supreme Court upholds most of Measure 114 gun law",
+        "Oregon Supreme Court Upholds Most of Measure 114, the Voter-Approved Gun Safety Law"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbnBKaDB6dGI3QkRoQnI5YlVVNU9aRTdJdnlpd0NEOE1yejhBb2hmT3NHaTVCUnR5dGFzTWxJLTdUbHVYamViUEQxZDdZU1E1N1FtNG9rU2gtUG1qXzZJNVlmV3JYVXhzMzlsX2VFNVNlNW1YVmE1LTFoQ1J6WUZnZXhEMGxoOXMwSG13TEhRTUwtbkJZSGdraTJITU5HZTFab191N1dmTjZNY2xSQ1FpYWxkRmtIVlZmdVJ2Rk9rYkFLS0F3cjVkVHZiU19sSE5iWU5TYjcwbTdhZ2p6dDFmOW9ybVczWU16aWVpR3pR?oc=5",
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMkszYzNxNERTaUFNTjhmY2Z4V3hkWWJxTmhxcVVYb3JoS3BPZFVVMnJVZ2tvc0J4V29NRkZ5azZuOXUyU2FmUTZNYlhtYjdhSk9EU2tBaWJXdmdLQlc3cmoxaXBsd05adFI3Sm5CRXFLaWFJQTluSUo1UXE5c0Jya2R1dHI4VVA3Vld2bU9GMUpPYlRncS1ubVIyUDd3enVIMXZGOTZVZmZwV3hVNW1IY3BpTkhzMlcxNUlYeFJTamxYLWJfaHJJTE5LTUtYNGlUemlJT3FhQUlkTVhqNWRSMjlZOGVjdGlC?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU3hVM25xcFdDcklWZVZBZWJaNFlVOHc1WG5tOUpmQ2ZUOFQxaW1FQlNSMTFCM0c5VUdqMnFhaDRQTlBCOXNJU1VLXzgyQkstX1JaRVlUd0lRcnQ3a1RFMXZ5X1h5OFIwcGlKeGViQzUwNEZualY2VW0zSGpja0NDMWVjNTlweG8wSll4cV9HVjY3UkxmTHpJbEw4VnRBeXJSSnp0NktqcF9UNEd4b1RHQ0NKb3U2VGZMcHVGN3lMZThlVTFvZDVoemZfaEo?oc=5"
+      ]
+    }
+  ]
 }
