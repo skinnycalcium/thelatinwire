@@ -1,4 +1,62 @@
 {
-  "at": 1796464087735,
-  "held": []
+  "at": 1796495996310,
+  "held": [
+    {
+      "section": "politics",
+      "outlets": [
+        "Yahoo",
+        "Listín Diario",
+        "Minuto60",
+        "El Economista",
+        "Primicias",
+        "MarketScreener España",
+        "La Nación"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Un agente de inmigración hiere de bala a un hondureño en EEUU",
+        "Agente de inmigración hiere de bala y deja en condición crítica a un hombre",
+        "Agente de inmigración dispara contra un hombre y lo deja en estado crítico en Texas, EE. UU.",
+        "Agente de inmigración hiere de bala a un hombre durante operativo en San Antonio, Texas",
+        "Agente de inmigración hiere de bala y deja en estado crítico a un ciudadano en Texas, Estados Unidos",
+        "Un agente del Servicio de Inmigración de Estados Unidos hiere de bala a un hombre en Texas, que se encuentra hospitalizado",
+        "Agente de inmigración hiere de bala y deja en condición crítica a un hombre en EEUU"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNanJ0cEo1Mlg4djE3d1poM0RsS3Q5ajE3MGUzLUhZUFJGdUkzdnVHT0J3RmMtSVQxNVZrZ0xQc3ZUUC1lb24zLXA5UjJldUpRZDN1UnVkOG9ZVC05cktLQ1BKN2Q5Z05NN2I2VEpvZF9JcWd6TUtrTHBBNWFiTjdnZmlRZ3o2NG4zZDNvUmRkWlU3WnVWSGdIY0NoTWpGUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1Zzci05cnptVjAwekVCZGhhTFVkV2ctS0ZEZDdUV1J1U1VSeEhPUGRCdk91R0dSUjFlM0xkN1VTa1JjalctV1d0bkJFbEJLRkpCSzY2aFRZTnBUc0FYRlNaS0xCRTF5THdkbEg2cUVRbGVIUHNreVgwaVZUaGQ5VmV1Qk1RRGVBWkh0cjJJaXpRNnIzamRSNjl3SE8zUmxfaGlLcUM1RWJIOGxSNlhxMzB2Zms5TE9CdzNXWTltemVCUdIBxwFBVV95cUxORC1FRHdpQTBabTRYLWl4YzJHeTc0WFhjeUdNUlAzVHVlZHhXdzJUc1VKZzJyTXBwcTRGRTNuT3NuNTkxNUZnTW5rTU00YUNJMm9iSVFHNXE3elJhcmtUSFVhTUUzRE85bjNHLVl2TUJCZGNQNE04bl90eFBicUpHZnhYcEZWUEhWZVBoNG41TWJ6cTh1dTNlalJIT3NFRExSYm9wMFdja2tLaC1GMzBJWXJoeS1yS1A4VmN2Tm9TTjl0M1JUVjZn?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkNEWkhJUnpNbmZJZEx3SDNBLTBUODIwXy1zQzJKVlo0QkR4UmZMc3VVbFZUZkhWbUNORzFyYTBwdmNrRU9vX1NFTEViM2d5cm0wOTJQQ2YyS3VnaVdrY0RVbG1yekZCZi0zZnNhNmFTTjBhTXgtczlqY0dDb3lLU2tHREh6UFpxT0h2d0VVMDhZX01lb2tXRlBvNGtUcXFJ?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0o2Q3VQWGpyVXUxTXpEQndMWjAxYXgydDBKQ2dkMHZhNUhiOVhuYWdtWmpabUg2TEY3YlNyTGlOT3VDWU5HZnpXaW5HVDBhYUFSZGc4NXBVb3hCYVJtcHNJYTY3MUJteWZjWFRmWFppR0hyemNQS084UjlNWXNQMzl5RkE2LXhTdkdhc0k3bWdCSjhreHVDVE0xTzFUb0RlZ0xLNHJqenFwb1dENmpJZEtyMTBwZzlzQ09XMjRrOUVheHphMjVaNVlHYS1aUdIB0wFBVV95cUxPanVqZjl6Vm5KRGZJNUxhSUo4aVFiS0Q0MldxcjJ5X1dWQnMwMDBZNkcyWEFNdU51NXA4eEF4WWlSelVXWkg2RmptdG54QTlmV0puckVNa3l6dzYwMlBQMUJHUnpJQ2JBTm54SlNzN3lhMVB2X1lSVFVNOTlCNHJaMTNKa3pYSUROeE11TGpCTG9lWV9zRVEyeXpzcnZmaUxwd1ZybmZ5SXJhVzlCdzM3SXo2VHRJNjBhOThqSkhJakxmRnlKTGVBN2lucUJ1QjAtaGMw?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxONkVwYUt4bXp2NlNpQ3Z0WHlmTjl0NjlXS3BnS3FSRVN0dGgyejdGbldET3ZnMnIzdkE0eExMbUhJeWltQkhMMVplSEtkUU1GVHFqX3VRZmFSNzdtODh2SnJBTVhoaFpqVWtGUDkySlRyRWh0UDVJY2FzcmpuQ3JoUldVRDlPMm1iTTBmejJyMkFQM19zRHV0M0xCQ25lUlYtYmdBLWY4dDBoaDhoQTg4?oc=5",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTzV2WmRBMWVqdXFFV0hidkxGSU84MUZyNTJHN0hUbVI5eVRfRXh6aF9WakdzTVdVMXhfdG5OUHdJQlJuWnF0d1kydlJ0aDJTRnJGLVRBMXZtMDlUelpaTlM2VUQ2eHQxYUEyR2tGOWlrNmVRdFRlRHU0dDdEN2pZNm15TDQ1dHgxTlBNR1llamZsLXFHbU9rX1F0ck5EV3V5M0lzbWJIdXp6bVg4bG1VamZyWlByTDVGd1RTVkFXWktlSFc1blBrRENvanJKaV9BaEpadEFtRHc5Z1k4Q015WFc0VndZdktOSjRr?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZExwZ3BQWEgtYzljLTE5YmszNlF4aTAxZWtFaEN0UER3UUh0TEtiSkNtUDBsaDEtdy1YN1V6aHRqT2VTUEJDMlpWNnhiV0ZfN1NLRWRTZ0xUNkRjbU9ocTRhLW1vVkV1a1I2dDRXekdXcGFDdHlKdFBzSzl0bktoOEtZOENfRnNqNC1QcEEtT0ZTTDR6VzZ3QzNqdEcyRk5lZHk5ZEI4VmRnbmdzaUVHS05CNzRxbFpWQmVHXzVSVi05TEYyTVp5M2l6dVBDQXcyakdpcFVB?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "Carolina Coast Online",
+        "Montrose Daily Press",
+        "Davis Vanguard",
+        "Community Newspaper Group"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Supreme Court to hear arguments in Washington parental rights case",
+        "US Supreme Court gears up to hear third-country removal arguments",
+        "Civil Rights Groups Urge Supreme Court to Protect Immigrants’ Due Process Rights in Third-Country Deportations",
+        "Supreme Court to hear arguments in Washington parental rights case"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGJzRW5TNzFGWkJNNjJFcmhNdnN4czFwX2xMMnFhSENvY2l3RnYySU53bDhwdklaZnhCOC1zS0J1a0t2bnR3Vk91X0JLaGJFSWNHNDhidTNMLUhIZ0pFcGZOb25YM0dCN09LSzR5a2lkSEdGYVloRGJTQm1BUmZPemFSUExZTGp1M0dHT1BzUExjUWdCcWJKbjdn?oc=5",
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVBfN19SdWh6XzVGcEhldDRuLXg1OHpGMm0tcjc1bUxUT2M4WG41N3lvclBaMFo0cm9ONVNkNGp5WllubThfUDlsQUlDUFF2MGdESXdBM2pnNjNGeVJRMV9XVXA4a1IxWm8zOHY3UF9STUhJRlBFNUNhVXhwMEJoTEhCUEwzWEVlenVYanB1amhWS0lfNUhYSXUtYURSZXRKLWZYYmJlUE51UUlMVElWZXZWQ1VvSHVKMVVRSWZ1aVBzb2RGX1pwdnFzTmdZM2FKNHFPOWhzRkRwTU0yVnBfbVJEak0?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zQi15VGhhNFN0QXdqX3BqbFhIU04tVEdlemt2VnFTdVZBak84Yi1sTzBnVlNTMkxLeDVIYnpfTzB4VjF3d3FBN3hxOEZfZU4zX3l3bDZpejRJN1NYb2tiZlFGUUs2eld5c0s1U0p3aldVa0hkRFdDR19kSkFISXM?oc=5",
+        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYTJzSU55MXpPSUplcU9laXhyMUI2bllOZ0tXbkdjbGU2bFI3ZnJIeG1XOFlWSGRoTlZJMUNqRWhTc3MxbVNVV21CbndSZWg1bEw2NnZvakpzRXAwNHZWbGI5VDlpTnN0RHUxb0h6VlJmajRWV1FROWg4cnlLN1V1Q0l6X0hwR3ZiaGFON25tNllCbGs5Y3JtZzY1VWJTYmtoY0hKTGdHb3JzRTdKRkNrazE4M1MyYW04N3NuOFVaMHg3SUxNNFJ0XzBaVHh1SmZPNERCYjh3SmVoSjBHdl9LQXZydlZnLWFiVGhibDltVk9TQUlFbWRRWG5wSVg?oc=5"
+      ]
+    }
+  ]
 }
