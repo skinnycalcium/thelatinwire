@@ -1,85 +1,31 @@
 {
-  "at": 1796410167010,
+  "at": 1796434591834,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "WSMV",
-        "KXII",
-        "WAFB",
-        "WIBW",
-        "WSFA",
-        "WCAX",
-        "Action News 5",
-        "WEEK | 25 News Now",
-        "FOX Carolina News",
-        "WTOC",
-        "KMOV",
-        "WDBJ7",
-        "WBRC",
-        "WKYT",
-        "WECT"
+        "WBFF",
+        "Indiana Gazette Online",
+        "The Daily Gazette",
+        "Iosco County News Herald",
+        "The Daily World"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips",
-        "Recount prompted after state house race flips"
+        "Supreme Court Hears Arguments Over Assault Rifle Bans",
+        "Supreme Court to hear arguments in Washington parental rights case",
+        "Supreme Court to hear arguments in Washington parental rights case",
+        "Supreme Court to hear arguments in Washington parental rights case",
+        "Walsh speaks on Supreme Court assault weapons arguments"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWpBZEcwemVnTkNEZEUzeF9ZSml0SjBjbEFkSXNpb0wzMFgyRGItRU5JQWZYanRzRHVUajdMa1JGVmhEblJocEN2M1Q4Vkctb0swTmFvbEJteDlNS3Z3YUZiTi0tWjMwb3pTYUI2TUdjQUd3Rnd0b3YyZGd1YjR0UjdSbkRxMC1pQUpfbg?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUi01ZzJhbG8xcU05cE5pZXZmc0tHVTljVDdnS3k3R1JxUjdpNkJyWGdMNTZvbExIUThqenVQNUpzNWpNeXE1a3I1YTNTY3FJc1RGaDNDTlVKbURZR2swSHNPU29OSDZWc0g3WC1DbXB1ZHVIdERwT0JzUVdzb3ZRV242X0tScXBwcGdjbw?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUEU4Z05FRVFWU3c1SUlkaUtlOUR4M3VlVXdGMUlEYzh1LU1RUDRoTWItRDZXaXZZZ3FUc09TZnhrUVNYeFNYSjVIWW1JWkYxNEtDVGIwWnNuVW5BTFRkOXVGVlhxT056Q2RKdjJEQjduTE00RXkyTDJxeHpzbHpDWEJBdUZNNUUzT09aNQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbHVORXZuX1NKTFpRWWtnejRKTkVEYXBBTjFHeEJrU28zR1lNNHplMFhHa0ozMjhiOHhzcVNpd3UySmduNmpYRWg1RG1oc3RRblRaT1lVNEtVSy1WLXRienkxRU5OU29WZUN3SFRvVmFxR0VWbFdUUlNxM0lVYkFBSFRnamp1bzVjV05zTw?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGtVVXN1X1RJWEdGUGtxTGxmcmQ3MXRVdVVXUGxyRHVlUHhpczV0ZUZtcno4RThGZWc3cHFIRnJQZWM2c0dQNmR0cHZhUjVnTlZScHFwamVlVFFqajFzM2pucEVFZERWR0wwWUdDUlc2eVVhbV9oaG5qNGZVa1RkcGpNa214dVl1S1hVaQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZVd5UGYtZFE0NDVjTDRJZU5xeWFDNmF4U2Q4S0JobTdqa1ZlWWVxaFZJT3YxaUZxYmZBQVMyY3hyV25vSEZvdllqcjNYV2NQanI4SHNtQ0pLQUdBeGZWbXpKRVpfNmtoaUpDbElfTjd3ZE9DM3JwR1F6RlNwQ1IzSGRrVGNDaW1hWTNnbQ?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHJwNWljTXExMzBkQ2QwVjdVZkhKbGd2OVBYQlBzdnlUVVJpVFJPcThSakU1WnpLYUZsR2dDNjNmSjNYMHI5MzhZMG5MT1ZKV3E5OHJvR0ZjTGZkQzB0NHNHb3g3VkJrMGlSdV9FaldKNkQ4V0JrbEJsX1NBSlpsYmhzWUhQNXlMNEhUeEdDT2E1YjNRUFE?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcU16M3YtcHVJajBsNGl4T1BQSWVMUmlvYzVJVTZ6UEZ4ZXZTM2ItRW9zTGhZVVpzem5hUkRGMVJvNVZGZnFwRWtWQ24wOUZKQkJqbFVYWDd4ZUhoNlpDVmstV29KQ2NVU0E4WUtqZmtjeTB0TGhUa05hSEd3RTNIaXNPYlcwd0c3dThXQmlrTExVaDg?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOG1fbmR4RTZWYkpkYUx6eUdJa1pfeTloZk5wNWQtQnRvQ292amlCZW9nbklINXh3Sm1oUnRSWENhVExOYUUzYnRnMHgwaDQ0V3ktU2JjMF9CdkZZdmpQNlJBZ0l5QjFDLXAtbGlsVXNjYmttcmVnLTBzRmFhbGxuY3Y1X0h1Zlp4Ul9yWjRGVWNRY1dCSXc?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLUNqLWJOQjlsRl9Sc2ItWnoxcm0tTDE2OWZWUHpMVFBtUDlQMC1yeVFfYm56X3FITDdvdXBueFQxazBsTklZY1ZNWE9uQ2h3MFdVdGdTSC1kaGlJSzlQd2h2ckltQW5NNWo4ZjBBazRnVE5Oang2NjJHZFBLRlE2N1VTNDkxT18zTWJpSw?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNWM4cUgtVXFGeUF5VmdzYUVnZHdWQWw0TURQTC1xV2MzOVZoM3hMSFM3UzB2UHFNZGtna1Bsc0VxVWVEZ3JKcTlrTXhZcjdmMVMyVkpXX3lUU0tvbzAzVmk3OXJZcDhjZVc5NGlCMlpiTE03SE5DSGhnamo1Wkd6ZmR6ZDJELUhlQzhZazZub2JrdFBaamc?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMVlfS0I2ZEpVMk1pbldPSGY1MnVvTE44WHdwbUFDLUZqODV4NWhQOTc1UGVrMWlmV25OeHNUcDhIQlhLbzFBT1lORlpBX1dhaUNIenVBbTAzYm1MZmt0NFBCcHplUkVYcjIxVzBZbUNOdWZsZlhXOFY1NjBkNXRoYnVSa2ZXR2pvb1N4Y1VB?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjdiMGtPaDlKb0Uyd3lYcmUtTks0S1h6enZZY09wR0tveV9BenhEVDRRYmRxZG5BVndaVHZ6M3Q4UzU5WTJDaVZQV0xyR2c1TEsyVzNzc1Mwczk1a3RJUWNnTE9KMnQzNmxyUE5RaHE1RFBMR01oV1JnWEZXcnJHV0N4RXBsRHlLRExwUg?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZllMSnFqM2ZhRUNhenZ2UTJnSlZMNm9rbmxZRkhvVHczekVobjU2aGtYOTFSTm9xNzFGZ1lYT3JpdUlqZzdFbzNxUm81VXhRN0RoNnlzS3JNMk9EX2ZSMVY2RWkxeGxWLVpVMm5TUWZqbXM5MkRWTi1XaENzZHppS1Z4QjhyNFlnVGhRRg?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHhHNlhUM1lyUXV6ZjFKdi1uTmJGWjFFbGFiZ0VleE1hdjY0TFZWVDFwWDRaMFFjMnNBWjNjcGx1YVBWYmQxYTh2cE14STFzeWtmTlFaY2xja3FuWjczSFEtVVRXQ2RBWWcwR1NNVTdDbWFyUm81M3ZoSmVMdUxMTTd0UngzRkFULUlVMw?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "Macomb Daily",
-        "The Killeen Daily Herald",
-        "Temple Daily Telegram",
-        "News4JAX"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "Democrats ask Trump to rescind executive order on federal contractors they call a ‘mob-boss’ tactic",
-        "Democrats ask Trump to rescind executive order on federal contractors they call a 'mob-boss' tactic",
-        "Democrats ask Trump to rescind executive order on federal contractors they call a 'mob-boss' tactic",
-        "Democrats ask Trump to rescind executive order on federal contractors they call a 'mob-boss' tactic"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkRoVzVXQ0RrS3RULUk1dVotbF8wZTkwSVNwSXoxRFUyOGFHeWhlQ2luT0JUTVNYRFJ5ZEkyYl9FYjJGT05WTTQxaWc4UWJ6NndwdGFSMU5Pc1E1WTdIN2hFTFpuamkzZVdsZWpMc3d2RXJQLWVUdXFRbl90cDdDMHBQTTFxZkZXSVdwSUlR?oc=5",
-        "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdkNHTnd1UU5UcEVQTDBEeFltRHR3aWQ4Y3Bad0JSRnVnR1M1WFMwbm9ueXc3R1p5c1hvR1R4dE5FWVZ3OFl2LU91b0hIV0ZSd3VlTnhNY0pPYWRoRVNuZnhMelFuYjR3cEVoeU5kWlQ2c1RxeXJlcGxQcVFmclJCMDdZWW5EMEJjSEw4TzUtWDdrOEk5NTc3bDd3Rlg1Wi1OblUtNEtrQVZZZGVOTzl6TXlIaVlCVGRrNk9Nb1RzSnpUV0F3VGphWTF5X0dpYU00U051eERneTNYdURlV1ZVMlQ1TVJ2SDd4X3EwU0VkUTFVbVpsWHk0X19iUGZsVDZFbGc?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFZnYlNFdXJONklUT3Vpb1plVms2b3hyM2xIcXFsSjRrdnItQW5nUlhMRU1yREUydHpMTFBYSnd3aGpsODJCbkZQeG9xTUgyemRzY2xZbUhZQ19kcHRHWEVLUWZURTdDMTJTR0pKa3dWb2luc2tnZ0w2R0M0NjlRcS1yQmNvN3k3WkNQT0txOW9NUkVBZWc?oc=5",
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU1N0T3ZIbXBRS0JmQVkzWlFaMVdwN0pvLUw2ZFZyOGxyeGhscEJjcUFxSjhnYW9ZR280SDMteUxuNTlDNmtFOEFhT2xXUEFmamF6ZTdIQzVkcm1fYlc3cGdMNVFxYzZsUWdsdmlLT1FEMVBlNEtGbE8zbm9kOF9ZWjUwQ3BVQlNSc29BVGhOeHI5NXNraDBSLUpudGZvZUhMbXNEdWpETTlfTG9jVnJkNXNQSlFfaE1IMzU2Vy1GSzJoRUZWWTNwLTFmbmM4UllYYXBWSWVXaHI0dl9vV2NWWURR?oc=5"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVkxEaC1hQjQ3T0ktUWthS1BhR3VENDVZdnp4OXl5TExlSWxyb0VKS1dBYWlIbklQRnlmMU1RZGNoWXRrU0tTYzdfUVdPaDNLX0ZTcklnY3lSNjRyRUFJQVlIa09YZFZsdUJnZ1hOc2NFczRNUjFNZGwzWnhZVndKNkFzQjNwT1NrRURHaDdoR0NFRmdJT2ZVLQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNmktSWt0MHNFaUsxMVRMTjVaOHlfQ21PX3dmYkxHUkx4UDc0TnBOcnRrSldoYjFzRUx2RjV3S2VTQ05ZdnZTWDFIcUNfYlpOUHl5LXBpb0NNTEptRHVDdEtWbVh5SmllUnBNOWg0WGV3NmNZeEMxVzh1T01PcTk5ZlBOVEdZQlY1azFmMEhLWDBhUjJ6eFhvLU9ITy1VSmNHVVNJcHFIN1A5aUl1Uk9nTUtKQXNwQktYbE5ITEZwQjhNY3lGTUtMOUVZZ0tOVWpLZm1HaEswSkdPQjdIVHMxbl81U3RyTHp4ZVBSSg?oc=5",
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQkk3Mi1vbU13ckdvT1NMYl8zOWI5T2pDbTZZWWhVODBWbEdZczItS2JaRng3WEZlaHphbDhCbjdkbFo1TjRscFBIM0FHZGtkdWgtUlVIYjBVWm0tekhqRER3V2p0UGRRcW1MSVhIYXdBV1hibGYxX3Rsa2lEVU5iNGNjOUFEXzZweUNzalRZaUJ3UWtZeVVGMDMzN055VmhuQ1A4Uy1LYXlYLXgtMmlhbWN4alowV2FWRFVwaHpWbzd2blduM05zanZkZ3hRbV9vcG80RG1CVjVKY2REWFphMmRMa2ZWV0dsdzBiN1FvSno?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS05tZFdobVgxa2NaTkdkc3FWdVJvRC1jNHJRUVBFT0FleGp3OVhxRS13MDZNUFpxSzBkdHZYa18tN25nVDdjYjY4Vnk0bExwSFVuMlRUUTZuT2JSYmE1UVg4REhHWkJ0bjFfc2hldW94YVJETkNVWU5jOTBtYTlRQnZTOEs0V3ByaXVMRmV4czI?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNR29udi1RaGF0MkMzWVZEd2hKZ0czZC1sNUhHcVowbzdBLTQwRENnaldZOGdDd2RyZDBEbnc3SkdwTFNBamlyeENPQldtR2JIZHRlZ2J4akN3VnAyWHFtZU1ueXRMMTJrc0tRRklVb0lHMlFlYVV5QU9mSzdsdmRTM3AxdHlaOXNJUTBQZXBOWXJFZVhOM19YRlJDWHVkZw?oc=5"
       ]
     }
   ]
