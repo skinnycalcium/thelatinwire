@@ -1,27 +1,49 @@
 {
-  "at": 1796617644051,
+  "at": 1796659361385,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "CNN",
-        "The Washington Post",
-        "NBC News"
+        "Citrus Industry Magazine",
+        "Theodore Roosevelt Conservation Partnership",
+        "Oklahoma Farm Report",
+        "Senate Committee On Agriculture, Nutrition & Forestry (.gov)"
       ],
       "lines": [
-        "left"
+        "center"
       ],
       "titles": [
-        "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company",
-        "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
-        "Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law",
-        "Todd Blanche says he doesn’t believe Jensen Huang, Nvidia broke laws: Full interview"
+        "Bipartisan Farm Bill Text Released by Congress",
+        "The Farm Bill is Here. Now Congress Needs to Pass it.",
+        "Bipartisan Senate and House Ag Leaders Release Negotiated 2026 Farm Bill Text",
+        "Senate and House Ag Committee Leaders Release Negotiated Farm Bill, Call on Congress to Act"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5",
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa25NaFd2TDlFdGk4akpBbjRfRDFXeTIzZGwxT0lhQnA0VVFRb004OVA2TElocklVVUlWNy1vQlNTcXRlRERvZ29tckd3alhUdWMzajdURkhaLTFVeVYxeFBjTW01aWxQY09xbmYtbm5sT1Z2UUdDbVlhY3RlTTM2dmljTWl3M1NtUmZUaFg1ejJPOEtlVVRrS29pVm5yaktSMEVmalEycDEwaVYzdHk3WHpjVW1Tc3Q1ZW0zZS0zNA?oc=5",
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeW11NXZ0b3hjVGl1Z3VXZnRaS1JyNElqREZXNTNnSHItZ2g1ek5PeExtTm9Ca3BvSjNiUkhyS2QyUERqb2N1dHJUd2ZIUHhBTm94Z3ZqTVB2U1VqTHFyWmc5UlF4alIwazRmZDlFN2FDb3BiTXljZDNGWDRiN3FOZ1RwUVFsM0dER3dOYjh0eGpOMGNxRGkzLV81S2JvX0VqeE9LQnhZMlhrTE1rWmRBNi1Hbjh6V3g0VDl2b0lvc0ZXcndFMFI3LW5lS05qbmV0R2RuUnFxYw?oc=5"
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzlCOTZSb1RhczV2bUxNN0REMFZZUklrWTlCcEx2UFNvdGVwVjV2ZnVGU3NxZ000aEw3cHN4N1M4UmFEWENCSXJVMGczOWlvaVU5ckIwcDRmZE12STZQZFBTVUhIb2R2LUdOR1dLWHNGU04yMVMzY0dWVU5FbV9RTng2M0dkeEkySEE?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRTlQdUxxVmF3eEJOODhpRmQtc1J4c1BKV041RkpXUkNMTlM2RHZNUWlHOGZWV0lhdkhhUzBrM2NPZjc4anBjUTdMYlRVQzYzdW8xT2NqU09CREcxYzgzWGtkVUVJck1sLUZabXZBZ1NPQ2FwS2xKVGU2ZU5Dd3JZbHNJTTI2NDdVVjRlYQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FUWNzMTYydFpqZUhrekx3cXlWOC1qWW1KZ3M3dEdCNjBYX0lTUVZxc3I3RTI3Y1pxaEQzS3NwdXladVF3Z2xfWkszUzh3OTRLaXJhbnBETllOa003NWVz?oc=5",
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcFpUY0xFOUUxNExkRXZMeW54S2NnaVZGaElxZ0pzZFJYSEs0ZVo0ZndVSmVIM010aUpVN2dwMnpvRzFKUlk3LXVPa3BpSkl4anlibGlBb1VGZHAyTGl2NXhVM2hWbzJFS29iSUVCWW5CeDdZNEFnUHNLSnUxRFBVWFBUNHBxaVpJRUlzOUtDSU9xMERGMjlOLVdYenctb3drcXVGQWpiRUUtQVllWEp0cHBkQnp5OXlRaWloQVlSU2ZHeWtfdmNMQ0x1NWQ4cllWX1BGWkZVZW5PdnBEOHllUnFQNTJtaVU?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "WTTW News",
+        "WBEZ Chicago",
+        "The Hill"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "US Supreme Court Won’t Hear Michael Madigan Appeal of Landmark Corruption Convictions",
+        "Supreme Court declines to take up Madigan’s corruption case",
+        "Supreme Court turns away appeal from ex-Illinois House Speaker Michael Madigan over corruption conviction"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFdjSUxyMFdvZmN3T2lwVUZSdlJ4R1ZJOWRCSFlFY0RYaDAwOUVYc2UwS1pTLWVnSWpSYnZKbEF1ZlBfUWZpYjZSZjFvX1dNbTUwTnpXZkZYQ0NJRERTeXB4T2d6RDBha0ZaR0tSNDMwRGZRcU9INFhDeGlYTVBoZ1FuSDNqR1QxU0QzUFJHR01uQWtSNGJBUTdiNmM4azByckNJOENqU1pjN2lFemRmbUhkRHJLdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXBseG9IUVJaT3ZqSnNCS1h1VUVGUTlsb3d1WHVjTzdBMHFOWk1oQXV5R21RWUIyR0pPSkNtdEhZdG81bU5MWjR2TFVkdkFHM1pKdzhpUnU3ZDBXRFVrVmVGZ3BxVGNQMEtpemRPc01kSmNzOERRZGhwZzNxekRfUXhuNzJEYUJYalE?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmx2MURMS3pXNUZoX0JHVXVid0RWZEtoWXFKVkwtdjExZXQ0emR3eThYbnk4UHFvc2t6bWZxQUFkTkhWaW9ERzRDTUhDSlYtOGRlb2QwVWtiMGVxZmUyQmRiMFdWSFBubGp4WFR0WWJFVnBUWTNSTklENXUxVlcwOE9ZTndSNkdEMkHSAY8BQVVfeXFMT19DUWpONHYyNGJ1M2hHNlFPcEM5aEtIQ21xSWJJZUpxdG1KbVRfY3hiRUwySXY0a2hpb3B0N0ozaXRxbXhZTnhNZkZQZnc4ZjJFSHVxNEY5Y1VMV1NvMVBDc0hkR0FBdF8wMDh5eWNRczhxMGJPdndHSVh3YTdHLXZuYmdiMkRkcWJfMk0wdGs?oc=5"
       ]
     }
   ]
