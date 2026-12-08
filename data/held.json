@@ -1,109 +1,28 @@
 {
-  "at": 1796706124541,
+  "at": 1796748260245,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "WTVM.com",
-        "Gray TV",
-        "fox10tv.com",
-        "WOWT",
-        "Alaska's News Source",
-        "WRDW",
-        "Valley News Live",
-        "AZ Family",
-        "WTVG",
-        "WSAZ",
-        "KTTC | Rochester, MN",
-        "WTVY",
-        "WTVA",
-        "WMTV 15 NEWS"
+        "Quartz",
+        "CNBC",
+        "RFD-TV",
+        "Gray TV"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Justices appear skeptical of parents’ bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law",
-        "Justices appear skeptical of parents' bid to sue over state law"
+        "Congress reached a bipartisan farm bill deal for the first time since 2018",
+        "Congress eyes first farm bill passage since 2018",
+        "Farm Bill Deal Reaches Congress with Producer Changes",
+        "The farm bill hasn't been updated since 2018. Now there's a deal."
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZXktaWc4TTk2VHlNOUdfNk40VDRmczlaazNTQkxobmZmUEpna2lEeldXdlp2VktpcEYwdU1iN0dvcmY2WkxzRVphd3dqSlZRWTJGdEYxMHpnUjRCQzdTZTkyOWFPMm9qY21YYW43cWZYZlY5eHYxZ2ZLRjRBRFdYSjJKTkxfVG1hSmdkRnZJWk80NlHSAacBQVVfeXFMT3dsd0ZyX2RUS3pER2ZOX3dKU055YkxfcXNHZGtZRWRjN0pIWmF2dTlIckg0VDlEaFJYQzJSaXR1V1RVbXZJcXFxSTg0N29PQmhGZWN1Rk9jTmpHeHBENXVhcGpDZzhtakRSQUQyYWRXT3hiX1F2Q0tobTM0NGh1aEg0ZHJfOGpGSXRxdDM4TmZGTVFxNmdVQ2ZybGNpU3VCaEswVktxWWs?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjRjNlB1NEt1MmVJSkx0bjlkc1FpbGZISHVKNjJwMXFNNnRqVmZWU3JuYXNYTjlhdFE0NWNlUDRRN3ZmRGFGUVEyZi1MdlZWc182VVU5dDJXcjEzTjdDN2xTR1JHT2JLa21RS1pCNGNJUElmWC1Yd0RoZmdKX1dZR245RzZ0M2VEZzV3TEtjaXZuaTVqZmVUZ055Yk9sZU80YUpTM1I5bw?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXRTUHU1WGZYRzF0SHVYUGRhVGNteklRUkZIclZwQU91MHJCYlBRdUNMM0RwUkV5Uzlfc2VCTFgtWkUwV2JwckZqZkZnZFVlc19TX2ZVWDBFYW45R1BoUzdJWEVGdE12cm5LQ2VqRDNWcVlDSzkyV2N3aVBUQUhpanhEMHNhdkVJUUdwVGV6YUQ1SEZiN1ZVblhGTVNzSWs?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFJmeXRvcGhwYXVMODY3eEhaN213R0dCSkg1S1FxT0pvT3E2TmZaR1V6RGI4blRkcUZ2V0lwaXpSSDhnQlN4OUFjaWMxRUVURkVEZHlDaTFxTjJ6ZkZlV2t1TkhZLW1MOEhKM2tuSlR4bG5OandPVmR6LTA2LVlOeWRESURzcnZwVl82VmptWTdxeWVqVzRqbWVFRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHoycXpRdDdnUzlDdTFzT3dmX0xDWGtGdkdCQXJCTzFzNURPNGJJOEhtSkFNaUVhQ2N4ZWNGYzFQYXBHdEFHNGVOSWJMYXk2cTlJbGRjd05DRkFFSnI3bjQ3WG55WVJlNk9IU3VDSkJ6Y1pIYm1wZlB6Y0FrYkJWTThXN1ZRY1R4TE5FaUNNc21JT0d2YkVuS2cyNERUdm9ULXh4am9BN212dFR0?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXF4RmJfS1lqRURsRWR3a1BsbGQwVkNIWThvaGMyNHBVcjZ1bXdMblVmT0I0RkhXWGJKY0x4d0hpeHhnZmtPcjN5NW0tQ3hIV2xnX0VMUVRBb20tLU12Q1gzWkRZd0I2bFdUOF9ibTFzLXAtVkN3emNMNGgtY0ZCdGN3bEtRckt2M3ZKdkVrVHhPbmQ2V18tQ1ZDZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaldWWl9PWmlWUkF4RzRFaEdVbXFyOFQ1ZXFoVnIxdzY0aG1BOTVoVlVPNlFxcVltV3JwaEUwb0NEUHk5UG1ULW5QY25Ca1VCWDhBUnUzMVlFM0duUjBGZkdiQ0tBRHE2d0NyWEREU2ZXSlFlUVRJb0NsalFoYlBUV25LcE5wYXVtdkM2VTVTUmZEdGI0OHlqazYxRGxCUnRQbWVmNWU0Q1E?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNE0wRGhVdjRRbjZRS0lyZENTc3hOcVhMUnFONlNScE52Q3oyVDdsUHRpYTJYS2o3cWdscW1ESXlUNkJuWjItNmJSaU5IRURXTEd6N0ttVFpRSFI2VC1pWVdEQlYxbjhFWWRSbWxvMG5qV0hWMkpGZ0FaYmtuNDRDXzR5RW5YWDJpZ09QX0laZngydzJpUlBZaFpFX1ZPYkN0?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSElSRUQtZkxwbXlMSWJzQWh1N0VTSEhTU1QyTlB3cXhpd3dhNWZoVnBTT0loNTRsbXpubmU3czRwbnZuRjVFUWpHTnRLbUVxeUM2NEhWd0dNMEFtZXpxeEt0OWtPOVRwdlB6UEtDNXlqcEFaaG0tZ1BsZFJjNWV1ODF5WmNVTEtnMHdqSXAzeEJGaVRGWnZBTnBER3E?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaUtMUzhKYmRQMGIySE1xRF9ISHRPTHJ0bTBYcDRNTHpiT0M0d1V3WXhYNFoydGlBU2h5MlE5a1MydUhzWnVTSEZLaENtTzhGSngyUWI5YW9uVmZDREp5amV3YU8wR0JrRGFlSTc0Z2k2dTlzLWluaHlTbGNobmt4bWlHVGtDYmlwWC1pcXl1SXBySU5qTG85THFLaw?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxON0l2YzI0eURBLXpCaTcwMnk0NUxLVENNNTRuS2ZhbUhhUnRLUDZ3eVJKM29nYU01cHhVb0ZZS3JmUmJXc2lwOWVfNng2VmdWZ3Z4NEJvc05LYXNxdmJfa3ZtVjZWcjdldWJseWVSNVZOSVFBb2w0TkhmZ0NBM2F3UHNIUW9rTUlsRlZMUjhEclZXVmQ0ZXNOS29EWQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGcwWm9xQjBXSUNreVdQMmhfLWZ5WXJhdnNHUEFEcC1pb19KNTFnWVU3c2tNclZNbm1WdEZpTlU0WDFQNlYweXlXcmxxT2pwWTBGM2pIeW5lWXczTGdfa2tLNFkxNWwxcmE1YTlVNmgyc0dSOHF0Qm15WFNZVVBOSXFFUWJhM3UwRmZVNm9NLUkxZC1kclBiQ1V2SQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbG5mRC1JU2RoMWZ6RWtnQzgxcm5Od1g2UERjdnRfY2ZjNTdVQ0cxLTBKa3hBTS03bUFtSWhKZWYtV3BGVW52V3BGZEJMc3FmOXFHQUdZcHl6SHdWcjFrRW91SElPMWNDd2VMUkpNcDl5YWtQMWVqYi13cEIyY1NSUm5vNnFfVGd0dFVOSGtBSTRrcUVIZnNqdHRnWQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY280b0xuaDgwaDNXZGhxMmhUZUdPdmhIalpmcTVtOXROTU9sMXBHTF9WNlJUd2R4Q0hzMzByQ1FlNlR2eFd6YnZ0cmIweE1qYlIzZHdCRHJ3aWhNczJvX3NrQVpFSVN2cXZOa2NfbE1McW5LMG5vNm50ZnlYM2VXWVZMMk13YUMxUGJoTjluMmtNS1pBMTNGeWdreU0tbUxBR2tZ?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "Tulsa World",
-        "Deseret News",
-        "WBFF",
-        "KRCG",
-        "The Journal Record"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "Supreme Court hears arguments in case over Stitt’s call for constitutional convention",
-        "U.S. Supreme Court hears arguments in parental rights case involving transgender minors",
-        "Supreme Court hears arguments in case about parental notification of minors in shelters",
-        "Supreme Court hears arguments in case about parental notification of minors in shelters",
-        "Oklahoma Supreme Court hears arguments over Stitt’s convention order"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGpCMGhvS0s5X3k0eTQ0TVUzTjNsQ1FRUG5WZXdBa3BjbUVrS1RtTXhibEliQ2V1VHgyNlRTRDdob2NHejlONlhJY3JIYnluU2t2QnBxMGRZLUplY2pYakxPOGhOV1E5NEtaSkdjcFdETUJjRE1aQ09jemtRaWxmRzBrMGJMNGcyMVNKQ2dwQ0hVeC00OHc1bU1RX0JnVXB1bG50cVB3TGpXWGNMRXIwYjNB?oc=5",
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT0xjNXFQVFBWbHdyTGtxYUdRaXBDaGpQYTYxQ3VyWUtCeXlfMGRsZDFfdUk5Y0wxWFVuTkVIaldfSUNqcllYVFhCV0todC00SUlJVW1NcTZLUjRuYS0wcXFwd3Y2SXVrRjhKdF9jNkpIMmV1elYyTFZBbUFleUJfVEhCUE54ZkxmWnJzYl91TndLVEFGa3JzVDlsNm9nMlBzZkNjXzlYaWRTNFNLdEhJQlI0a3dCd3RGX1BoM2RZUXVSb1Y1bXI3MTFpQ0g2dXliYUZVSXlZS0k2RFp5R2c5N3l3aw?oc=5",
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTTZBRjhyOTdUVUoyQXJaTnFEcW9RYkRubV94VEE0eVJzbXJEWE8xRlhwNXc0TURhQnp6MGE4VTF0WXZSN3JQekRrVXRoSmRPT3FGbDV6SzMwRjdsaGtmRWowZ1F2ekEzMUZvUktNcTNjTFc4SG1fYTZVTmJ4ZkZEYjQyajg1YzMwZE5sUXUtYkw0RTNNRlBnOEh1dm5ZeFBwc2ppZTJRcjRzUlNRX2VSVm0zOTN2bzFVOEVGb1liT1AxdTJvZEZjTVFSM3hDZ3V2QXYwaWNrMFBVU2NXVXJtVlpsekVuZw?oc=5",
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMEVkWG16cFdtaHY0UDgzWm0xRS1UcUJ6bm9xOVk0LW5kOV8zLXNxQXBOT2lEdC1sZ1B4WFo1X1VLd3hTQUR1VlVnT1hleHpySGcyckRKaU1hOGdXVmMtYldVNVUxTGdSV0lISUpBaDI3RzVVMWUxYVlRbVhWUmZQRlZJU0Mta1BhOXotWjFxUjFkMGpob1g5YWtqQ1BMRERSZDFYOHFXbnZVWkItWGFJWWc1X2MyQ3FUcGxmWnppazZuZ09PeU1OS3hSSmZud0NLY0h4M1p0Zmo4MUlFNkNMSloydW5fLXY3?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcl82RmNSU1ZSUlpuNzEzS0N3NGVFS0RGTFVhS1lrcWdaQzVNTnFvWmpEcS1hVV84TWl3WHhfeHl5S3h3bVlOTVl3b0JDWGlaZThmS2wwOXRhZjFCeXlCS0VabHI0ZHlZajF6OHNYQVpYcEk3Ql9oRUI1MV9kM3l5ME9POFk3bWdtMk14SG5nVV95bTlxeEFCaE9KQ2tLaHdR?oc=5"
-      ]
-    },
-    {
-      "section": "politics",
-      "outlets": [
-        "FarmWeekNow",
-        "Gray TV",
-        "SDPB",
-        "USA Rice Federation"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "IFB to Congress: Act now on farm bill",
-        "The farm bill hasn't been updated since 2018. Now there's a deal.",
-        "'We've got a deal.' Congress moves closer to new Farm Bill",
-        "Bipartisan Farm Bill Agreement Reached, Now Congress Needs to Act"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2NZQ3BWUXJHWFZoMnJ0aTU0UG5ZaE1iOEYtTHlxRzRjSmVpdzVaY0U5X1hlUUlMdU5QUjJOMWU0LXZRTWpUUjEtcVpjemsxY3hfcDJUQ2VwcmVHVEgxZm1aZm8yX1N0OXBCVmNuOUdJSnhiQ2txZlJKQXhHYlkxdUppWWNsaDFfamF0OFVOV19ZYUFZS3lCajBGQ01DUkhweFZzM2tvb1ptRF9rRVUyYkFaWmdLa0tlS1owYWN0bm1KUGh0MkM5TXVB?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUFRUVlZkZ0NDQnRjVmVsVEY4ekMzeFZrY09odVp0ZE15LWJwOGxWcDU4U1JhUWRnVTFrak5qUTVPbkhTQXgzemlBWmR6TG9oMTBxZUtWdzJUanJkUWNTOEJFcTM0anJRSkM3MW03RlpvemNYNTgtVnlaeDMzeVIzR09yQ0YydjlFZC1IbmtwSjhjcGFkNGp6T05fY0RjakpVeFh2a05R?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOczY0SThfbHdqcGN4ZWZhWmdEOHkzYkVoWFBCbzZKMTlJWWpBeDNFeWEyNHA1eS14Qk1oUWs0T25hSXVMYW16ZEM3eTVwRmRGWVk3cWlnMk01MVM1bEZic0kwWW02RE5qRnBJdmFEbndDWDVCaC13Zlc0MXJVZ3ZqVVdWZ2dWbUU4bE5ZMVRSVEpwQnI2OU81MTNaS0dXQ0ZVVGcyNFk3QzEtR1Ex?oc=5",
-        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLWJqU2ZHam9IdUpSYm1MQ2ZYX2hYU0sxX2NScXlabkVoQ2tyVWRyUGJiUm1FSWRiNEFNY0FXV3RORHdaazBrUWxLOVBKWDFXQkFvYUg1Yld6NWw5Rm1YMTFBbVl2QWc1d1dNamkwYVZ1MEZpR1pvS2pnRHpOZXdKT3c2OV8yREJTZDRjc2xvX3hSNnRlUnhyZzNlR2o3Qm83QjNQaHlVaTN6YnhOcHRnNXhOX2hmS3RTNG9zM0NyaVJzclBWbU9Pdk1rLThzUzZKeFVxaWI0N29MUXJEV0RtUEZza2xKWXJHaVlrUE8tcUswRGtsZ3p3QUZoYw?oc=5"
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wVnJ5Qi1oRFJtRnZfZ3ZqM1FOQ01ybm5Oc3FWY1dZNDlDbi1Fb3NSbHZxYUhDNXF2QnU5SlNUdGhkVTNCYUZGdUFyZW9sR2pZNnU0QVV6MUEzdUZ2Z0RTTTdxWUg3YXhEMzByZGU4Q2w5NVN0NjlPV0ZnNDdVdw?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZTExlM3JOX1hwbGt5R242Mm84Vm1yTm9UaFgwSU0wQWxEYm8zeWZQNGp3OS1zaGxJcXh2aEtDNUZjZi1RSjBFNHRMdHkyb19KdjVKOGRyYWthR3I4MmIyNkpEWnhmTzh6SkFxbUNtQkJOUi03OEUyLUVKQ3pPd9IBgwFBVV95cUxQOXN3b1JCakVWWEk1blRFcHpIdDZldTNOSFdTN29NOTJkTlhpcERaLUdCZXV3UllsSjBOQXBHNFFUbDFtTFFESjJRYnRfZUtQLXFleWxJRFpJNnRjWElsdUVrakFETWRMblVXd21fMU5iNEw0bjhLQXdVOTVYcHBZeDlvRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEV2czFlSEVReFEtTTk3d2U1cW5OdUZGTlJxTFJ4al92b3M4NUZSNGMyQ2IwR2NyeHkyX01IQUktV0xfSUVxb21Wa0tKU2pGVjlMR1VIb1lRSEJpTktPTG9IYURyeGdzQ2RfYmpRbUc3UFFLaFhuNDhGUjFpQVREcw?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUFRUVlZkZ0NDQnRjVmVsVEY4ekMzeFZrY09odVp0ZE15LWJwOGxWcDU4U1JhUWRnVTFrak5qUTVPbkhTQXgzemlBWmR6TG9oMTBxZUtWdzJUanJkUWNTOEJFcTM0anJRSkM3MW03RlpvemNYNTgtVnlaeDMzeVIzR09yQ0YydjlFZC1IbmtwSjhjcGFkNGp6T05fY0RjakpVeFh2a05R?oc=5"
       ]
     }
   ]
