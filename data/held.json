@@ -1,4 +1,62 @@
 {
-  "at": 1796986939371,
-  "held": []
+  "at": 1797048772455,
+  "held": [
+    {
+      "section": "politics",
+      "outlets": [
+        "Spectrum News",
+        "Biomass Magazine",
+        "Farm Progress",
+        "Talk Business & Politics",
+        "Civil Eats",
+        "Greenhouse Management"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "House passes bipartisan farm bill, the first since 2018",
+        "House passes bipartisan Farm Bill",
+        "U.S. House passes farm bill by 376-43 margin",
+        "House passes Farm Bill, stage set for Senate consideration",
+        "House Passes Farm Bill in Sweeping Bipartisan Vote",
+        "House passes Farm Bill, Senate considers vote next week"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEI2RUw0MWZsQUNILWxFTnprLTdBbk9hZjR1QmE0a0F2bTRrb0lPMURlaFZpdS1sTFo1TEhVT0NvVFdudEk1ZVZOUXMtSE5oQndjVVRKZXdpZFdqRkJTSWZRMHN3VnZKZW9XWlFfbGQtdHp6bUdjN3BWSWpCU3dZYlpIT2Ftb1NidlpsbWZxMA?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zYm9ickJVLXhraVlXS1VZTE5hR016XzMtMEEwOFdyVmkyR0pabHFkV2dPdEllV25IeE1NUUZna0lILV8ycXF1cWZ2RTN4czZuZkJOOS1KVzB2SDZYUGZSbHV5dklYRjVRRnljMUVRbjFrVkRNbm5JTTZn?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkptMlVPNVg5blFCUEotMnJtMlY4eVpzTFVHRzBOTFpPSDJzSVVxdDIzQTRxVDRjMThvM1hYR2c3Vl9UNDQzYWtZU2tsV3E0VXJJSXRXVmN5Z3RlRjdzVHpyTXBJYXlIVW5OcVcxWHBHelpYVUdBTUk3ZW40UzJodHBvV0V1ejkzN1ItUw?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdW82Vy1PeFRHQmZIWW1hd19VcnZjWFIzbDR6a1VCQ1RpUDU0TnlCQVJJTGVkbGtqdEpoQVMwVTZYLTFkMFgxNTZrVWtLZ2lpdmZoYkJ0enY3M09EN3pKWHVFV2FHREd3VU1WdHVTVkJJQnZia09hcTNkdkRwaWI2Zm82VkRjaXdISXlhUXJxV3dLMWFaSFE?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOek1NT3JJaVA3c3k5Z1lfU2RiSWF1R2lIMzBmWllkckVjbHZIZXhWU3doLWF2cmxNRU45UGJKd2cwUGY3VHFOek9sSmEycEpFZlBfemhDbnAtd1AtOGxoLWZqSlAyX1FOOTBhVTFDcjFKOGhLV0lQMDZ1Z1NnX0FCd0dFNmhRU3lQSnlCcw?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHp1WTNKSUxkNXBfUG9ZQW1sSEswaXl1eElKbjBmQU5ZOEt5X0VSbGc2dk10SDZWcEVrQ2NlcV9SXzI0Qm8xV3U3ZWU0d3FUOV9zOVUzdkJfdG9ndXBwalc4ekJfOWNrVjJrR2pGTk5jaHVyT1gtUzNpc1pKazhBYVViZi1kdnBGM0NLVHpR?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "KWCH",
+        "WGLT",
+        "Tri-State Livestock News",
+        "Feedstuffs",
+        "National League of Cities"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Farm bill passes House; Senate vote awaits",
+        "LaHood, Sorensen back farm bill in bipartisan House vote",
+        "House passes farm bill, 20 percent of beef to be labeled",
+        "House passes negotiated farm bill",
+        "House Passes Farm Bill and Continuing Resolution, Passing the Baton to the Senate"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2wwdm9sUEszQ1VZeG11MXduRmo3Q1pURFVLakg1VFFSd19sQUd5b0FIdWtabEo1V2FIM0NHQVNySnBTRWZCOU1iUWJxUkZhYnVFY0hGWHBObHdwWjIzX2x0VFFiR1NJNlNSOEFRMFdIYVBOek1WOGtuaG8wU1N0eXVCWi11bkE?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTBaTGdLNGR0UDhKQXA1ZnNpYlg4cGVDdzNHSmFaeUgyZk9iSTNwZVdTRTI0NExCcEpLN05HWVlyS1owWEVIYVJ0SFQwS2JuOUxUSG1qa0NGaTdnb3dEenRKZXhRRF9WdHRSYVhRTDQtdXpIUFhicjFndXpnN0ttUjUwMUY4ZU1KcXFlc3JfRTE0dXZWZnhKSTNFVnl2M2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT2s2aU0wM3hvNXlaYXJ4cV9WaHR3UnFsbGE2bU1sZHJ0Qlk3QnF2V0dub1pUYXdTcW5mOE11ZWIydHRJTVpqdE91SE1SRHpGMVdQWjcwTW9SZy1DSGV1WUhiUmxnY0lZVUJtclRfelphS01Da182dmZ0MkdRRG1GdkNTTmVPQ3FnS2c?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hem95bkRwbDc4QkJrUWMtVG1sVm5BcjBZRGU5R0dmd3NVLWlPTEVqSzc2b0E3LVpuRktYaFhtci1tTVFQWnZlZnp4ODd5QTRPNXVHaUZHNF9vbFdRU1IzM3dKY2FVc2xEcV9YcWtjZWJqZVdhN3c?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDlaUV9OWmVVQ0VLM3lUbVZyTEd1RDNDU0FaakxUMFRGY3I5emdTb0s4ejdPUFFBX2xmYkp2NlBlSkZuRzVlTV9mY3lhbHB3UGEtRGxKdnB2Qm5xMXgyVDVONkdUdGdyVEN4OG5GOTVmMWFsRGZwSzI2cGNsaU5ESjg2ek5mNEd1N2RIOHlldW5HNlZ6NWl6UU5WeFd1dUNieWdOUTNCR01RVU00RDZ0WXVMWHhpd1BGXzRTVQ?oc=5"
+      ]
+    }
+  ]
 }
