@@ -1,28 +1,85 @@
 {
-  "at": 1797436251044,
+  "at": 1797461763849,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "Nacionale",
-        "شبكة تواصل الإخبارية",
-        "ABC11 News",
-        "Facebook"
+        "Valley News Live",
+        "WABI",
+        "KBTX News 3",
+        "FOX5 Vegas",
+        "WCAX",
+        "WTOC",
+        "WOWT",
+        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+        "WECT",
+        "WKYT",
+        "WBTV",
+        "Alaska's News Source",
+        "WAFB",
+        "fox8live.com",
+        "Hawaii News Now"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Does Trump have to pay E. Jean Carroll the $83 million now? Not until the Supreme Court rules",
-        "Does Trump have to pay E. Jean Carroll the $83 million now? Not until the Supreme Court rules",
-        "Supreme Court will hear Trump's appeal of $83 million E. Jean Carroll defamation suit",
-        "Breaking News: The Supreme Court will hear an appeal of an $83.3 million jury award against President Trump for defaming E. Jean Carroll. The case will be a major test of presidential power. https://nyti.ms/3YagFYo"
+        "Senate passes America the Beautiful Act to fund national park maintenance",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks",
+        "Senate passes bill to fund maintenance projects for national parks"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnRpVnhIMW13MXlBUEk3RE5ORnNJZDN3TlVEa3JFb21aaTNyNEFTbVF3aGg2b0hPcjYzUHJEWDZrc2RGZGR6QVpQSDc0ZWdzb240SkIzRGZ0Z1FDcWV2X2RzQjFUQnFSa3p3dXdLTjhmdkh5OWtuVmhlRUJQQWpTMDBleE5ORzQ1OEJGR0NZUWJzQWdNM05ZYXk0WjYwckpNQUUySHdmLV9OcUxja3RFTWFyb1JQLWZv?oc=5",
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0VEVYUVdhSm42OHAyaGZCZnB2U2hzNnRtbDlsRHo5MVRMNlB4Z3NudjJsbHpUeG5mZV9pakJ4TlBhY2hzTXJtNDFubjUwbVFHM2Nj?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0xZY2tyRkpGQ0dPODJaNXd3bG1QemRmRHAxSk9fNDlRVms4dzNPa012c2tBOGdvS25nQzdEaXdUS0FoY0VQSjNQMF9NR3A3V1dFQmpVNTh5d0syOHd1TkNUdTVSS2ZqX2FjS1JhUk9sUjZ4RHNDV1NNMU9vSEFScFJoTC1XckxfaFNPMTRQMDR5QWlZLXhyMFYyRTBROVBPcGp4Nzl2TjBaR2tRNUxBdA?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM2F3cURkd1dqb2hKbDFpZGttWEFJLXFnbmlCV1VncVVScEJmV1ExLWhNQVl5MDhMVDNXTE1PN2VNQVlfbHozeC1pdmE0V0tkb1daVTNsNlJkQU0wY21KY2xsY3NMc09HeG03N0FyTWhOb2pTc3dsbGFvZGR6VTRxZ3dhVnNLUC1zSHNxMlpHb0VfM1VXbFdMckxFdmZEN3pHQVl2a1hpeFFJZnVZZDFyZ0VkLWlJNldXN1dhcnF3MlE0cWYxWDQteVR5eE9ja1lEbjhNcQ?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmRlS2ZqTmp2UzFqRmdpMG13RFZyZ0hCR0JJaGF4UEswcjhLTnQ1MEZjVTRTb2Jva2NFTzhKWVBIaV8xTlVFckNCaDI2NGxVZlpXQWV4LUd3b1N3UmFkcnhhcnROSjJyZHR1U3RGS0pKeUJYUXllOTBMdWtFTE90OTVuS2h6RzQxSDRzc09MNTJvQ3JBN0ZLY19nbk5DZkFMQzdYdEFTcWdVQjdzN0E?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjdoMFlNUXQ5ZFZBdlA2cnVCUXJNSUFGNzZlTmZaeGVaTFhqMkpWdDdwRWxMMENfY3MtZlVlLXhCS0o3aFlwcnRUQWJaRnlKM1oxWU45bzNHejY0d2hDYVpfSkpQa3RpV0M2bEVwd3M4eGR0VUpaRnpYX0JNdnM3RG5vWlpJSDJ2YjFsdnhoemgwT0NfWlHSAaoBQVVfeXFMUFhUTGJsQWlfMTNFN3ZYV2ZyczJWcVU3RnhPcl9SN3dRZ0liTThXd216WGhiMUw0ckh3R3N1OHVRV1VhUHJ1TkZNTlVNdzhMMDVrTjQzb3FIQzlOX0VMclp6MF9FRmI4MHMtTDBQNmlxcHFWd1Nock1UbDlLeGhDMXVTRFpwdmlCejlKOEtmUkpiSnc4alp1ZDZxbGM3TWZDMEYwdm54Z0cwdXc?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGxQTDM2aVVBRDFheDlfamptdWdqSF9OTXdZTUQ5Z0hhX25pUW1vWG1NVXZoV1hvVERjdGh4b2xhUzgyZEFFYkhBVzFCR0MzamVDV1g4MnBGb25vbUNvZEl4Z1czeGR4WW5wMFpJdmhNSjFYbVlhRDNOZDBQUXJZNm4zWVU4SUdDLVBXTlY0cHp6N3hlcFlJZ01vUzYwUFE?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2lrdEN4Q2psRG50QTRfTDk1VzhYcEN3UUNqTWFITXhkeFBOcFBCX20yMVAxMFNWbUdzUUNRZF9JTzRVSFk1N1lSZGpLTFVZbnZQbEtsb1ppYlM4NXBQMS1VTGQ0R0Rray1Rd0pFZ2lFZDlERXZUMXpHcmp2MlVMSldFLXZsWXpLWjRON1dVLTBvWU90cGI1VGZSdFlrbnRweHdjNkhn?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVFjY2wxa091VjJQZEdaRE41alk0OWlDTHBzWVN5a1FXdzZYRVFkSUF6Y0dwMHlVa2hMbnI2anlXdnFHaXFsNU1nZ1hZcmxRVEtGb2F3aENsRTBsTU94QWlHbzdMQjdHNFI3YXJ6TUVibUdjckdkX2dILXo3VTJ5Y3FJbVhvZjc1SXptU3lKNW13WEFfV01lQkFGcE0zMFE?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX0Z6LVlkSEFFUDhzTGtXWjRCbG5TZ1hTamVyaDVPLURNMzNqdlI3ZnN6RGY1RkJhc3A4V1dkWmJWOGI5dzQtUW9UQ1AzN3B4TGxBamM2Zko0WVBRMHl0eVVienN2RElzZW9sTWtGbFJIQ1BtMHZ5UkU4UVctRDhyNUhsU3RJTW9UT1F2bV85OWdaUVRrODMzbmdCMUZkQkU?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzlNbFFtRUhhSEtyTEo3ZTZ3c0MwSTdQOEMxLS1NdlFWMndyamtMVURIeDZES183UXNCR2ZhUmJvZTBwTFdUM2h0YkJFWl81RnBfZVAyV1FrdVYzOEtFOW8zcUo2LTl4ME5lLUNQSjFValR0VFVobFl2ZURHbWtpWk9wSldtaUN5LUFKTV9WaFpiWUEzV185c2U1NW5uOG8?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc01ZTFh4MDFwRmxyZGxRazFjdFZUSTB3azFaZUd4NThOaG1XUUEzeFBWWDdjcXpyZTZ0VzFwdEIwRjhON3lZeVJYdmJPd0NFU2Y1VTY0N0N4RnVCS2Q5OXl2QXYzX0tIbEJYcko0dTZCUkpZUmJlaFIwTUt2TkthSjFKOF96dGdaVXZvcG5WRnJCZ0pLV2ZQVkpqNDVCb1U5QThJ?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmhtOHNfd0RtNGZaVmhzc2N2VjFmUGpwZENsTWZWUl9kSW05UzNfQUx6bEJ2eERUM0tzdUtZVWpUMENOYWNURUY0VE52V1hBMzVhRWZQNXlNbFhVSjlaenNHSTBpQWUwU3VjZElaUXc2Qk1XNFFqaC1jckp0NXIxa3NXNl8zNHYzNGV5YjV0eVlQbXA2bjV5ZFB0Y0FPeW8?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmxfdzZXMUU0Yk93V043d1JCdlMtRjQ5V2xmMlZBMnp1OF9XNzRtREFaNXJiNFI5dy1IcVRWT0JnUjQzdFVPY0hGWXNlRXlIUWZYdnlvRFRXUncxcWVrZUVHR0tTQ2FYcEtWUm5TamN4M2RmVXAzY2dXRGJOT1hjZjV5VEpDN1BjUjZ0RElwRDYzZEY1N1pfNF9XR0hncDQ?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0JsYjdPb2tpdlhjaVhYa04wa21UaF9DYnlKOWQ0M3dlQ1pPakxtdnNoQktlZFR3ODZmSjZzZjFUSFQ5X0ZkRGJEb3ltc1dKM2YtRHJCUlFLMFViY0hGcnBXRHNSaXdFcGU3N0JibHR3dnVUNFprLUdHSDVISkRwd3JwbnJCSUpDTTNnMmk0dEk5T3VxbUxRSFAxZjAxcXc?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVF0QVp1cFBjYWtJUkRJYTI2U0djdlQtVzVTaTFzRzd6a0xfY0dNWGIxYXJQUVhjUm5RUmZZNWFIVjBnY2M4NlI4UndwX19FZDNFWDVlcndyMjBhcUdPSkZZMVpjUHZ4a3R5X2FEOEJ4cUFwRDMyNkpuUUc1QlYtWEdfclhxbllweUkwNEhkTHVyb09MM0g3MFp5Q3ZfMHdrNnVabW5CQnBCb0djeW1pZA?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXlQZE5iZjJXQk9Lb2lCeEptMTl6VHJMRTF0eWhBUXZ3clJMT3JTczNYWlQxbFQwX0xlc0F5TUx4dHgxYm9aUF9iUlhZUmVldkduOXVLdkpLSjZmQU5oVDRhd09iWUtYTVhXYnZ3aXVmbXV2WHk4dkNtYTU0ZnJJZGN2bjloUFQxbTBITEpIYXdBTGQ5dldzbmRIa3R0Umc?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0dPZlhzeGZtajlFUDMyMjQtOHZEMWxvM3RPNVhtZnhOQ29LcW1LLXQ5SUhvTmhTcHg4ZzRabGRHNnJMVWh1c0V2UlJJODAwanM1MEQyMWYyMjE1c2pMN1N3TnRnVXVrMTI5am9fUGFVTzJrSUJfU3djc2IydzBxSXpSR1FSblZ0OTV1WDZiU2lyc2RqTmJUemg5S2pXeFdqSHZ4WQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVVA2My0wWE85NGUyZC1OcktELWVkUlJYX1RvQWZjVkFxcXUwcXE1ZlIzMnRMRWZoTWdTMm82Z0JIUkNqSDB2RFQtYXVHckFtN3V1c2pxdTFYbGJsbDUxZk1IQTF6aWJFWGRrN3FSSTJpTV9QVm85eXE4MHBLV2lyOWhpanN3NVJhb1oycVpWYlBpellHNjNEU04yQndFbzFUYWEtWXFHZmZoODA?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "U.S. News & World Report",
+        "LEX 18 News",
+        "FOX 7 Austin",
+        "KTVB"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "What Is the Protect College Sports Act? What to Know After the House Vote | National News | U.S. News",
+        "Kentucky lawmakers split as House passes Protect College Sports Act",
+        "House passes Protect College Sports Act: What it could mean for student athletes",
+        "House passes revised College Sports Act"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaEJ5VVdONEdEcy1rX0hac2hzT3FKUzRzY0h0UE9ZWVhQSkRfSG1Zck9jTmJ1QWpQeUJ2Vi11ZC12NkgtRTRLUjBVNUNJbW1wWkRDNy0wZHBURHd0amRPTXctUzVMTW9RQngwRXdudVRDaWJPX2UySmE0TmFRX3ktaUM3ZkI4c1RFdmliSzRKTzc1MThacUxtX0lDMXgtcVlYU3RwNVJ5ZDh0alcyb0dIZUxxUWNuZERVUXMwYUtaVVBaMnFPenVPQlFOMm90QTA?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMldwcHpLSFVkei1saEZSbE1tTHpKWXlrWnV6cXdDVW5aUE9xOFJnbHpjem93U2R5enlQRnVJV3NZVWJGVG5kZDdFVElFdktMenJIczh0V09NcXk4MS1BcTlYQlZ3QkpLWkkxTmxsdDhDMzFpYV9PUTRobklpSzhpTUxLbkp2SHRWODBEZ2FTMUUzNlhDLWVyQWxRek93OFV5YkJYRHVIb3dYWVlpRGZjaUFR?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXVkcGlLQVpzTGJrREdxTlNfMjJzYTRWa1hxTXR6UkRFQWtBVW0wOVdJWGdLek04ckhOcnFZckxjV1ZJb3hjUmZHQlZBQzlUT1AtMEhMVEdsdWR2cFgzRUFHbTQ4bWgtV1Vidnc0aGFBMDd3NFRfd1F1NGpKSWxlb1V0RGVqWG9vSDRRQzdkN1ZZaU1IdGdVZ01VOA?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTHY2WW5qZWkyek1vbGRqa0NOVW1PQWUtWlZ4bXpGNFJzaVFMakhfQWxObmYtN1NxcnJhNjMwWlVKRjNpaHlzS21rT2pnM3cwdTc2YzBsVzVQY3dLY2EzQWpwU0FnQVFWSFpsVTIzc3d1R3VDZkFIX2xJSnpkZ2l3S1RXbm11YXBDNW9BS3JTdnpWUWNlWk1uWnZCQllxdjFoNFc1N05ZZGczUjNaNmJKc0E1Sm1pVEV6ckhSbVZB?oc=5"
       ]
     }
   ]
