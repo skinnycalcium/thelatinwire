@@ -1,4 +1,29 @@
 {
-  "at": 1797476760405,
-  "held": []
+  "at": 1797501144447,
+  "held": [
+    {
+      "section": "politics",
+      "outlets": [
+        "NPR",
+        "The Washington Post",
+        "The New York Times",
+        "CBS News"
+      ],
+      "lines": [
+        "left"
+      ],
+      "titles": [
+        "Congress passes air safety bill",
+        "Congress passes aviation safety bill nearly two years after DCA crash",
+        "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
+        "House passes aviation safety bill nearly 2 years after deadly midair crash"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHgwRkV4czJwdnRnOWpBUDRONDBKeXZOck9vcjgyY3FWUGZmd2dmcVprVjhJeWw5Q0lVMER5S0wydVVHQmdaX19LVEhjMnFzb1NDNWxxVnhnMzU2UHc5VmhfaHVuTFl4MG9VWlVqMHlwdHh1VDNsWW1zTkhrenYtVDR3?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVhzZmJpdmF3VEtPNVNCZmVwVWxuR3dCRmZVQm1BcGdWdDVoeTFBZ2ZDWTJuVlJJNmRhVmtUQXRhdFl0LXRUSGVOcUJUQVliNnZnb0xaQUdFRTN1OXdSSUNXRVlMVzdlSkdiV09WZC1VTGsxeGRuSGNXN1NwVnRaSmZ0bURlS0NmSjJUOFFzWk12UlN0QURXekpPekNpUzBUOVY5RDlQdEVldVU3LVA1WFNVeHFnRXlMSlY2aXpDbUg5OHBLSHc?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVlRlZWttbTBlUmVnMk56WlpBdVF6X3dBZFhqZXZWRVdoWVVwYUV4blJaMWpfQVY4dVZ1SVJjbE5jcTFmNkpCRTluQWVORkpVN0JyU2JTVW1TRTRBXzRUZDVUaGpFMGJKc292QUhJbDNLMVZqTEg5TXAzX1dGVFNuVEJR?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXZ5Ymo5R2hBUlZLMTc2b2tjaUZ0TzV4VmlxbGNnYURqamNzQmpjRzNwZ3dOUHp1ZUZnVzJoeTBWQTJKR3Q3QTRLeWpZVzRhQXZFMlZnUmJiWGNTU3RERm1GaUFpY3REVHlNV050WE5WSjBIcjQyQ2R3VGRnQVNjc0dB?oc=5"
+      ]
+    }
+  ]
 }
