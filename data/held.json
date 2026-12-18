@@ -1,51 +1,27 @@
 {
-  "at": 1797590676893,
+  "at": 1797611427650,
   "held": [
     {
       "section": "politics",
       "outlets": [
         "KSNB",
-        "Action News 5",
         "K8 News | Jonesboro, Arkansas",
-        "FOX Carolina News",
+        "WDAM-TV",
+        "WBKO",
         "Alaska's News Source",
-        "fox10tv.com",
-        "WLFI",
-        "WRDW",
-        "KBTX News 3",
-        "wandtv.com",
-        "WTVG",
-        "WEEK | 25 News Now",
-        "WDTV 5",
-        "WHSV",
-        "KFVS12",
-        "WCJB",
-        "KWQC",
-        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-        "WAFF",
-        "WAFB",
-        "WABI",
-        "WKYT",
-        "FOX19 | Cincinnati",
-        "KCTV",
-        "WBTV"
+        "NewsChannel 10",
+        "WSAZ",
+        "KMOV",
+        "WOWT",
+        "WIS News 10",
+        "WDBJ7",
+        "KOTA Territory News",
+        "Western Mass News"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
-        "House blocks a bill aiming to overhaul college sports",
         "House blocks a bill aiming to overhaul college sports",
         "House blocks a bill aiming to overhaul college sports",
         "House blocks a bill aiming to overhaul college sports",
@@ -62,54 +38,45 @@
       ],
       "links": [
         "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0N4c2NYeThyN2FWQ2Fmbm5wT3Q2MmVwSjhvakdrUjRyV3Uwb2dxM2JWYzM2UWVTcEd0R1FxRnZza3JLZjJHVjhrbElSUy1pNHFGNFdiN0szS3hLWXVjQXdXVGtjLTZ5RGhOd0VzcTJhb1NSMENUeElCVTFIRTk4NDhiN1Nkelh1OXBRS2tqMWtYcjBKQngxWA?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejlYYWtwckYtQ284TS1JU016dWFBVGExNHNsRWZ3NUFady1sUndXakZLRWh2S25fSWs5SXdkNHhHTTVsVFU3RmVTR1Q0WVc3Vm1Eb2lBWEZJQ05WQ21Pd3d1UDV1MGItd0JhZDN1eEtnQUpreFRYT2NLZkNXYXBScTltdU0tcUNmMllvc0hwTHItajVHbnhQcUF3?oc=5",
         "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclVycU4zb1ViUlpXUDJFX2RRMGRWamlSeUxNZkNCaVRvVXNtbmNXTk9KZ3pwcjhLc2ZsdmJwTldlOV94TER5SkRJLXZVOXNYd2lqbDlJM2FoYS1lUFpvdHh4d0k2MTJMd213Y0hsTlFJLWRxZ3g2YXBUeEhINFhfTXdXU3hJRFZjbkEyd2RqSTRLdw?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdE55Y1pkeGVTUUhudnFfVmlFSmNDRjlGVjJrMmJrbzVYWGx5MzhEeGdzVkpVcENwNzFoQXNTZ01taS1JMWhZS0FVVFpTTG1idHZkSnNXQ2UzUnRXVE1lNmFPQjFiVThIMnlFSF9LRUJMSm40cU0xc1hhUzJiZGY4QmxhLU9Wbkx0LWZCY1U0WlpOS3Q1LTdublJ3?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQndOOXllb2dKRlY3SDcxY3NxLW5rUkZ5WFVZS3RoRUxfZDNfUG9zX2tOcjc5U044WjZoYkVyN0lzVklnVmlzNjdTSWE1TVlHTGdlLUFsVTQ1eWVXaEpibWVkVUUzU0RYS1dFRjhRVklvNFFONE9rQUJzSS12Y04yUTNfNUdUOHlCdW1HX3NVQXY?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVhGb2Z3N083SmVmdzE2N0FOQU93N0ZBc0tGOXlOZVhVbGM0OWxTenltUXJnYk5jLWM2azFhQW9wUjdjVGFZN0FSVHdIN3dFRmlVMloyNlpBOUktQzBTdnVyMkxYU0xZNDZyY1NkTmV2aF9FaXRDUVJobnhtSnlUV29qSzlZQ2RtX21DdnpmWXo?oc=5",
         "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdlQ5dG1veTFVVVdhUFl2SEFyUzdEV3l3YXgtLUl2ZDE2amo2YjlrRkFXcUdNM05fbTV3VkVoSXBETEVpVHkxOUhqWl9MZFhqQjhkQm9RMm16VHBpRU5CM2txM0FRU2J0VnZZdnpzUEZ5LUJnWUJrX0Y1NlRFazBzblV1R1BZMWR2bGV1LUVpNlFHeTVoeUhxREJici1DeENnaWc?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUFSQ193cDlPQk83VGUxdFZHTWNsT3pWdlg0VllyUjU4Vy0xQXBvYW9TR3VFMVRFUTJiMHJtNjNXdmlSbkxlT0FaX2FqeUQ1WWRpaENMWW1WSEk1cGZMamNsZDB4NEFNcDM2SDREeXhxWXhua3dFNFBEZm9CS3J5aEVJM1VTVG9RaWRfTi1JLUs2QlpZ?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZTUtS0VOd1BGem1HRVprYnhpbmhHQzRDeHlrXzlOal9tRUR3bjgyQXBKb0ZyT0NNZHdaYW82VzBUSEZmWjZNU2V1UktwWGlBRTJyZnFpS0NmdjFXekV2NXdTVVFETXlfNmJuWXFHNkg0SkszYU9CRjVqcjAyZFhZWWFmLWdxZkRCbU5aV1pGU0M?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWZxMXNtYkNIUG85MzgwMnhlcEdPcjdSWkJ4aEx6aURYTnFmRjhXQWd2SUR4Y21yeFg2MmpZQVYzcjlCcTUyM2FaSHdERjl0WnprdTJKaE4zNTZyclFBbDlndlQ3VW1sWWgtVWY2WG1vejRsYTdvUlRXdXBzMzNRZzhERUxnTmZYRHctdEJXTGc?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdWZmZmJDeEdjUXZHYmkzRVdaaUxEbHFCc28zSFl0QVMwY1JHdjRlc1FIdVM3b2xyR0c5UDAzWS1qcUpGajBpUVpYQXR4QlV4b3RwZTdCQlZlbzc1TF8yaHZ3d2p4ZDJZbEJ2UkpOVXdYNGtBVUdJeFZDemw5VmpzdWdzUHNTVFpVYUgwWFU1cDk?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHo0UlBscmNPU0xGU01yclhmaXNqWlJjUjF1eWhXODhYd0E3azg5dXdpRVRnbko4eGNFTHYzcHlWSUNLaG9WZlQtNmVMRWFoYlpPNm9GTUlVejROUm41Ql9BMHBPSG9GQzVPaUVCNlNmbTlPRVc5a3Bsb2UzQ3g3elBxcHNIaWJjT0lPN2dlYTdzVEU?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX25IOFc1OXJiVGlHTnEyV01TYUFRM0FIclV6UnNtZ1FSWDRaWDhGTmNmLTg5aUU3NFhyVW4xeU82VHpLc2Rqa3FTU2UyR2NNSGtuaVhidURvWjdOemo3SGdnbWowQ3dZcW5YM0VhN1hNX21Id21JSTVHSnhoYlRYZWFrb2NYVWFsSVhlNmlna1k5Zw?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0taYVEyMUlxWmNpWjJQYUVIZXlPY3BPd3ZlQ2ZORDFLdU5IM21RcVR0Tjhkak56bWtWTzVuS1l4eTZDOURJaXVNNk9LTGxpSlVYc0ttYlZkaEVpVEk0VzAyWGV6YjJ2VkttbHotUElXNEhaRmF6X21TWkJ1TVIyZVc4eXZNX3Z0S1RWX001OTZiMUg2NGF3?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTkh0cW9UWlIzdHk1cnpvUzNjRDBUOG1hY0pXbE45NVd6eUU1VnJXOTZTbUoyeFNMS3JIQzc0Nnk1ZzlNZ0JkY2ZVbEJ6VjZ6TUE5SWtKYlg3NklEamh2SkxHX1RPcmJJckNtRnMxcmMxMmFUY0Vjb2RGOThaMXQ1amFERUdHTGNnUktBUTdQWG0?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeW1sVkl3aVFvcjBLd0IzQjdnOG1qYkJTRXI2VzFuUmt1Q2JWRTZiaE1rZVRNRnF4YW84X01odFc0MUYwck9Ya1ctRFBhWGZDdURha2ZiX3V2ZUxFWjBYOE42bDVneUN0Y0tjSlJOWkEyOTBUQy1uRlZsT3NQTGdBM1hfTTVJbXhTdWpoRHJ6ZDg?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeTNLT1Z5NTYwVzFnd1JfdGJhbWJPMW5od3c4bncwRnJabVdCWDZaS216Rzlxc2tRdVZoSWxFakdUNEI0QS0zcEwzMklkTVVtZnJmY2tBb0JSZVJsb1R2dHg2dG11M3AwV29TVlFEUXlHdGM1UUowLThubUgxdGJvLUg2dV9PWllQZWZzNVVtLXgwOWs?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPck1nREJaamRiRXJVcGk5Q0puYVJWSTJfVTJnUERvcHhhTWNRYTRqSWwzMzFWN2o0RlEwYmF5Q0ZQTXpkeHhYYlhJc1ltT1I5VF81eXBHQll5b29KSUNFNW5sOUNZM0JyZW9BUXVVaU95dVlYZ1NCaVFIN2VrbGtvQ29Bdk5sSy1EM0thamcwcHk?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFVrcDI0UjMwTW9FNjk2UVltS1lIZnMxZGhGQldRWWhTa3dXN3R3Tm4xWmdXN1ljMktCRHhZM2V2eWo5b01mcEVMTHdFYVZTcnNNOF9zQzc4dmJ1NTdRTDBqQjl6NjlWZ056UUQ4eUMzcXg1bmhHZWV5WWF5NjEzVy1wUXlWQ3h0Wk5VdXZaU3E?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYUMwdXNydjdHRGdrUVQzMVh2UzN5VjlLbjhuX0xsR0ZxQzFYd0dZLXp5VGFSTjZIUmFfMmctUkNseEo1amY0cFIyUWd3M2tVb2dhcUdaVTl4cTdHcDRNdm1nZlRqdVpIanFXN3ZRRVhsaU42ajluS1NOYzlVLWNSOE10dmVzTVVOVHBKS29TbHVtTEls?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUtKWGpBM2FKcTU5WnA0TVJsU0V5ZVR4eFFrWVZCRVNzMS1sZTRlcUtXYVRjZW9MakJRdUU4R241bVNXNmRMNG5lWUZ4TUZWTXB4S1Q4VEhOVTctYXFobEs3WUNqZkJ2UHlnU3JZeU5sTFIwWU1tRUlQS1BlVnpzd0kyX1ZEeWlFWGVkOENWSV8?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmdkSjhMcWdNVExEVElwbUtwY0Vyc1ljZ3BGVWJLQ2xwUjE2Slk2YU1oUGg3eXJGTTdEWXNEYVVENGprQ3JUTWc3Znh5S1piZ1FOYkQwR2FoMkItN18xQ1FaNGJRLXFDSzhTdElqRzdTVVBvOUN3UjJ4WGlPN2RXTlp0ektFYWwybElxM19ua0Y?oc=5",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeEFMdl9YSTZuN1ZOVU9nMjU2RzVlXzBhbEdhSW04RmM2QTBZRHZxUURPNzhWTG5QcUFZMDljTHNyaFd1TTRnWF8tSERZNTMyNE1iaVpuMFdONDFKMV96WHBpa2JzS3BmNldMVDNoVGVBRXpPZFhSUU1YeGgyYjVRZWFuVXhCbHNIRmhKRDc2OA?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ3pBTUhmU0dfNkNwRWd1RURLSk0zU05MUmt3dFZjSjJBQy1reTliLUhaSVR3TzFQcWdxRXJKV0hobWg3RmxSbEk1RHdZa2tWbEtBU1FIMWl3WFRTTGhzTlI2aTdsWWVwVzh5Yms0UGd1U0dXUlRvaFFZOXpnRkhRQ0F6MmVBZWFzNlVwSVNaMlY?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVJVTFVWdW1VVEdmUlR3ZnI4X2xlN2EyUGJwMnhDTnk0U0dZWEZvVGpZbnJ0Ym1mWlgza3hrckFVRzlUc2g1WnI5YUhrU1lNRnh0c05NQi1INkpWVGFwODR4RlNCeHlyMGdyeUdBTHpjNTZPZGVoekZ0c1AzbEw3UWx1MVhodEJlaWh1VjVSWGJJQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHRSMDdiZEwxWl9aM2JPOWJrdlhueWJKR013cDBiVjBRNzhMUkltaGFVdmppRHNLbUVpV29lYnNKZF9qS2NET1NHdmJIOWNYTG5aSW9RdlFGQld2MkpNTjdmTDNZN2lBYmtlOVBrZXVXMWxGYWFVbGZ0dVJRWTdEekxIaUFhcHFDSUdPV3I0OEo3dw?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWxqSVlzbVZLM2l4TnlYT1VySm9rS1Q2WmdQNFZhSi1NZjdpaE1JNHBtME1HNFZPT3h1aGhhZTZuR2VaSVhXT3ltU1N1LWhuRTJpbHBzajVsLWcyRmVpaGhCNENEbU1EdHRqaFBBRVVIUHpSUXRGZEVNMGtRT2Z2bC0tNHZEdHhIMWluZVNsbzA?oc=5"
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlZGQnRWS19ZcU9VbUJmeHp5bUFwdFQxeVRJY1A2bWduMGNhNmx0YjFPTTJzZ3RVdE5BdncyS3MwVkRaVzJBUW8xZXVjU3htU3Z4LVp0UWJ4T2Y0ZTZPNUJja2ZFTW9WSHZhZHZEakk4Y0lZVi1NcFlBWHBQODdSOVNiQUVWTVJWeF9pR3F4U1gwZjE5UGxTUjlmZW8?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSVlnOHI4bU1RUmI5UVUwS2dVUjVMblh1aW9TNEtPNE1WeFk4Qzk2Sk9Oa0ZfalBhUzZxY2pyRUQ4UExncDBtdW1VekVLQmNsZHZUZ1M0SU9oSVMyYnB1bzQtZFF3YlB1RHlXX1hUVlhxelV6NnZBcTdsYU9zV3lxUVlGckZ0N2JEVDFjdmJrSVk?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1JNTXJoMVJhQzNIX1RyVXBFMWI0a2FBa3l1WTdKWjA4X25LdGU2TzFBVXFyS3Njd3RrcFFvbkEtSDR6QllkY24xcWRWT285UTQ0Qm41ZzNPbDFqcnBfSlZVNG9yU2EwMFR0anFRUFVoMWJKY0wyQURsRkpISWhVT3JmQzlwdGdVcVFLUmI1NmRYMldhc21zQ25B?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHl5Z2psVTZlN2QySGVZdkVWSUEzdEw2TEozbklEMUpXSUcwWjFNYmNjTVZldGZiS1J6M1hsWTl0dHBhWUE0V29wSEpMVWNWenN4aW1GODFJQzZVQXd0QW1qWVh0TTh3d3RvbS1PSEhVYk1XZGh2N2lRTFJUcGViUkZlb1RMR1A1TXgtMDljUVI?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmdza3RTUXdnM0VhMFdfLTRFSDlaTTVOOTJNaHF3QWtDa0xMbjN6STJLMlNrZGgyc0UyV2E1Z09DQk0yM3lNVGhvMEphMDJuSlZTQXllN182d1Y1NXJ3THQwYmpuWXJWdWZKcVlhUWQyaGtlOTBIX0tRdWo4Uy1uY1N3dUdlSURWVlo4UWdpRXFzZw?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1VuaThTVjh1emg4THRIOGVCdWloTGNEcWQza3RqbExJLXpuWXVlai12ZEZFVnNrOGl4Sm9MYTlkalc0ZVR1NE9JUzhKSkl1R1pGN05DcjhCLXdRaW45UmNQT0lreS12R3AwbUw1TWJnNUFEOXJCNGdDbnI5SE9QUV9qQUtZUzBocFZpOXZaNXVNQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVERySWZyYXMyNnVfOFlPVk1DeEZXenQtVmJYLWFSU19yS2hZeDdPZWFHanp6a09Td29SMU5fMi0wX1BFTWFsdHhUNTQ4d19HRzRtS05aR2JCRzJuTWpaeEk1WDRNejJDLXNkS0l1djdHaERDUTRSNFV6X0x2YUtiRDBXeUdIVUZCSFdiNzdVWmRsUkE?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMk9tMkpQdmtBWG9uREF3enhfRlB6SUpkdG5Pd09MZUVVcUxveWs2ZWU3RGZKQnoyY05wVktUY0ZWTGhLa05VUm5IZDFFTFZBLW0xWkQzbTRZUVV2YVREcE15LXVxOXkwcWx0S0RBVVZwM2laRXdpZ29EZ0ZCazN6d1JManZ0amZnc3ZQSmlNR0VHSko5THd3R2NMUXRqRGc?oc=5"
       ]
     },
     {
       "section": "politics",
       "outlets": [
-        "11Alive.com",
-        "95.5 WSB",
-        "The Atlanta Journal-Constitution",
-        "WSB-TV"
+        "The Jewish Federations of North America",
+        "KHGI",
+        "KFXL",
+        "National Governors Association",
+        "The Arkansas Democrat-Gazette"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Georgia Supreme Court rules Fulton County cannot be forced to seat GOP election board nominees",
-        "Supreme Court rules Fulton County cannot be forced to appoint GOP elections board nominees",
-        "Georgia Supreme Court rules against GOP in Fulton elections board dispute",
-        "Georgia Supreme Court rules Fulton County can’t be forced to appoint GOP elections board nominees"
+        "Jewish Federations of North America welcome Senate passage of Farm Bill",
+        "U.S. Senate passes Farm Bill; Nebraska Senators praise passage",
+        "U.S. Senate passes Farm Bill; Nebraska Senators praise passage",
+        "NGA Praises Senate Passage of Farm Bill",
+        "U.S. Senate passes Boozman-championed farm bill; Arkansas senators back legislation"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMHhaX0dYTV9iZ0k2V2FPeU9JcXdjVGJMMGZnc1VNd3BwUHRkTnAyQTA1dzVhdFAzZlU2ajVCaWVQeDd6R1Azd1JaZndoTXhaUUo2ZjhRTHEwX01DN1pPQmJ1Q1lZejY0UmR5SkVhTW5IaExRTjNxUlltZUtpNDB6djREVW94TmdBLVluWU56TXVOdk9zQWN4aDlXdU9KTFJ6M3MtQ3JkTlRqWVRiaHhwWll6R01Rbi1seUEzc2piWjd1WExNQUExS0RxcWo0TGpPZGMyZXdzdkVIQlZ4ZGhjTHlIS1FtaHlPT1JoTGlJNE81Zk5EUW9paXdqa096UWRRTHpITXk1cGF6VUVTT19pVmdYNjN2NDg?oc=5",
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVms0SEtxTy1IVW9sUG9Mc25wajdVRjFoSW1zQ29JTzhIS3AzTmZzMjlOLVZRdkduUFgxLTFxSEZfemlhd19aTENuQ0FIUGpraTlLLWNiZmhlQ1hQV1d6ci1xUFp1UlBJUlJzbHByXzNTU21fYk1UdUlNMjVTdWsxOE94UlZPY3c3bXJuQVR3eDdfZ1RhY1M3czdHXzAzVTBuOUNvczRGbzdvWDJyZkFpZGRXR0VHUl9KQnY1dFpHTnNPUXZkYWcwVjZ1dlhFZW4tSW5NWmlIeXVvbXVIU3B2MnJwbDJhZw?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDJ4dmRVUDdHdlNqWWc4ZWZHbUNfaXJrMHkzWHhnNXdrdlVCM2hSbzFURV9odkVjdXg5M1daM3BZTm5mdTdEZzhrS3pyNVIxRzNwUnZiQktuMUtfV1ZvbEFTZzlaNUJFd19EamRBTW9ENHo0eFNwdjFSTy1EVExQUm5XbVFtU2ticjVJQ0JZeTFjREU4aXBJcU5xT0FZczB4cV9RQm10YjJBNFRJZTg1TQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNk5GYlNPV01INW5FRVhMUXdTQVlkUVNZLXBPbF84VGY2cnJ0VlBRNGxiY1lPb25VcUVYaTlleGR2Z1JtNFVvUWcyVEdBazQ1d1M1VnNDUURNM1piYlJsTkJxVmJwbjVkNGZzQ2ZTS0hycWpDREkzdTI0Vm1GVGJOZHpreGpqWFBvMDhFVkU5a20xN2l4VjJDTkRjd2pTLWlrVk9vVE5oejh3RnEtZ2RKZkR1OWh2VThFU2U1WG82X0gxRWJOeDZIWF9ZRFltWnRwNkxUSEx1c3MydzR5VDBhOEExRTZZM0FWaFpnc254T0JObzhP0gGIAkFVX3lxTFBZMHd3QVVyTWM2QzR2QmhFQ0otNjdSQ3NBdUhQekZaWmpsa0FVRFgyVUVZU2s3MFlnNXRQSlNXYm42ampIempXa2ZmMEpWRG1JeVRnZnRSNGxPV1gyeXNQalpnd3hBWmo0bTRQTDVISkpJWHY5UE8ycXkwNGZsWGpVYmxLWnlSU2lJbk5falhzQnNnS1F1WFVoWUtJTzdPY09CdUtkOHNNWWVobFEzNjliMkg1Z0dYdGF4Tmg0ajA0R0RfVVlkQUVpTXFGUnJIcl9fTUx5NFQxWjE2MzJqV1QzUk55TG1Fckt1cmZBTXZuZ055M0NTdmVVQ2JUeFBmOThPUW9RRmtvSA?oc=5"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTA2emo1M0dKdW1yTHVtaVViY1UybnI2bUx0VXNUVTBrTnVPUmplUUl6RXpsVTh1MUNyajFtOUFtX0ZWdkg2SUdPdkFlbXB1eHpkeFJjYXNzbjNsMnA2aDBtTmlPYkZ5T3dLVlVRLWV2S3o5bS1WaHlfNmhxU3NrSEh0WHJFcXVZT3AydGpGOHRfUDdncGpnejlOMHNSTzUwM2lWNjZwSFVBY1VzYjRjc1RrTlJoQU9B?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFpNZF9aWWxzV0o4RklTeUpteTdVeF96bFNpTEtRS2VfcTRiS2RrU0ZhVnZiVkMwQVdBODY2TmU0SDdUejRxSnRHTUhqZXFWanRSQ1Fic1lfZFVkcnBQTkdMMEhrTmwzZXlJMjJUMlFONG5XaG42MzdldTBpVFpyR2hRaXJ5WmEtQzZxVjJ5MlN5QUlybVE?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0lUZDJWSzRJZ2RKTnBZdmczclg4NUdVdmIxY014eTdNNHoxVk91MFp5bG0wb0VnMWotSTJPRGZpTnI0TzBHX2tHTTNFejRZMmJLdzA0U0pfQmt5UjhrM2VaQTAzM29ONktUM29rSllsckR2MDlsTlhqUVloblpUZFV3LTZUQmhEeERFcERJV0tHUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUmpDUkhYWTJEZVI0VXVDWHNwc0JKUWNTVlV0bS0zajJYLVFMV24zcmViNktMc1B6S24zVnhHQ0UxWmRoNW1LZHEzTWRTYk1MRXI4cTVRMHN1dk1uZUdDY3lkZktqbEZyQ1QwRzJQNlk1VlVNRVZobS1hMnB0R0ZEM1RhbkZaazg?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYl9KRVpNN2Zya2drcGdYXzhNMGMwM2lWNXhrQzNISEdyU1p5N3ctTmpBdGFBalVCMFVHaEtfZWlxY1FHYlp6a2FBX1BBWEFDLTIzbkRGS21BMVU0ZS1qUlRXeDNfNlJ2eVBZdVVSTUk4VGZrNEY4R3dLNXkzdmRRLTlZZnhZR1paWXgzdHRUWjMxNFBqVHlxZEN3?oc=5"
       ]
     }
   ]
