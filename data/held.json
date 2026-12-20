@@ -1,34 +1,55 @@
 {
-  "at": 1797788832701,
+  "at": 1797801163116,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "Inside Higher Ed",
-        "13newsnow.com",
-        "Blogger So Dear",
-        "USA Today",
-        "The IX Sports",
-        "Yahoo Sports"
+        "NOTUS",
+        "Roll Call",
+        "Senator Kevin Cramer of North Dakota (.gov)",
+        "The Hill",
+        "Politico"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "After Years of Lobbying, Congress Passes College Sports Overhaul",
-        "Protect College Sports Act passes Congress; Kaine raises concerns",
-        "Congress Passes the Protect College Sports Act",
-        "Senate passes Protect College Sports Act, setting stage for historic NCAA overhaul",
-        "Senate passes Protect College Sports Act, upending NCAA women’s hockey",
-        "Congress passes Protect College Sports Act in overnight vote"
+        "How the College Sports Bill Came Back From the Dead",
+        "Touchdown: Senate sends college sports bill to president’s desk",
+        "Senate Passes Amended Protect College Sports Act, Sends Bill to President Trump",
+        "Senate passes landmark college sports bill, sending it to Trump",
+        "Senate sends college sports overhaul bill to Trump's desk"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1RRUTFwU3Roa3lUVlZoei04dVVxTXB4aGk1V01sVDlqWF9fSDRnT2FCTEw1VG4yRmNsSldCWkRybnFCeHlFY2UtS0F2aWtseVMzUm5rYmMzdVRxV0M4SUVkaFlfOEVseEpPaWxEelh3cnY1eldDNnpKSjU3QjNjdElwcXBnSEdzUEYwTUtYYmhKWkhZYTlwai1oX19YSnJKSGNya2ZhcmNKVzBfUmF3ZGV5TGVkaDVpYkt3?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VczdfcjdjZmxLWm9DTkh2b3Yxdmh1TmhuZDI3eHFlbmtVT0VTUjlhT2NBOEstNGlxS0Vialdfem9JOWpSeGFSMVVfR0U0TlQ0VHdUeXdqQWthRElnQVhPNzZfTU5tZUd6TFR5dXhMZXdVQkhXa1NHbDFR?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQN0haNEhZWHpPRE0tWDg2LTdyTjRlRzkzb0huQWl6Q3dLaURUbDlpMDhuR2VmSm1MbVVod2c2U3VoRUZwVl9PSU5VdlpRbTdmTXlqNDNKR1RYb2FieDg4Q05ncElnb3lfOGVzLXNhNUpVZWlDODh0S2dTZmk0X3lQVFRTSmVBdTNTSzUyLWNHYUljWnEteHdRWHJiamRtZw?oc=5",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczVvajNJc0NPSXdSXzVuWFBBU2NlNFJNVnpEWVptS29HQVBZam9vRG9VcVNRQnZhWU1JTGdxbElrdlNacXRFQW9Va1dib3FwTVVJWUM3ODNWNDc0RGJoR1lVQzZ0NEF6d0dpQktxVklTREFjUlhKQm9hZ0EzTjNiME5rUkctT0N4d3c1U0pwTDVRa2VtVXZfUnprNi1mczlsWW80T0ZoZTZvV1YxYnRNQkFUNnNuZUtUdm80bi1WaEE3SkYzUWVz?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlc0cWFseDlPdHd2WThwdlZBTXhJZUFBaXlEcXVUUGtkXzBobGEwVGhzbGtCYmdkV1poRkJheENFdko3eVdURE1xaVpLaU8tSW1mMVRiMEI2MjNib0pVaGdYcTJnalQxTjJnUzVzNmxHSjJZNlEwbWxIQ0FwVFhkR3p2ZXpEbGZYSE5sOUhn0gGTAUFVX3lxTE9VeXlDMTAzZHZTODhyaUtTWmpOLWVBcVpmM3IwakxSb0U5eFBleDZuaEJyT0laQVdYdFNlcmtpYUQ1Z1ZjVWlvcEpTODEySjBtZElEbVZTQWtuZGtUUU1QTXJlbmgtbUNvaFhfSWZnX1RySWdFalBnUkR6NkQ4SHd3Q0JYcWJhUUhjZnd0VGdibW42OA?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0duVjIxZkJoUG14RkFnRE1GRjR2b25DMXdCZ1V2NUgtUWVWM3hZN0szWHE5Zlp2TFItYk1wY3p6REdFeDJ4ZFkyTjJXMG1KRG9mbzRlS2FCSFpzSmlrMTVhR29STkFybUhwdmZERjhZN09QV3RpRjVQa1RCaVJJWmtqUnA1X01V?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "Golf Channel",
+        "13newsnow.com",
+        "Yahoo Sports",
+        "Grand Forks Herald"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Senate passes Protect College Sports Act, including amendment that figures to greatly affect college golf",
+        "Protect College Sports Act passes Congress; Kaine raises concerns",
+        "Congress passes Protect College Sports Act in overnight vote",
+        "Senate passes Protect College Sports Act, a blow to college hockey's talent pool"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMnNjZVpBS2V6a1lkTF83M0lVN1VCTVcyOGwwWGFlR2NIUTF2T1dfVHdEeG9rVmw3cGRQWndrZXVEYmNGcDVDeks4SFplNmZXSEgwQXlFbF9OSVRhRk01Z2RHUlM2dVBjQW9EbC1YblFIZFJPS1d3UG8tRW5Ma3pldVlCV29RZi1ERUtSYm9oRV8wTTU1dHlhU3ZEei1xeDVfNWZaSDFtOVYteVRoMG9Cc0JIZE9BWEpEMTIxZHhRWWtwdGIwek5TZllLeXBObGVSSFNYU2Y3Ulp4QQ?oc=5",
         "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVXdjVHJ0WGx4YTJxRE51YVQxSTBNVVNzX0x4SVB0dDNzSDlZSHZESDhhT1BzdjFyY29xMmVkYTU2VGxkcjQ2Qm0zVlplR2NqOVNwaGN5OVh5U1FWa1ByRjNKdEFxUFpYQ0JpNHZxczR0RkpvMW54Y3ljOVpKNFpES01WT3NiMW4tVEljTDZ4QUQyaWNSeTUtczEwLVA5RVM0aUMtd0hXbWdsNlMydGZrTE5QRnNTOXVBYTJmSDBtRmlxc0Y1S1NVM21sbFFpRmNFaFNvQVdfYmFYenN3RjRWYlM3bU5Eangx?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMkdLakw5WHlrbDRadUsxaEVSTjlaa2ZETVVkdXBkNW5rTHV2Y0ZmTXdLdGQ1bENGbERJVlhLSmkzY1ZkV1l1TGFxME9hdnZtdG9VWnUyakcyTmNOS2pla0J5Um9hN1h4WjE3bUliZHRUOWhBT2F4dk1ka09QLUdsTlkySFBfeGY3UkxyTUJ5Q2pxUHB1?oc=5",
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRkFzVmJobGhLeTRwTVdjOHViUVRSZFo0bHBoOV85VzRIOFZtd21ucUh5a1Jna0dMRkRycXlEZ0hDTjM3eWh0Rjh0cWNHRC1PMVBLc1B5RllKS2dXeGRKSVl5WHhFdXd2RHkwbHM5Y2hLZUhzOFo5czFkcXJERlB0V1ZpMVNfVzhkNUtuUU54SWwwSWdxeHgtUzhlTUkzRzFBZy16U01fbVh1aW45ZHJXVUtDMGpEcXZja2JyQk02T1pueFoxN1k2MEVhZmkxYkd1MHVsMVFDWDZsUWxxYXhRZWln?oc=5",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb3Nhc2RfQU14c3haYlA5VnBxZmgtemtMTm01UDZ2N21IRGNJZTU4aVkzT2VVeW5WWlRhdmlaQ1JfOGhIV1dwN1NlaWRLQktnNGlsRjVxUlB2NlVMUk5ZY25xMWRGdkd0WkVVNV8tTFY5OUhnXzhGWGFjRWF3UHZQczR0RXppa3luSUtGaVk1cExkU2l2MEF4MUVWTzh6a1k2SEF4Wl81NHNrZw?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGQ0MVZBTXVFaHFsZ1NnNXZOTjdNS0p5TjNhWjNVZjMtSUdUbDlMb3RzZWxOb1dacW9RdlJQZ1FPVmc2RWF0cjkybDFsM2xUUVllQWVsdnN4cGE5ZFJ2Xzhad0p6YkhpNjJ6YzROWVNKTUdxSGtVbXh2aXZSWGY1alRRb05pNU03Q01Cc0d2eDRNSi1NWUxTcEg5Umk5ZV92VlpjaA?oc=5"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGQ0MVZBTXVFaHFsZ1NnNXZOTjdNS0p5TjNhWjNVZjMtSUdUbDlMb3RzZWxOb1dacW9RdlJQZ1FPVmc2RWF0cjkybDFsM2xUUVllQWVsdnN4cGE5ZFJ2Xzhad0p6YkhpNjJ6YzROWVNKTUdxSGtVbXh2aXZSWGY1alRRb05pNU03Q01Cc0d2eDRNSi1NWUxTcEg5Umk5ZV92VlpjaA?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT2YtUHphd1BLTW8tX2M4VXFvSS0yUW9WUmJMbXFQcE5nbGxKZTU2ZEZaRjQtR25FazExdUJ5VElTZVVTNEgzTFZqa19UcjJQREZPcmJIVGNsVk1SZlpuZmNIUGRldENkcUtSVDExR0RkdG5la0JlWDR1MTNwcXBENUVaMmMtWjBlRmt5Q0hxVG9YdGJTU0pvS0dxWHpScWs3RnNQcFNRX0s1TUZGaXBOMGdpN0w4UVdJNHF0WEJmb2VFTzVpcXlMZw?oc=5"
       ]
     }
   ]
