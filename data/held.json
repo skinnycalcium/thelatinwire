@@ -1,55 +1,61 @@
 {
-  "at": 1797801163116,
+  "at": 1797812842176,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "NOTUS",
-        "Roll Call",
-        "Senator Kevin Cramer of North Dakota (.gov)",
-        "The Hill",
-        "Politico"
+        "KBTX News 3",
+        "FOX Carolina News",
+        "fox8live.com",
+        "KLTV.com",
+        "WECT",
+        "WKYT"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "How the College Sports Bill Came Back From the Dead",
-        "Touchdown: Senate sends college sports bill to president’s desk",
-        "Senate Passes Amended Protect College Sports Act, Sends Bill to President Trump",
-        "Senate passes landmark college sports bill, sending it to Trump",
-        "Senate sends college sports overhaul bill to Trump's desk"
+        "Senate passes farm bill; Madison County farmers question effect on small farms",
+        "Senate passes farm bill; Madison County farmers question effect on small farms",
+        "Senate passes farm bill; Madison County farmers question effect on small farms",
+        "Senate passes farm bill; Madison County farmers question effect on small farms",
+        "Senate passes farm bill; Madison County farmers question effect on small farms",
+        "Senate passes farm bill; Madison County farmers question effect on small farms"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VczdfcjdjZmxLWm9DTkh2b3Yxdmh1TmhuZDI3eHFlbmtVT0VTUjlhT2NBOEstNGlxS0Vialdfem9JOWpSeGFSMVVfR0U0TlQ0VHdUeXdqQWthRElnQVhPNzZfTU5tZUd6TFR5dXhMZXdVQkhXa1NHbDFR?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxQN0haNEhZWHpPRE0tWDg2LTdyTjRlRzkzb0huQWl6Q3dLaURUbDlpMDhuR2VmSm1MbVVod2c2U3VoRUZwVl9PSU5VdlpRbTdmTXlqNDNKR1RYb2FieDg4Q05ncElnb3lfOGVzLXNhNUpVZWlDODh0S2dTZmk0X3lQVFRTSmVBdTNTSzUyLWNHYUljWnEteHdRWHJiamRtZw?oc=5",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczVvajNJc0NPSXdSXzVuWFBBU2NlNFJNVnpEWVptS29HQVBZam9vRG9VcVNRQnZhWU1JTGdxbElrdlNacXRFQW9Va1dib3FwTVVJWUM3ODNWNDc0RGJoR1lVQzZ0NEF6d0dpQktxVklTREFjUlhKQm9hZ0EzTjNiME5rUkctT0N4d3c1U0pwTDVRa2VtVXZfUnprNi1mczlsWW80T0ZoZTZvV1YxYnRNQkFUNnNuZUtUdm80bi1WaEE3SkYzUWVz?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlc0cWFseDlPdHd2WThwdlZBTXhJZUFBaXlEcXVUUGtkXzBobGEwVGhzbGtCYmdkV1poRkJheENFdko3eVdURE1xaVpLaU8tSW1mMVRiMEI2MjNib0pVaGdYcTJnalQxTjJnUzVzNmxHSjJZNlEwbWxIQ0FwVFhkR3p2ZXpEbGZYSE5sOUhn0gGTAUFVX3lxTE9VeXlDMTAzZHZTODhyaUtTWmpOLWVBcVpmM3IwakxSb0U5eFBleDZuaEJyT0laQVdYdFNlcmtpYUQ1Z1ZjVWlvcEpTODEySjBtZElEbVZTQWtuZGtUUU1QTXJlbmgtbUNvaFhfSWZnX1RySWdFalBnUkR6NkQ4SHd3Q0JYcWJhUUhjZnd0VGdibW42OA?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0duVjIxZkJoUG14RkFnRE1GRjR2b25DMXdCZ1V2NUgtUWVWM3hZN0szWHE5Zlp2TFItYk1wY3p6REdFeDJ4ZFkyTjJXMG1KRG9mbzRlS2FCSFpzSmlrMTVhR29STkFybUhwdmZERjhZN09QV3RpRjVQa1RCaVJJWmtqUnA1X01V?oc=5"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxONlhsemUwSXlfYk93YnJ3NGtsWkVzaVJiR0NwUl9uODJNMkg4R0RQZmlxZXJHZVdtendQUUpjdDJVWFNyUHhRVG9YdE1uS01qR1Z4WUN4QWdaUGtpNDdCS19ETlRLQTVBNlhGRlVXSVM5TkRDQ0RKV3BYZG1LNVpLcC1DdmtZR2Zyczc0dEJJVXJxN0ctdzNZUnB0V1R1SXRmUy1iY3YxRnljNmlYZlBZMUtTTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOajdGWlFIR0lqS3VLb1F2VFlpQS1wTGIwMDI1Wm9OZ216N1I3OW1ucC1HMkxfZlY5Q0pTLXZieU9JaVhoeUMwTDVualdoTjBMNFRPLTZRRENLeFhSai1MVnN0VWh0QkQ5LURJdWFYczJlM0I2YlpoOWp0MFdVMG9PS0lJWmJxLW9vdnh2UjQxeHdsRDJIak55cFg5RUNlaG9xeE5QSWcyaEZxSklHNU1DS01uek1ZRlkwcW9pcQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2RQWi1NcENlbktOVGZ1S3A0dll3ZGh1ZnJTdFNYLXhfQVRIcVJzU2dEUWIxUzVVRDgyS2lPZjZqR3g4dFQ2a3l0ZDd5N0kxRkVtTFFzOFRPVDd2NHh0cmFBeTZYRDlWSE1fOTZpam1DT3FOWUhwdnFEc2VJbFBVRFBVNGNPSkVENHJ2QWNocnk1aW5iQmk2c1NweXA0V2dCckRZaUhXZDdzNlRqVTdzeFV0YU9OdHNV?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDJBLWJMdm9sbzdjN0Fjc0JJc0JQalhKa2hybjJpdFlBM3N0eGJObDItOXRwc2hfbGdzV0gwYU0zc3U0cGo2d2R4Ym5qZWVFRFdQcjN5LVp6dmdqX25Ib2l6YUZmZ0txZ3JiNmJsTGJMTElfXzZXTXZzMEpCd3VGbXFnRGRFMkdnSHVLTFpxM1NMVnNBa1dHcjFJOVE3OWhjN3ZDclNocG1ycGxraUlRSnBLdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUpDTGhkZ1VRQ1ZEcV9uSlJTcng4cUZsZ3NOemdIRzFCdjRrMTg0T3MtRW1CXzFxZ29XZ0IwaGV5TEdsdV90b2txNjdkd2htblk3WWxOV2lsRVl5QklPSU9sdFYyZHYwVTZiaEYycFA5OEVNZW5uUzI1MGNYeDZzQkU1SFJCNGxkbTFoWUZpQjZWb21Ga3h6WjduS2tiSDRBZmpqNWZjaVBhTzVIbm1CRjgtaw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVW1aS3hEWTY5dUFUaWdvU2F5bVVBNDF0Z3FnYldUOEpkMVpNb0VkVnhhbmZnRTd3X2xXSHg1WUJtQnhWWGN5cEFjZFItVE1FRFBpZlhhZ2tYaGlFRzNtN1QyRUtvZmROOEs5VTJoVkkxNlE1cEhYR3BSb2lhR2hnZG1SOWRIVkN4bFVGb1czb2lpVGdWYkRzbDhhMkR4YVZXQUVwSU5wR0lZRGfSAb8BQVVfeXFMTklrSTZza3dmZ0o5a1dqRDNNUno2aVRvSFpraXlnY2UtVWxxSk5mbndlSWtfR09DY2pxbXJ0Xzg1SVl2Z1d6ZGhoaThHNE1EUm5PcGZfdkhEQ2ZjanJRWGxlTllLR2pOaG5RanNucnp5c1BUWGdBQ1lfeEZ6NUk2QTBSYTdOT2Z5VjZWZmpXNUQxcWNYWUFKT1R1NURTM2hRb0hoOEhDRzFoSjBsamlYbk9oWVJnZm1zeVJaZ0dYYmc?oc=5"
       ]
     },
     {
       "section": "politics",
       "outlets": [
-        "Golf Channel",
+        "Inside Higher Ed",
         "13newsnow.com",
         "Yahoo Sports",
-        "Grand Forks Herald"
+        "USA Today",
+        "The IX Sports"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Senate passes Protect College Sports Act, including amendment that figures to greatly affect college golf",
+        "After Years of Lobbying, Congress Passes Sports Overhaul",
         "Protect College Sports Act passes Congress; Kaine raises concerns",
-        "Congress passes Protect College Sports Act in overnight vote",
-        "Senate passes Protect College Sports Act, a blow to college hockey's talent pool"
+        "Congress Passes the Protect College Sports Act",
+        "Senate passes Protect College Sports Act, setting stage for historic NCAA overhaul",
+        "Senate passes Protect College Sports Act, upending NCAA women’s hockey"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMnNjZVpBS2V6a1lkTF83M0lVN1VCTVcyOGwwWGFlR2NIUTF2T1dfVHdEeG9rVmw3cGRQWndrZXVEYmNGcDVDeks4SFplNmZXSEgwQXlFbF9OSVRhRk01Z2RHUlM2dVBjQW9EbC1YblFIZFJPS1d3UG8tRW5Ma3pldVlCV29RZi1ERUtSYm9oRV8wTTU1dHlhU3ZEei1xeDVfNWZaSDFtOVYteVRoMG9Cc0JIZE9BWEpEMTIxZHhRWWtwdGIwek5TZllLeXBObGVSSFNYU2Y3Ulp4QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWG1TMVc0ZUREeW40U05SYnMtYjBjT2hRQURGZmFMaWRHcVk2ZVpaazMxbmthQzFkR1laYVpTUW82c0dVSWJVUndwd1ZFbjlqWTByOG8wWjkxTE5WRGRJNDJfVlRDdExQS2czOVlVbmh4VUx0cVN4U3FwV3hGdnBOTmhoVF9Qb1dvSTBVaHJVajdzYWZaYm1FejFBOExaS2l1WnBIV3BkbXZsd3JlcUFBYg?oc=5",
         "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVXdjVHJ0WGx4YTJxRE51YVQxSTBNVVNzX0x4SVB0dDNzSDlZSHZESDhhT1BzdjFyY29xMmVkYTU2VGxkcjQ2Qm0zVlplR2NqOVNwaGN5OVh5U1FWa1ByRjNKdEFxUFpYQ0JpNHZxczR0RkpvMW54Y3ljOVpKNFpES01WT3NiMW4tVEljTDZ4QUQyaWNSeTUtczEwLVA5RVM0aUMtd0hXbWdsNlMydGZrTE5QRnNTOXVBYTJmSDBtRmlxc0Y1S1NVM21sbFFpRmNFaFNvQVdfYmFYenN3RjRWYlM3bU5Eangx?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGQ0MVZBTXVFaHFsZ1NnNXZOTjdNS0p5TjNhWjNVZjMtSUdUbDlMb3RzZWxOb1dacW9RdlJQZ1FPVmc2RWF0cjkybDFsM2xUUVllQWVsdnN4cGE5ZFJ2Xzhad0p6YkhpNjJ6YzROWVNKTUdxSGtVbXh2aXZSWGY1alRRb05pNU03Q01Cc0d2eDRNSi1NWUxTcEg5Umk5ZV92VlpjaA?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT2YtUHphd1BLTW8tX2M4VXFvSS0yUW9WUmJMbXFQcE5nbGxKZTU2ZEZaRjQtR25FazExdUJ5VElTZVVTNEgzTFZqa19UcjJQREZPcmJIVGNsVk1SZlpuZmNIUGRldENkcUtSVDExR0RkdG5la0JlWDR1MTNwcXBENUVaMmMtWjBlRmt5Q0hxVG9YdGJTU0pvS0dxWHpScWs3RnNQcFNRX0s1TUZGaXBOMGdpN0w4UVdJNHF0WEJmb2VFTzVpcXlMZw?oc=5"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWZUR3hiYi1hcEcwSmhOeDNWTUQ0QnFPaG12OVdlVUJhTEpUZEJkbVZ3WkVmYVcyU2Rscy1WOW1iOWNaMG5yMWloQmZiMHlBM3JiMTltWFhjNTBES0JDUS14Rm5SbVlBMlZGSXJMSDJIM2pZS1hrR2tPOWtxbVdJX0tPQWIzRll0WDJqY0l2by1WYTJKYXl1a2xHZ0dXOGdqMXk3QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRkFzVmJobGhLeTRwTVdjOHViUVRSZFo0bHBoOV85VzRIOFZtd21ucUh5a1Jna0dMRkRycXlEZ0hDTjM3eWh0Rjh0cWNHRC1PMVBLc1B5RllKS2dXeGRKSVl5WHhFdXd2RHkwbHM5Y2hLZUhzOFo5czFkcXJERlB0V1ZpMVNfVzhkNUtuUU54SWwwSWdxeHgtUzhlTUkzRzFBZy16U01fbVh1aW45ZHJXVUtDMGpEcXZja2JyQk02T1pueFoxN1k2MEVhZmkxYkd1MHVsMVFDWDZsUWxxYXhRZWln?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb3Nhc2RfQU14c3haYlA5VnBxZmgtemtMTm01UDZ2N21IRGNJZTU4aVkzT2VVeW5WWlRhdmlaQ1JfOGhIV1dwN1NlaWRLQktnNGlsRjVxUlB2NlVMUk5ZY25xMWRGdkd0WkVVNV8tTFY5OUhnXzhGWGFjRWF3UHZQczR0RXppa3luSUtGaVk1cExkU2l2MEF4MUVWTzh6a1k2SEF4Wl81NHNrZw?oc=5"
       ]
     }
   ]
