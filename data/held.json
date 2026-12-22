@@ -1,38 +1,4 @@
 {
-  "at": 1797892935838,
-  "held": [
-    {
-      "section": "politics",
-      "outlets": [
-        "KMTR",
-        "KBAK",
-        "WSBT",
-        "WLOS",
-        "ABC10",
-        "HeraldNet.com",
-        "Yahoo Sports"
-      ],
-      "lines": [
-        "center"
-      ],
-      "titles": [
-        "Protect College Sports Act passes in overnight Senate vote, setting up Trump signing",
-        "Protect College Sports Act passes in overnight Senate vote, setting up Trump signing",
-        "Protect College Sports Act passes in overnight Senate vote, setting up Trump signing",
-        "Protect College Sports Act passes in overnight Senate vote, setting up Trump signing",
-        "Congress passes Protect College Sports Act, sending bill to Trump",
-        "Congress passes Protect College Sports Act",
-        "Protect College Sports Act: U.S. Senate passes modified bill in decisive final vote"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZzFiS2czTjN2d082X0pfMlpCNGxxeFJlWXVucXJYTG95MHFYYjZoVEZUNGR6ckhaNDBiV0dWTlRPM3dkbUs4VlJfTlRESkZ2RUxQb1cxZUdES1ZwXy11TUdmYkZYa0M2NzNUdGgtZ2ZzNE16VjBCUlZKQkxhR0VVMGNJQjVWYTB6TnB6emFYY3JPc09jODlMd3I3Tjl0bVpGdElYYk5VbU5KWlJnOHRfUUgxTTFDUDV3cjcycFVsbmVrSzJ2MmxNWThnZmgyNU1zQ3FjaVdoTFFuYklXSTJmN0E2Nzl0c190LVhB?oc=5",
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeDRfcVJTYzBVUlRVcWVZa2lERTZFQXdBR1lhSkUzYkNockJnd0VMZFdicm9mc2NLVnJKZmkwRGoxMWVkZVkzTVdlR0MwcjNZNVpoT2Z1bzhSQk1ESlVtd0NJZW05TjFnQjl4ejlEOU4yVjRENUdqMnl0NmFSTENWbW1QRW5vVnZRZXJGNFFqX0d3VjRlSTVfR0habDUxWkxBOHJzRm5QTmtKVHNmbGFBdGJWOXdkYWRKaExvd2RlaGo3WFNHSDdET1hZN2FkUjBvejRLNFRqVTMyRkxEYnc5R21Wb1RvZGxlSS1DWG5UM3BId0p6TDQ4?oc=5",
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcndpOVducUlFcmRPSlF5bWREQWhGY2RBSm95VWlLZ3libUM1UFE4eEZ5bmVKam9ESEVTMEx2XzdZWEtrclV2aVRNUEY4UGhUelFYdmNuWEJXcjY2T0luTUR0c3ZCTWFmOFlyN2paTTVfZ0JHdjVSOHZjZHl1SzQwc3BjM3J6cUdGcEV5QjNVZlRvTE90aVBaZGxQNzhHaTQtekJrNEc5ai03MENFc2swUk9FdzBkaU9kczNsUWtaamkwZ2huQm1OUVFUTloxalFERlNxbVFwNk9qUG1CN24xQ3hvNnE4VklmelE?oc=5",
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcDY0ZU16UVdpbXhjOG5HOURKbHZabzZrTlVGU0RDWm13emVYaTZKZDZjMElLV2J5Tjk1Z0JSRGpjVHdReWdab2h3NXI2SkY2N3JvQzVRczh6OGwtR0s0S0hqaGI3VmxKNm0tdmw3eEdmY2VELWhseWhCVjRwRWZ5dDZqTkFGRmYyUFJ5SVRyZjNCQlNXMk9tMFdRb3VSSHljM1VJamZPSklRRTZQNW5CUHhGN3cyeWQxYlRwRGZoVDRrZUJ1aVVReElfekhGTzlDRWVRUzNCTTc3cm5XamtR?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMklIa3ptUko5VEZZVjBwUC1IRGozU1dFcDh1MnRMM2tBUmZwZHNZRDhuRVlabGxMWmJ0OHh1T1B2YlQ4WXV3bUE3VXcyRFVVWjJtS2V3ck1tVmF5a3ZzVGFjZ3BYV3RaXzM2Zjg2Z1pyNjFxd3FDam10NXlEMTg2N1RpN3hmeWsyNWctZzZjY1VMZlY4R2NabUJKTkhmTGRidVlYdGVR?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWk9aa0FxZU1rQ0pQdjFaendabDFzVXlzVUZWV1c0TDh6TGw5OU5UajRKTWhIVE1DM0JmSEQ4ZVFnSGc0dHV3cm5ocUhSTnIxUDM4U3lIUFVHWVJ4VjZubFZkQ2w3OVZ5RFZ6d3RZN3lqMUpEQlMyWEstOUxrTFh5TUxKa1NjUjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVVBSVJDaVZNR29PMG9BRzFhcEVXcGNqd3BOUmVZaFVyR21kbE82cG4xRnJ1TllwNGwzLV90NloxZzdpUEhnQnhsTmd1WkpFd2taUjhxNC1qWVlkVFJqZkp5bEs2VGJRZ20wX3ZQX25PSGpPZDlRQTk0cXhMOEhNczEwOTRuWDhoWElXVHJ2QU1VYUtPenVLUHZHWURmWnlnc09MV1RTaUVfOU44TUo2VDJKbHFsS2JzaThLN2M1T3NiYU9JdnJyZUFrVVZ1bzdwRXhUbUpZN2M5dFJNU2pMU1lQQUJTSUJramJRbC1Qdjg?oc=5"
-      ]
-    }
-  ]
+  "at": 1797910370567,
+  "held": []
 }
