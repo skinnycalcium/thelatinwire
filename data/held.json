@@ -1,64 +1,52 @@
 {
-  "at": 1797961927763,
+  "at": 1797979752942,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "Manufacturing Dive",
-        "Forbes",
-        "Barron's",
-        "France 24",
-        "KTVU",
-        "Yahoo",
-        "The Hill",
-        "CNBC"
+        "The Current",
+        "The Atlanta Journal-Constitution",
+        "WJCL",
+        "The Georgia Virtue"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Congress passes bill that tightens chip export controls",
-        "Nvidia and Other Chip Stocks Down After Congress Passes Export Control Bill",
-        "Nvidia, AMD, and Other AI Stocks Fall After Congress Passes Chip Export Bill",
-        "Nvidia scandal: US Congress passes bill tightening chip export controls",
-        "Chip stocks fall after house passes bill tightening AI exports",
-        "Congress passes AI chip export controls amid fallout from Nvidia scandal",
-        "Congress passes AI chip export bill in wake of Nvidia scandal; heads to Trump’s desk | Sunrise",
-        "Chip stocks fall after House passes bill tightening AI export controls"
+        "Effingham judge quashes Dillie’s state House election victory, reinstates Hitchens",
+        "Georgia judge disqualifies Democrat David Dillie in state House race",
+        "Judge rules David Dillie ineligible in Georgia House race",
+        "Judge Disqualifies Dillie from Georgia House, Invalidates District 161 Election Results"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRERMY0ZFY1I0SEJIcVhnT0h4cXRzY2h5WEo2dk5sQWNWNWpHdG1FZzNMNjREVnRWRFNWejJZU3M4b3hqeTBVOEZKN3hPWXJmcFcxT05Rd01GM2VNTnUtYjlKMVd0Nk1UV1NmQ3dvY2dxZ0hZVXF4VzhDeUVJRGFoZmpjZ21DRTVJYjdEVVdJOHc5cG5DTTM4UV9samUyczlEQU9KRHRRZk8zcmFKSmlj?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVdQcFZwUmgxclF3N2duajBjTEdSdlEwX1ZQak1DUFgxOXFIUGg5VGNVUlNJVUZYOE1UNk5aekhCM3BMT3pjSGFuYzRoTEQxbmdybE5RdVYtTjNHQk1xc3FLNUpjTmZIR0NteWpDM2RZeG1neHdvWS1qZ0ZoM3l5bzRKNWQ0UDA4VlljcVZVb2NDYUNqdmFIZ0xXLWtWSWtnbWs1Q0t5VXZCc2NkMV9UMGZkRUVuWFNhNWVB?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0xpa0ZMSUVpdDdRNk1sQS1MZ3JjdlU1dlZ4WjNicEhyeHIxMkE0dWhhU1YyV1ZqeVJVM05Wc0VIaTdtTzJYU0pNZ1d0YU93X1RtQm93cEpTSml4TGJoaXBsQzZoZm92UTRzTnNkcTdEOC1la3g1a2VMZlI1NnBQc3VCUXl4NWdVZGtHUndieXIzME9La2k3Q3JyTzF3VkQxWVVzYVlHR1ZfV3huakpjV0NtSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtWDRnb0luQmxqZWR5UW1CUTRUQmhFaVIxNUlObUFYZTkyTTRmWFY1RUVXMjFxTzVJVWlkOEdBbjlma1FFN2w5OFI0ekJMZUlxNUotM2xNaGRjQ2PSAWBBVV95cUxPVm5xSXl5endfTWFqTzgzNzBUOVRZTlpsSXNMcC1UMW5GYUhnN0YtUXJOVk5KOGdwcW8weFlCSVBSN2tBeDg2bGFfZzkwWjJlS3B1TzBZVENEZExRcFRnNjA?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVNINUNKSmtmVjNhTlZ2QVFBT2pyTHAzd2ZIX0lfTGtwNU9POWU3SGJRWC1yemc5WGFBaDJkdXNZTHpGSFhzVTJpaFV0WTJpVmpSNmNtXzB1OTNNN1BiUUJZZV9RMXlXYzJ5MEdETDhmNE8tVW9YNVhVanlHOWhiVHhUYkxMcF9RWk1EUGtYWmdDTUxUcUIyWDhNVGlQdnNoOW5zNzZSLUVVTzNsaTYzMUJhWWRNYnd6dEt5Ui1vcVctZWM?oc=5",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1ZuOXNwbDlocEFsSUwyN2oydWoxX204RnVrNGtTekVVVFFuSnk5TzBuaFdtSE42S2J4Y3lGNXcxRzlMdHFBRHM3YzVZMlNIV0xGZXRWZUJPOTJSYXYzeGdsZnJpRzBmZ1dReTNkWElBNldMQWc3bUJjZ2ZBWjlsOUFQWS1YYk9kcnNvTF8yanpGM3lGSXlBZDR0SGlPQ1FZa0pvY1U3MWppdkNXLTl5eFpPZl8waDZUbUlFRkJSOWlkRG84dGY3ZmNPcnVXRk5P0gHWAUFVX3lxTE5qZzhBZDFVbUg0azl3a0NEOTNoeWR1c2l4S05VLWhHUEhpYVNhZnUwZXFyMjBGbDg5c1AycDE0SFVMZVo5cjR0QmcyTlRBSnNfanhMQTRuZjZDYW16TUxOa2FZWGJnVU1rVEhpd2k1SkVHT3pGbG9oMVRRMVR4eG9pamFVbUhsVkFpaEJhZFptQUZfV3p2VW9Fci1nUjVENWd4NTMtOE8wNThQa2lKVDRqVFM4X2lRUEpNeTBsT3FGTlZWR1RfVllIc0tzMDdBa1AwZEVnbUE?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZndoaE81dHZpOUdJYVFydHZEamxkS0paVzd5WWszNWJuSHRtbXBuMUJmV2lMU09GT0FFNnFncHpBQklMYTdiWmpJMVNWaDRqbFlJRkVFNWs5bUZYaWwwRnhxd21FWlJja2NhYUZNcV8wSklvMTFaaGxSNnE0Z1lVZGVRWXZETUZkb3c0VmxEVTVnYTZhVW5OZDZBcDQzYlpLdEcwSDdVMnhkbXFtVkM1Z0VTeWFtNEYx?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM3V5U2JRSzhHVnJsdUxWZXF5QUdsSzkyY0YtUE5ZamRmTXZXVnZUOFNtQUQ1NkVlQTB2S2NWbDNYbml1cEdqSC1sOEFFX1F6Y2dpdkcxUVNRSG54QWt5YnZ6OWtvUi1KVURQdzdobTQyXzJiQmdGWDgyTWVQdFBpTXZVTWdEN0hpZnpGSnBILUZHbVE4ei0xUEUwWnlsaWFHWTlvV1Bn?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnZxMkd2a1d4R2VsTm5lR2p6UlVIVW9DWXh0N3N3MXZubFdNeXR3bUwxd1pyX0ZIWG93UXpwZTJ5TWJuWmdyQTFhUDJsd0lzRXBkTUNldWhHalBNQjN3THozN2JkTHRUeTU0dXM3aE0tRXE5ZGYzLV9QYnpySXJEVFVUS1lUMUhPRmYzSHNSc2VwV2xvcUE?oc=5",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVVFOVEhjWU9tNlY0Y0ZPOHFnc28xMWZIM1hJODN5V1luR0xZc2FiSlBiUHl5NmtxWWZiU1dOdUphQ2pfSUdTQjhlRGVjQUpWMmlEYmtRdHBXUUJjZ0NZY29pbG83SGU4LU9CVzRVbVhWeDVhUzUwYTBhd3dTTWZhUV9ETnFEazQ5QktaQ09ROW5CVXdYMjBqQVJ6M2d6RGthV05CdEN4Nm9oSlBIYlpmSnhiTmVNUEdQcmhGdDNkSVFiRDNPdTNKS29pZ0wwUm5V?oc=5"
       ]
     },
     {
       "section": "politics",
       "outlets": [
+        "Substack",
         "ClashReport",
         "Military.com",
-        "Yahoo News Canada",
-        "www.mcgoo.com.au"
+        "Yahoo News Canada"
       ],
       "lines": [
         "center"
       ],
       "titles": [
+        "Mexico’s President Sheinbaum warns the US against intervention in Cuba",
         "Mexico President Sheinbaum Rejects Military Intervention in Cuba",
         "Mexico's President Warns Against Military Intervention in Cuba",
-        "Mexico’s President Warns Against Possible Military Intervention in Cuba",
-        "Claudia Sheinbaum Cuba Warning: Mexico President Says No Military Intervention as US Pressure on Island Keeps Rising"
+        "Mexico’s President Warns Against Possible Military Intervention in Cuba"
       ],
       "links": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfQ2c1TUxUZ2s4UDNxZWg2SThhb0NDRnFfMEZrNkhOYlhGVFp6RWdjWldRM1lsSXd5V080a3VJd2VmdHNtTC1xcU5Rd083b2pWM0RQVF82aklVUGhBSE9CczJaVW0?oc=5",
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxQczRhWDh1Wl9CVGVaX0VYemFYTEdXNEFtVkd2OHc1UGJrTHNWYW9oSl9XTW0yMEprcGlDc0VVZ0luVEotZ3RuQXpOOXY5Umh6c3JXcEJMM0Z4U1NfNUtsUzdvMTJDUnFuS0ljbzFudHhNcHFwR0lGR25rSHRQR2ZoTUxQSThLUjBuU0Y0aW1xZlVSRTc1U1I3UGJLV2tDMkJvVXZrV3hOaVY1YnFvZlMwdG5Ra3k3NjVfeHU1bTRRR05LY0pt?oc=5",
         "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbUxsNENEMlBDU0NjRWV3bUpMTnF2dTRmUTdDdi15cndyXzU4QzlkN3RqanJqS3pRUWhUYlJybzBLVlluV3l1RzBTWW9sa3BtcFJ4LVBZSzJRUEFyT0ludHM4dlctbU9zYkdobmE1aWFyMmc4ZjlzcmZKaEFwTHdMTzN5UHBOVlp3U3duWklUdE9PMFJ1VUtOdw?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWxPOUFUVjNxbF8tTGRmaUlSZWYzNk0wSzdodW9MT2NrYkl1eWppa0lVWHNDb25PRTV4akhEQmREWEhkSTM0TlZrNllxUERrQ2tFMkRRUmNCd0xaWnA4SlZwZUZpMHk2OFg5Nk5pZGFjM0wwNXJtZ0tUa09QREZYUkI5bzNEMTg?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHQtWjZ4cG5LWWZhZ0lmeHdURnJjWFZGazlkb1RrZmhNcTJyX2RlQlU3YWNQYVQ3THByNGd4bWsyMktzTklqN0phRVh6cUFZaHpVYlFROUtsNXhfTG95a19lRHVjN2hDZU5sbHRwOU9GOEVUMnV2V09DWk9LcFJ1WHJRamFYQkl4WnJuampidVZEZVREUHVtTDUyQU1Pam5aTlE4NWhiNjIxNDdId01KWHVQMEt1ZzdRUWFzejRlLVlzb2pkVVVjdl9xSVViVUk3UXB1T3FSUXY?oc=5"
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWxPOUFUVjNxbF8tTGRmaUlSZWYzNk0wSzdodW9MT2NrYkl1eWppa0lVWHNDb25PRTV4akhEQmREWEhkSTM0TlZrNllxUERrQ2tFMkRRUmNCd0xaWnA4SlZwZUZpMHk2OFg5Nk5pZGFjM0wwNXJtZ0tUa09QREZYUkI5bzNEMTg?oc=5"
       ]
     }
   ]
