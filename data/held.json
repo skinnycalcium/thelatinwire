@@ -1,4 +1,32 @@
 {
-  "at": 1797910370567,
-  "held": []
+  "at": 1797936575026,
+  "held": [
+    {
+      "section": "politics",
+      "outlets": [
+        "Türkiye Today",
+        "Technology Org",
+        "THE ELEC, Korea Electronics Industry Media",
+        "ClashReport",
+        "Quartz"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "US chip export bill draws backlash from China, EU after 331-0 House vote",
+        "Congress Sends Chip Export Controls Bill to Trump After 331-0 House Vote",
+        "US House Passes China Chip Export Control Bill, Awaits Trump Signature",
+        "U.S. House Passes AI Chip Export Bills 331-0, Sends Them to Trump",
+        "The House unanimously passes new AI chip export controls and sends them to Trump"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkZYcUhaSF9EcXJhWFRpY1dJUVFYTUNmTGtLNnB2MHhHXzVtOU1mS29sMUZIaGtJWnliMU9RWDd2VjE5T0hkaW16d1JWVHdmc2x1S2hjdWdRWWFXenQtRnZQZGlZdmNLWlh4SFBZdGtvdDNUN09RU2VjSlgycnlFT1JtMnFNSFlXS1hSTDRrMjRpRG12WWNoYmVzbHZfRDEwNUZzNUtsenhTbzhHZ1kzaEgxUkE?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlRlWVl2VU16bGFGcDdHcUg1eVdsNWhIODZvMmlTZnVfaS1iSVZDaWhENnB6WnBwUXFzeEpxdm9YZi1XVGFPQllQZUtmZEpBVHlLeVo0STVSczBka3pOandnUk5Qb3B3YTFCS1YtcDI2SS1HTURaV19QanRCVEJnM1ViU2Y4ZXR2UXcwM1ZtR0JhSE9aNzRRTlo4eUwyMHBvWlp0TkpMSlBhc0Yz?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NUUZVRHJRUW1QblFYdXlINzUzQm9SUm5lclZEOHpoSGwtUU1oVXdxWkJwcGdpVWg1U2x6MXR4dWRjQmpLNkE4aGFjMFMtNW1sSzFSREhkZWdDc19wMnowQ1VwWGxlOHc?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaW1HUHM0TXpHZDdtbHJaWHUxRFA1N3RvZllrc1NZVkxrZWtLWU5vcnRxYWUwa08zNU1fS0M0NnVfaVpnN2F5bTEtQXpnUEN1Z2FxYlBpZE9OLVRSSkVSSWRGbFRQS2NSSDJncm43WHlfaWhZM1dDMkFGV1FNVlhFRmJ1ZDdBWkpQT1AtZjBNVzE4Ul9tNDdQb2N3aWFUcnJGZl84UHltQ0JsQ3N0ekdRZmt0Z25YYjZ2VUh0V2pacUgzODQ?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE5wS0RKWlNvZHBxcGo5QUtXeWhkTmpLVlBKeEFSc1ltQkZkT1ZwMFFlUWFUM2Rsb2tUN1dXVGFUM2JFWXVWdUlhTThGQVZKbHlBcU9VbEFsMGlvdnNwcHgzcWhYS0JGdEdsVlFzSUFjUzZuQQ?oc=5"
+      ]
+    }
+  ]
 }
