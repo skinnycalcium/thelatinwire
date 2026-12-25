@@ -1,36 +1,32 @@
 {
-  "at": 1798163541686,
+  "at": 1798188122104,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "KGET.com",
         "Yahoo",
+        "KGET.com",
+        "KMPH Fox 26",
         "San Francisco Chronicle",
-        "Hoodline",
-        "KBAK"
+        "Hoodline"
       ],
       "lines": [
         "center"
       ],
       "titles": [
         "California Supreme Court rules with Bring Back The Kern, marking a win for environmentalists",
-        "Supreme Court rules to keep water flowing in the Kern River",
-        "Kern River belongs to fish, not farmers, state Supreme Court rules",
-        "California Supreme Court Rules for Bring Back the Kern River Case",
+        "California Supreme Court rules with Bring Back The Kern, marking a win for environmentalists",
         "California Supreme Court sides with Bring Back the Kern in river flow dispute",
-        "State Supreme Court rules to keep Kern River flowing",
-        "State Supreme Court rules to keep Kern River flowing",
+        "Kern River belongs to fish, not farmers, California Supreme Court rules",
+        "California Supreme Court Rules for Bring Back the Kern River Case",
         "California Supreme Court rules in favor of Bring Back the Kern, overturns appellate decision"
       ],
       "links": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlZDdEdoMmE1Rk9kZHFzRzNpc0pCZDdBdUdGNGp6SXRaOHJMaGFNNlduYW5rY2ZxOWdHTm9IUUJmWlRkd0MwQVBlVVZKTEM0eFBGWXhjd2M3VGJvXzQ3LXd0X20yVzgwa2JOeGpOMlc0eDE5QUpUZlE4VXVJT2RrYnFQTVJtdzNsYVpnVV9OdE1YUm9P?oc=5",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazJHSkxZTXFJM1ZYQlhnb3FDZFlGeUQ4WG4wVWo3dF9uZ0tsYlhzWjY5MEZ5TmVRNVpIa2NSaVRScldFeTB4RG5GaU9hWFU0cHNXeXBKZERlMy1XMWwxdjhxMDRGYV8wSERJZ1JHdTJyUHJNcHFRTVVKekVRY2lSYVIzUENtTnlqME5TeEFwT0QwM2pLWHRLN0xzSURNeVlwenFSbUhLZTd5Vm1KQlZ2dTUxR3M1dm93Q2c2UUZTcGNWS0tTU2Iw?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3E5Q1hCWXdyY2ZlQW5CQjRkdmR4VDlxSHI0RFFQUVlKOUxwLXBZS0dHZHhfUENkTV9fTVpET3FjYnh4YllUSTFRbjctT2NiVWJtVFJWcG5Xb1ozZ1VPSU9sekgxMG1WNHMtNzhEWDFmTjlhYXJuLUxBWWRKTk9FVXp1b0p2QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUp5SDhvRXAxenF6cmZDTTllVUcxQlF4akNKZVh0WF9ieXc5YVRiRTYzN25rRkZONE9OY3RkamVJRTBJdjVPcjJHbWlHbkxUNmxiYmttZ2l0ME1LTEt4YVktZW54QnJ0MV9mbTNmdjhKVTUwMExTQzZabC1LZlFkM1dXMzZ0bFJJbTBGc3hjRnE2bzY0TWxDVlNnS29FcXhneDFVSkJydW4?oc=5",
         "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3U2UzJuSEk3aFhaZV9uUFpnaTBPb2dvZE42ZVFlQnQxRW1PTkhDNEg2bzJNWlU3NHpoMUhIV1FnVFZTUWZDdUp4VDJOaWp0ZDhJYmJ4MGtQQ1BHVTllU1pjVmoxdTJzY0IyeGt3UjJNVEpIb29Ub3k3ODZ5MVBoYlJaaFpjRjJ6M3p1eFllWXQ0czdNemhWdG1mZGxMWEx5?oc=5",
         "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeUk4dGQ1RjNSUEFGU0NabktySmVCTkNvdkFfbVFIbkthcS1Gc3NISUZ2dWxhUHA1UlNlblNFc09VSVk1ZzZ4djkwSnJJWVlMSmtQWTk5VG5HSVNzSHZTd3hiT0dKNHNuR05ETi1UczRlUWtaejFzOTZGc2pyTXdXeGRyU1BDM2tURV9iVHVBWFFPUVNkT2w4TWxHeGxwTDhyZ2hpY1NmX2dlSXdicFlwUGpEZw?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2k1SXo4OFhDTVJpN196OWF1LTFNX0tBTl9QRWhlWnRnSnZuRUxOb0pobXJCbjZuVWlCUzVKeW94Yk9Ib1hYaFJWS011QlBpUmgzU1FOU2ZKSTN0enlzb2xPYV8yLUtCWnAyczRoOUF6dWhucjB4eVVmOEpzVVB4bDJuSUJUZmtYM3NERnUtUDAtV0R0b0JwU01lQXJKdmVxZDliZUdZTl9IYlRROWVsVkUwX3R0QQ?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX2gwd2lYaUdCY1ZHUlZEeTBKcWFyc1hMd3RVajJ4VWZYdGRmZjE4a1BDZmNhLVJLRTJsbTZQRk9JY2VsdklDR0xfM0o0UnZhRTVBZVkwQzljZVhxWldfQUREeVluaWVZNDZ0Q2RLOU1SN0pNa2RvSXV3QTFBdFNsdUZJRTR2ZkczQjQ0RUd6QURDZmc?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWRIYTdVUzZWSWkyc0FfZUNRbmdHWGk4c3pPeE9mcElqTFRTbWs1eTBtTGZpMWhXZkg1ZWNUSldzN2ZTUjNmeW9HOFlZUnF1MDdUcjBZU1dTUWs5U3BDdFRTTjZXUGVaWHBvblY3WmVmQTlFeWdkYkNyUk54UENDdC1Yd3JQdw?oc=5",
         "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSTRnSTV6ZS1fYUc5YWhNTXVvZGdxRENaR08zYzRGcHJjc1BaaFBuMlI2QjlXSG5fRmRraW5CbWVhdXZ2ZUNpLXl2OE5ZSXVNaFo2dEV4RHpld0h6MWdvX0V4ekFNUTd0QUhrR0VqODBhUUVDa1kxRlc0MlNVNElKQlhfUlZGcm9YeEk1NVIwWjNOTWpzMVVHTlJPLVlFOUEya1F2TmlzOTJEcXpkeVYtUmVTZmJ0a2pxbGQ3ZnMtTzNTWGFYclVwVNIBzgFBVV95cUxNTDhRU2pZM091TFA2a3VhUG9zSHBERFoxcGVuLTl2MkxUOTFNRmJ1aUcxQWw2cjE5S1dGNnhoQV9DZzM5SkZQVUJkUnNsQmV4MWVUMGwtN1VJV1Q4N1FCOTVFT1ZTeGlkSFJlM0xrRWl3LTZLR01yeUdoVWdJTnRkaHRBQ2dyNXZhOWNqVlNyOGxFTjBvRTYzbVV5el9XWi05Mm1GaENmVFBkOVhOb2laYnk1SXNPbDQwcjRuOVV5TUx3QTY2MGZBSDJFbTVldw?oc=5"
       ]
     }
