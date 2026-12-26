@@ -1,4 +1,23 @@
 {
-  "at": 1798233325337,
-  "held": []
+  "at": 1798248584810,
+  "held": [
+    {
+      "section": "politics",
+      "outlets": [
+        "Fox News",
+        "New York Post"
+      ],
+      "lines": [
+        "right"
+      ],
+      "titles": [
+        "Trump spends Christmas weighing military options against Cuba",
+        "Trump weighs killing or capturing Cuba’s leaders as US officials draw up military options: report"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43Z0xybTBFOHdRd05jRVJWQ3duZDl6QjZfZ1ZKZXo1bWxYMjNNOEpOQmNrZFh0MGtVZEJUUHVLMlNqRTF5MWNoU0U2Sk9pbXhreVdrdjJR?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUzFsYTlrVHB5SlV5TEU0c0hrX0s2bURUYXZSOTB3TGp6bk4teU8tUHBacWo1TFNUcDN3SHhrb05OQ1c5MjV1eVJqTHBOdi10OWlJY2s2ZnNSZWZRVUNpdDUzNWlmdWItaVRIeUkwS3ZrV0hjRjRTTkxrMjUwMjBvZUxlQkpNYjF3eEZUZ3daU3F6bzZKZnFrV2lTSkduSGdrVVdaWVZCajcxX1VHNEJkZk0yek1zTFJPbnNRNXlsZUZrYmtCMVlkRlI5ODEybTQ?oc=5"
+      ]
+    }
+  ]
 }
