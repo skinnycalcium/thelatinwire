@@ -1,22 +1,43 @@
 {
-  "at": 1798271145320,
+  "at": 1798296255530,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "New York Post",
-        "Fox News"
+        "Washington Examiner",
+        "Fox News",
+        "New York Post"
       ],
       "lines": [
         "right"
       ],
       "titles": [
-        "Cuba braces for possible US military strike with air-raid drills, school exercises",
-        "Cuba braces for possible US military strike with air-raid drills, school exercises"
+        "Cubans spot US Navy warship off coast over Christmas",
+        "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+        "US warship spotted off Cuba over Christmas amid potential military strike"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMVVhRGY4d2ZhUi05eS1mUnIyMTdEMWhXZEpEdEtUakhQcEl6RVd4N09UXy1hUE16R0wzekc5aW0zTEdTVU9aMC1ROUcyUHQzWUpqaDF6aElfOGVNRy0zUDl5VG5tZHcxTkdtcmFHUWtIUkZjMTBlbkdSRUtzUTZxeklWQS1PU0k3MnlQM2pPWHBFckwzNWNyamtUNWFGR2ZjMDJ6cDA3ZVE2ZHprVE5uYjZNekVQVWpXRm5PdW9pbDM?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDdrSXMwc0NVbURhV2JpUnFBN2dEWnl0S2w5V3p4T0RCT2JER3luMlVJRkdlRGJMNzZMNlZ1Vk5WaXpCdlJxb2U2bHlpNUQ3a3pFbi1hMmZRdkJJbWE5cFNRVzFKcGZ0bm9Eb25yNGFwN2wtTmoxQnlvcGVGMm8zTG0xZ0hiNzUyaTBwWllJWnFQYklPVjlHU0JkWnJiQ0RBT1JXUNIBqgFBVV95cUxQUFB2a0M1QkRiQkh2dUxPVmJfTGkxMnJmV2lJLVR0dmZub21JQ0RXVlFPck9pYUhPUXhsdndIbGpsSll5V0hoR2dnbkpfazN4dGRCdlI4Smt2TW4yUHVNT29kaUdzejBZbEgzNkJLOEcyeEowWGxCX1FLTTVTU2Vhd29KTms5cVZ4QnBJZXYtS1d5dVFuMDhLbUhqd3F4X294OTNndUN4MzRSQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ3o1d0JuLVRUdVBrRFdIRE1DY2RHMlBQRnZvcFp4TGZIWnpfbzNXZ3VnanY5eVhvQXFveE5iTlhNb2oya1paWElVelZDUGw0NHE0dEVhTXVqMngzWVQ0SVQwRi1OaWxFX204ellJd05HOHJCZU1JSFBCamRNS0NzaDJmUVpOd2UzSEZLV2h0ZENSSDhrUi1hZ2FPaGdEOWxoZHF5Y0pLYTB0UktUcmc?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSENzdWc0T2Q3WV9Zb19pcEdVX2tCd1c3d0VtMkZDMGNoMmlSRUlIMTA5ODVxSkFpem1oWkJwbVNlY18wSXRfTTJYbUg2ZFZlTFFtYzlUcW16LUN1VDBkWmtBd2RxcmE0eVVhOVI3bG5mVnVQSWtoX2NIN0NZVzYxdTRsQ25ka1VhOXZCVkRlVmNHOG50czZxWdIBngFBVV95cUxQcmVPaHQ0ejl6X21rYjNldjBYN2NrNS1FSE5hRzZXVXplVlUzODBlUHBVYngxTHFfRUJ2ZXh0YXNuNU1lSFFGMFcwaElxOEpiVWZmMUg2VmJWV3U0OG8wVm5KcVVhNncwTEh1VTUxaGtrRWVsU0RKdFR0OHRUcXA3YzVIRVZLemhnV2Jkbm05U0xVVzdheTBqam5mU3c1dw?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0RsZzA2TmxyV0lsT1UtbzdvSm8wb1plYU9Jc3VNVTE1WmpmdS1BXzlwWklLMEJJeGc0QW5qS054dWxLNFhsTVpfNXlwaE5reHNZQ1Y1NmFqU0ZMNWxJQ0xleHNiQTVCemNZUk96M1VkLTRObmF3UnBtTmVqbEJsLTdvbzhtMkYza1ZsckVuQXo5OXBtQW1yZEpjMjRIaTJWT29UZlhvbGstOUFzSkc2R2g4LWtXUQ?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "LawBeat",
+        "East Valley Tribune"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Pending Appeal Against Acquittal No Ground To Withhold Gratuity: Supreme Court",
+        "State Supreme Court under fire in appeal"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGJ3b0xtVFRxY3E1a2RsMWhIcl9HYTZxeFYyNHcya2twYXl5cVhlcUJ5Zm8wYnp6ODZMWlZkYVNLZXozMjl5My1NQl9tSXZVVEd5TVlpYUszbEJEbkpqV0RwQmlnYm1fWjhOaWxVeElnMVBtekdrM3hZZzFMbkkzUHZpZ1dQNmZMMV9lTEhUUlkzR0JGUnRGa0I0Y0RRNk5YbGF0N3VOU0RrV09GMEdhbU9rTXpBc3pvT1FSMUlEU2F5bEkyM2840gHMAUFVX3lxTE5yeVlBeGpWTmp6am1VSU1nM2hRZFlUeFZqLS1JQjlIWEtvQ29UbnA3ZXpXSXlEb2RyTUcwdURKamJISWZMSE5IWVlqay1pNmw4VDZfM3k5RXNPa0F5R0NBNS03bG9RVnZmbWRnUGc4ZzFneTFScmtYRnZ4bUxjVXRQQ2JiR3RGTnBEdlBNdjBlWG84VFNVcFlvSV9WSmlWbjJGRXAzS2lTNUt4cExOUGlKb19nN3lhV1ZSOVlIZHJUbGNiX0lZcWF1cXZ5SQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWlVzbE9JM0R6UF9nRzluVnVqZVE1UGpvdmE5SHExVXdsZjNGTGQ0NWtJbEJZRE1JdXdyRHNsRHBFSGdqLWN6QVdlQndJOW1TTEU5aGlld2pWOEhOSVNGS3psUThKUUN2b3g4QmRyYnRJdVJvcFFjT2x4cDB6WGtPQ2Fsd1VtVVFvUDh6SnZxSUtDN0RuYlpSelJCN2VQQktycDI1MTU5c3VTYlJiMkdTN1QzZTNqYWxBQmRKQmxMYWpSUQ?oc=5"
       ]
     }
   ]
