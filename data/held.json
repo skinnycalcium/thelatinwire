@@ -1,25 +1,28 @@
 {
-  "at": 1798388930127,
+  "at": 1798404990694,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "Greensboro News and Record",
-        "Hickory Daily Record",
-        "The Asheville Citizen Times"
+        "CASRAI",
+        "The Hill",
+        "Anadolu Ajansı",
+        "Axios"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Congress passes bill to simplify disaster aid after Helene",
-        "Congress passes bill to simplify disaster aid after Helene",
-        "Congress passes bill to simplify disaster aid after Helene"
+        "White House reportedly says AI chip bill makes Taiwan attack ‘inevitable’ as 1 January deadline nears",
+        "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+        "Chip bill makes Chinese attack on Taiwan 'inevitable,' White House tells Republicans: Report",
+        "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\""
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkx0MGhZOWdGS0NTQTFtYldRVy1qR015cnRiSkNGNFlwN01kZFk3amItQUZ0Q21RZFFXMkZ2Tk1SSGpPeVJVcGZITUhPR2xfSFhvQ2hrZlJpdGM2bS1xdDVCNmdMQWVNUVozcXF6Q1BBaUNNOHlTM19hTmN3VmNQRW02S0N2aFM3T2V2TlZQMGdNZjRsaDd0c2J3RE1MZWhWOHUzT2VNLXRLdEU?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUpEU3dUSEFyY2todS0zMTNZdjdkblZ6V3BwejItcUtXZVRMTU13LVotc1NVQzIwVGtpS25TOUI0aW1BT0dYOENaWFF6ejQ5eWNkWjdLTkMybUtXX29GSWs5WktIYnVwdTl1WkVHWE40VTZJRjVGWHU1d1VOdlNuNXFGOHFPTDJUS2ZzaXpUbFRsUGxVU3k5Mkh2V2dZNHJTNl9kczFDZlFXSHF2RTlv?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXduVW5NZU1QZ1o3ZklJRnVFNDczLXE2VUhRTS14cVgyVnJzNjRWckItR0NjYTl5V3REcVBfX1BOMzEyZmlyelNFNVJ5M1JTREFEWWtkQjItamN2NlFQRlNvU3YxZTNDT0ZjOUE1SWpfeHpoV1prLWFKSzFfRHV6c0ZsUG9KaklfNTZPZmNyTkkwUDNmUUVaNlYxZlpzckZ1azI3NlFfeDQ2VnZtTHFNUm1PV2JVQkdEOEh6dXp3RGVFamVXUGU0eTRsaDVKQTg?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlFoYm9DdVdiWlRXX1BPbWlMbGh5akJKZVp1LXBWeUlpelZRd2h4OEpmRXZTLXJCSURDWWd1ckg5WlZncDdXU0gwZHhDUkVIYmxGZVZETWxubTZTTk40M3pRZ2FkRTltUVBiNFpzbGs4M3VsODB1N0F3X3BCZWd3bmlXRlFIQThETkRZLWh4dXQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxONFBfdlgzTHA2dmJ2MGE4bTVNUEFibXA5SXFNZG5iVzFaMVBPQUNJalJfS0YyRDhfb2ZsZVMzSm1RLUxYLTloNUZjckctTnhNaDZmOXRaOFlNSi1hek1GQlIwMzNzUFl6cjdJN0R5amtSOG5pcllBUnhWNGZXdE8tbzN4S0l0WGRPMmFSNER4bElkd9IBlwFBVV95cUxQeC1CU19TeEZnUmI1dENLZS1ZSlE1MEo3UU51aDRMdUR3VlRPUC04c1gzOUMwMFlodXZQajc2ald0MXlYX3d3c1loYzlKLUd0UUFPdkREdE9kejBvN0FqcWxLVW5qaVhuRHE2UkhGVkV3YVZaeElJSkYtemJ6bVNvd2x5WXQza3paUzhUbkNwMERxMnBFMHVz?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS0hyWElSOHU1ejhmU1pWYjBoWXNSWTNKcThVR0JjeWpReGtFRFJ4R3AyNDBJM01TdWNoYTkwNGJ6Ym1rcFJoVWZjYk01UndLX1QtTldoVEJfbkJRMWN1bTZ1NWlId2NyZGNYOHVaaUhEUzhFUElhSGlVMUgzREwzeWtqRE1YV1hYZmZPUnM5Nk1RWnA1aFFyNGdlb0ZIeUk3dTdUZWE1cmNLVm0yb2RkaGNpVmE5dTZBZmxoWXNEd0N5azBhYkkwOTI3bEFlVkE?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5"
       ]
     }
   ]
