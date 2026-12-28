@@ -1,13 +1,33 @@
 {
-  "at": 1798404990694,
+  "at": 1798418823895,
   "held": [
+    {
+      "section": "politics",
+      "outlets": [
+        "WSJ",
+        "Axios",
+        "The Rundown AI"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+        "Exclusive: Trump warns chip bill could lead to World War III",
+        "Congress passes Chinese car bill that could shield Detroit for 15 years"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0t4UUdLQ3VzUk5IbXZSSjRuaFNkeHJidWlXYUNGV2pxZjRNWnZnZmFDUXVNZEp4YzE2d090R29XMjlxVlZHTmtVbFhadFE3d3RJdi00NS10QWd4RHp1SHRUcDZOSnFQYk82MjRnS3IxVDJjOGNUUzVtWjU5WTZ1YXI4Qjh3c2tkbUpEMEx3?oc=5"
+      ]
+    },
     {
       "section": "politics",
       "outlets": [
         "CASRAI",
         "The Hill",
-        "Anadolu Ajansı",
-        "Axios"
+        "Anadolu Ajansı"
       ],
       "lines": [
         "center"
@@ -15,14 +35,12 @@
       "titles": [
         "White House reportedly says AI chip bill makes Taiwan attack ‘inevitable’ as 1 January deadline nears",
         "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
-        "Chip bill makes Chinese attack on Taiwan 'inevitable,' White House tells Republicans: Report",
-        "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\""
+        "Chip bill makes Chinese attack on Taiwan 'inevitable,' White House tells Republicans: Report"
       ],
       "links": [
         "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlFoYm9DdVdiWlRXX1BPbWlMbGh5akJKZVp1LXBWeUlpelZRd2h4OEpmRXZTLXJCSURDWWd1ckg5WlZncDdXU0gwZHhDUkVIYmxGZVZETWxubTZTTk40M3pRZ2FkRTltUVBiNFpzbGs4M3VsODB1N0F3X3BCZWd3bmlXRlFIQThETkRZLWh4dXQ?oc=5",
         "https://news.google.com/rss/articles/CBMikgFBVV95cUxONFBfdlgzTHA2dmJ2MGE4bTVNUEFibXA5SXFNZG5iVzFaMVBPQUNJalJfS0YyRDhfb2ZsZVMzSm1RLUxYLTloNUZjckctTnhNaDZmOXRaOFlNSi1hek1GQlIwMzNzUFl6cjdJN0R5amtSOG5pcllBUnhWNGZXdE8tbzN4S0l0WGRPMmFSNER4bElkd9IBlwFBVV95cUxQeC1CU19TeEZnUmI1dENLZS1ZSlE1MEo3UU51aDRMdUR3VlRPUC04c1gzOUMwMFlodXZQajc2ald0MXlYX3d3c1loYzlKLUd0UUFPdkREdE9kejBvN0FqcWxLVW5qaVhuRHE2UkhGVkV3YVZaeElJSkYtemJ6bVNvd2x5WXQza3paUzhUbkNwMERxMnBFMHVz?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS0hyWElSOHU1ejhmU1pWYjBoWXNSWTNKcThVR0JjeWpReGtFRFJ4R3AyNDBJM01TdWNoYTkwNGJ6Ym1rcFJoVWZjYk01UndLX1QtTldoVEJfbkJRMWN1bTZ1NWlId2NyZGNYOHVaaUhEUzhFUElhSGlVMUgzREwzeWtqRE1YV1hYZmZPUnM5Nk1RWnA1aFFyNGdlb0ZIeUk3dTdUZWE1cmNLVm0yb2RkaGNpVmE5dTZBZmxoWXNEd0N5azBhYkkwOTI3bEFlVkE?oc=5",
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5"
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS0hyWElSOHU1ejhmU1pWYjBoWXNSWTNKcThVR0JjeWpReGtFRFJ4R3AyNDBJM01TdWNoYTkwNGJ6Ym1rcFJoVWZjYk01UndLX1QtTldoVEJfbkJRMWN1bTZ1NWlId2NyZGNYOHVaaUhEUzhFUElhSGlVMUgzREwzeWtqRE1YV1hYZmZPUnM5Nk1RWnA1aFFyNGdlb0ZIeUk3dTdUZWE1cmNLVm0yb2RkaGNpVmE5dTZBZmxoWXNEd0N5azBhYkkwOTI3bEFlVkE?oc=5"
       ]
     }
   ]
