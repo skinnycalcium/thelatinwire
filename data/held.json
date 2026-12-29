@@ -1,55 +1,46 @@
 {
-  "at": 1798537080967,
+  "at": 1798565608126,
   "held": [
     {
       "section": "politics",
       "outlets": [
-        "The San Joaquin Valley Sun",
-        "Law Commentary",
-        "SCOTUSblog",
-        "qz.com",
-        "Hoodline"
+        "Politico",
+        "Unite.AI",
+        "Democrats, Energy and Commerce Committee | (.gov)"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Trump takes $4 billion homelessness funding fight to Supreme Court",
-        "Trump Asks Supreme Court to Allow $1.3 Billion Shift in Homelessness Funding",
-        "Trump administration asks Supreme Court to intervene in homelessness funding dispute",
-        "Supreme Court asked to allow Trump homelessness grant changes",
-        "Trump Administration Asks Supreme Court To Unlock $1.3B Homelessness Grant Overhaul"
+        "House Dems summon AI CEOs for hearing",
+        "Pallone Schedules House Hearing with Five Frontier AI CEOs",
+        "Pallone Announces February 9 Hearing with AI CEOs |"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUxVZXlfSnVJeW9hU0RCSzBNSjM5X2pyWGtrRUE5dk9PUmw0NGFrRW5YMnQ4SnViMVllUHZnWmhWTXFsQ3ZzcjdsbnMzdnN6ZXNHRURDeXE3M2FWeUNNcFdVODVOdnRuRmtMa0JJU3ZVZEw5eEYzNi15VGpqQWJOVVVwYXllUkhyZU9GVW9sZlViYmM?oc=5",
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQTZCaFdKZ18xZ1d2Smo4WEN5WUk2N1NHdkUwOFo2Q2hZVVAwM2hEV19zWHpfMUJ2cy03ME1kUTdRdXkwaVZDYUdzNDZOclBYaU00TjZyeHczRExsZmNMaUxMWVlZeUZPcFllNUU4VnpNZ2pkazcyN3hkLVptM0RvU1ZsQ1hza2FGRnc?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdDF6eGJrMWt3Rmp2cVZDNm5HelhDRUxQaU9STU40c0dLSHBBdUR5OXd0OWswYXdxaXI5LWRVRXJTNEcwaE9IVnp0WHdCVXZiY05YNXdLd0oxamNvdU8wM0JjcXJzck9lVllSQzlYRlVXM2JaNGwwano0bTNDWTAxUjVwUVhBYjFCZ1BSSWx5WTVteGNyd214OW0zQmdBMUFQVnhMNDQwazNuTWZYTk5LWEw0Ni02TFRXQ0pYYQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOUh3bnMxRTR4UWhoM1JSMTlfU2o5NTVXZDBGamxLUWh5S0NkRTEyaGpUTjI0dkZQOHd3Unh4UGoyRkpHRFo5NmdXbkRFRE1EVndnLXBpTU1MbFZjMHJHUzB1NzF5azdnZldEY2xHNmxIMFhIYlpnZHk2Y2ZQdXY5MjgtVFNXdmxBVWduWE9qR0l5UTBvRUxMWjNlSVlxYThYTEJBalJFajBmeDBydmlBdEFLeDI5Q3RGN1EtNmJyT3FuOHA1anJRUTJ4MUZGVnAxUXQ5cllvbzl2eFBpQ1ZN?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS0c4NERocF9GT2lZWVBNQmlhZE5ZaVY5TDVzUmtUVGk2T214WjcxUTZBVDBTYVljb2hBRHg2R1VBSlNYUVNlWER1WTRubTBJeGcyREZBLWs4a3BCN21vbjZRWWZSMExkdjRzMHM4ckRPbTFlVnI1WjdpUGNSUnkyNDhhQnlKazZod3BvZGtQc1ZxTHJ2RnA0WVdwRHdfeE1xSDRUbVNrb2xLT09mdWx4ZHNn?oc=5"
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGlSRDQ5X2Nxd2JiY2NrZkxpQzRWOVhiNEx3UThPR3hqR3VUV1FyVjZxSEZoZ1hhSEhJU0hJc1RaNmhRT3dOVU1jMzg4WjlSa0lTdFJ3UXI5dW9aWFJtNlFvWklFTjBXN1RNT2ZIQl9JMlIxVlZIclp1OTcxZ293cWRWaUpYb3FU?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQamdRRl9TNTN5Q2k4Tm9SN0NUdHRRRk5KcmVXV05KNkJ2Sm1NeTlXQ3FuSEhmcjNKVjZoWVBCRU5NalVhdEIwRUhYR1BzRERvSUYtWUhBdm9JTXZEMk1UbmJHX2lNZ0lsOEpwUjY1NE1GWDdvSzl5MjNTUGx1RThEYm9xOHRoSlU?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWFJVWY5OGxNUGdDcU5lbWFOVHFTUUJYTktXY0J6emtOS0FSRDJ0aEZyNnpzb2ZfTDFKUy12Z2RDOWUtbVZtbjhzTnJNcGJXdlhuV05BT3doMkg4V3NjenJ1cXVocnZTTGd3UXR4NEh4X3NyeHVKd184UTZwRURiX0k3dVRVS0M3eDJkMWpPU2xneTJTUFVkN0FkU1FGbzRvM3NST2xuYTlveE0z?oc=5"
       ]
     },
     {
       "section": "politics",
       "outlets": [
-        "سانا",
-        "France 24",
-        "联合早报",
-        "BorderReport"
+        "USA Today",
+        "NewsNation",
+        "سانا"
       ],
       "lines": [
         "center"
       ],
       "titles": [
-        "Mexico’s Sheinbaum condemns US strikes on Cuba",
-        "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
-        "Brazil, Canada and Mexico urge US not to strike Cuba again",
-        "Trump raises prospect of land operations in Mexico as Sheinbaum condemns US strikes on Cuba"
+        "Mexico's Sheinbaum backs Cuba, urges UN action after US strikes",
+        "Trump raises prospect of land operations in Mexico as Sheinbaum condemns US strikes on Cuba",
+        "Mexico’s Sheinbaum condemns US strikes on Cuba"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xUGk5Y1laZk54MWRHb05od09MM0ZaekN6QWxHMVpOYXFwdjF0RWZKNWlDUVZBOTN0ck54b1l3YjFENWp5NlNRc0lwZFZleHd1NmJr?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0lGV2ZGZHN2MnJaMXl6YzNUVWJaSkZ5MWVJR1VKYXVpWGltN0haVG9ZcHB2ZENTUUhnNWJJaEExWTFVTjl3djVIVTVVcGcyRnZEdmlFM3NMUW05V3JTSFM3VEJGVmxOWFU0ZDRSTmhlcTY5QlZqTG5CV3hkWnFMRGJUUGctbHJKa285dVlSdXFqaEV0RERfQ0Q1ZURIcXZuM2NmYU5yZm90Qk5PQUJn?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0xPYlM3dFN5U3RGMEI1cDhKSnRpLWh1c1FXeXphTWZIZ0ZqR0xTZ0ZveHNQTERMa2s0eEFzVUJWNmF4azM2ZGZ6aHAwMEtXczdDMk9KZ1liU205aktfcjZyTkREdG03T2hKaFJyWjJGZXJsQ1JsWjZ2cmNhRkFMNkxnZ0hjNjFmVmxNWUo0cU9XSkMzMGdteEZn?oc=5",
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTEFzM3B3dzB0bC1ZTFQzY2ZVeUNwSVY5VmVOMXNYeEtDRmRVVXE5ejFKNDZaZnRlTWFRS2lWdmxZM1h2eU4tSTFrMUtlNE1NU01FN2FQd0lhQzl1Z01ZckRjT3JfX3VMTDRxRTNZTjZMak4ycjFmV1Zvd0N3VkoyeWZWUVg3Ynh3MmFPQkVCY1ZhRlRuTDlvTWowS1kxODNOZ2lmbkpWZjhlOG1icmtlZVRWaVRuYnpGN2ZDdmNCX1cxQ3Y5MmI0RjRRTm9fdlEtdEtMNS1SOHBNdEpYMDM0dXN0b3N5alRp0gHuAUFVX3lxTE05aWo3bHJHNDZXSVNORTRNd0syNXp6SEpBYUl3blNHRU9lUFdTTkxnU1NFQXBvOUVaaWRENVdaOHZfbGRCZGRqdWRvZmJRTWNFZDlXMy1LdVV1OUZrTktaeVJXVzhycjVySUdJY0lYTHUwaERsNXBZdGo0UFFXV21kdFBrQ1lZZVR2SnkyVEdvdVFSbHQ3d0N4NjZGQzlmbmZQY1UtM29wWWxpWkJuT1k4Q2hOdGlDUmdBX1ZITnZFUVl3a2ZQQTk1Y3Nnc0JVOFBrd2lMU2xpWWxkaVNrblN2SnJaVldEbzMzQnNwNGc?oc=5"
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON1cyaU9HUjlyM0d3TTRzSXRVRzlEblN4dGQxVndaQnlWbXFzejdvZW5idWdlNGpFWUpvSE5YNGktaGxtbHc3SHIxWERVMklLUWlGMFBvOC1Xcmx5SnNUc09DRWZoVTYzVUltVUJyTkZoUmR1LXJaRmZUS2toeWp1SFVZa25DYVRLU2pRSHk2bm8wZkFzYjczVUczTFNQS0ZTZjloS3ZzWndKeGIzb3I4SDJNSURFMVJua0VMYkV4QVZ4TnIwa2M0M0dkVWZmQzE2aTkycU1qYjNzRGQ5YWEtM1ZR?oc=5",
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWUdFbVVlb0dRT2ktcjlCWDFTT2M5Nk1VcjhseDFicUtDT210dlg3X09LSVd2SzRFbUplajFHRnYyUFZKQWNSbW1GckJucWdFMl9tN3EtSXRiOUZ3WTExdVozU3Z2cHkxQnI5WjJPQnNLSDhvYlFxQWtBQWVoZWVpZE93ZkM3alJIVjVkejBlSzhCU01EUjZoNENQNVc4Y2ZyRExqOVJfVU9OcXNvYlhmeEl5RktRQXNoTXpacmJLUURmalhxZ01pM1pBQmdzelRTZFBIUnBnbDJxanhtTC1GSUxrZm1aOWRDQkZ3THBTVdIB9AFBVV95cUxOMlhRbjU2SlFldjlUQjJiczI5b1pHelZseEd4XzNkaWZhb1p4M2FnQXlRbFFfUi0yR2pyNnZTU1JQR29nUTVINVkzb1gtd29fSzVQN1Y5Z0ZZZldaaWFxcllmd1VYcW5ia1hhdGNHS1dFTlRxUlY1cDVqVWFlSDBvbE9hbk9FYnN1Skw5d0o5RjlDV2UyNVRxZng5VnhLS3ZuM2lHQ1VLM1NoQURpQ0VEemE1eHN1ekUtN09BRUFyNE5iclJRb2pGaEI2QWxjeS1HT3dZWUU2WHU0NEFBbkM3NjR4WUtSRmZCOE9zUjdxTXdHdml0?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xUGk5Y1laZk54MWRHb05od09MM0ZaekN6QWxHMVpOYXFwdjF0RWZKNWlDUVZBOTN0ck54b1l3YjFENWp5NlNRc0lwZFZleHd1NmJr?oc=5"
       ]
     }
   ]
