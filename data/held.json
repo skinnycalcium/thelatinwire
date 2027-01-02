@@ -1,4 +1,56 @@
 {
-  "at": 1798859361205,
-  "held": []
+  "at": 1798885493715,
+  "held": [
+    {
+      "section": "politics",
+      "outlets": [
+        "SiliconIndia",
+        "Outlook India",
+        "News18",
+        "India Today",
+        "News India Times",
+        "Rediff MoneyWiz"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Trump Highlights India Trade Deal Among US Achievements in 2026",
+        "Trump Lists India-US Trade Deal Among Achievements in 2026",
+        "Trump Hails India Trade Deal As 2026 Achievement, Says US 'Stronger, Safer, Wealthier'",
+        "Trump names India-US trade deal among major achievements of 2026",
+        "Trump says \"America is stronger, safer, wealthier\" in New Year message; highlights India-US trade deal",
+        "Trump Lists India-US Trade Deal Among 2026 Achievements"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGRkN09GVkNzQXBRdF9nU3pwMnprODQ5QXM4cWdGZXhESjRpQjM2ZVJoY0tIcnhaTG1hTGtfRGdyelFPREpSa3hid19sNzZjUE5lSms2WmphdWpxOEg4SXR4TnktYXBoR1FTeGxDWVBmU09LSFBzRnFHdVpPTnJYc3B3OGFzX0JRRzBOT1laYUhCa2dPZW5NVTR4dkVOMFZTbG1zN1hvVHVqY3ZPZjV3ZUU5T2x3MTRzaGZ2V3hHdVVYU0VlMGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFhLSTJ1NFV3amN0dDZFX1BhX243MUQyUmE5NW5fWTg2eXRuay1JWUV1WHFwdEtIMktRTFk0NS05bi1LZVVoa0JidDEzQnhOV2pKRmJQZERrU09wVjFFNHdlMzFTeXItOG9VY2YtcWQtVFl5ZldwNUNOLUloTWhWdDVTUjd5dGdYNHJHblRWQTFyMHo5SnlEQUU2TDRFZWx2LXM40gGwAUFVX3lxTE56ZnQ4X2REQUZmQi1PQ0tnWGZpWlhtMlVPOW5wLTVkODAzMnhxcHR6UThQaExDUkdtMGdqX3RTcjM4LTNLdEhXQk4xU2VwX3hJMWU3ekY2RTNFNmdlRl93RDVGckhnOFVDc0tFU1ZxNzZlWkhERXRWdFhGMVBpdE5GY3VWdDBYUU9jbTl4aENtOEZxUUo2d1BlQmJNZXYtcUFybUdpbUlPMHN5dDRLbGFV?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNVBkb28wUW1uYU53MnlqSEE1VzM3NWp2MDhPNGtPUnVrV0RETzBCaktLNUNjTE9xeTNWR2lmS1BPRXhIOUFtTHVTdFRKV1NJYVJULWExdzV1d0JXQzBzMzhaS2lHbjZfeW9IQXZ2MUxJZ0FrVjF3ZTJ0NVc4UzZCM3JkcXNvUThqcFpqYm51NGVxOUY4UERUVkRzQmJSSTh6bFI5UG1XUkEybjAyai0zZy1zem5oekc2N1dUeHFCRjZfLTBWa1FCNEFn0gHPAUFVX3lxTFBVVnpQVDAzeDFuUUtRWktqUklHMWFNaUJOME5iYWVaTU1hbHZPWTJZMnNvU0JTN20xWktyQmFtVHM1WDhkVXNNNWpOZ1RFcUdtMUJKUV9fNWpKZVRXeGl5SnVYZm5kSm9Wbi1JR1R4eUhzM1VCYlNPRzE4RFB4Qk5NTFhEekJmbVYydWcxc3pVOWowaEJ0UVRaUnZ4bGN3MGN3ZGZmWXVXVEthSEFzU3J4UXNKYnZMYW91ZU5odm1Jd1pxM2F1OWRGMldjekR4aw?oc=5",
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTFM5UXRRVWhPblZNSXZrZi0xZHdjcnFaSXdFUm80OW0xOFlNdXZuTnQtV0dJR2hEV251VEVybGY5c1VqSFNOMGs0MUdKWnNuTzQ0OGNxRkdNMmRYd0hVNExXbkpUU2U3eGlBeXBhMmQ2clk4OHA2bXB2c2dWYTY2Nzc1MjhtdW1EaXpYejFtamcza2FwVS1yeGJtX2dOR1NyTDY2ODNOdldQUGs5WFN5V1phakRES1dCRHFRcWQ1SDRucmlTcEhDNkpzcF9xUHRKMHJUUXlvRUlxQdIB3wFBVV95cUxQZXg4QXlWYWlIMmxHQ0MyLUk3RXc3bkphLWZLcXNqSXZBRG9ad3VxMTh4b2lTWWI0SDVmLV9DN0U2STdfbnRLZ2ZMVTZacXJscG1Hc1FQSXpyZjhwY2hwUkpGaEJQV3hIVS1BUUF3YTBQVGVKTkZuNXRMY1B5MzNLU252ZW9KczFPYUZ5Sl9tem9ncThlcmhaaFJ2NzBZQnpnUFRrT2JPeVBuZmZ6R0hxTjNzZXhlTl90UldFZkJKaU1leC1zd1lLdHdpLWlDMU5sblluSktkZWFRSUFRdG1V?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdTRmb2wyT3FqazhOLW51TV93enpyYkZIREZiWU5qbVd0eXZScUcyck9hQXFTTElyWVZ4bkJJTmJweFVNNU4tUnU2SUlrRkNCejlfbnYyTkJPcWhPdDUtZ0J6TkNlQmdxbENWT3MzWTFvazVUemc3dmNPSnozM1BFekxRTjNPSWczaXJoMmh0OHVUWVZhZkc0aEVYclVBdFJhZURtSkI1MFFBSU5YTXhFMXlSM3N2dVBWWWZucTBFTm8zcGM?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlFpLU56OEpzb3J5Z2lLa0lEWW1ZMldjZ1lpR0QtWUtUVmV3VFpKenpJaGJnZVJOWUt5U1hWdjBpRldIWF9GTk80dngyRHpJRW4yY3B5amEyaXF3ajlwUkNSM2ltalRSZ0lkYWV0eVNRLXJyZDJwbjQya0N6U1NsaXV4U200clRHU1g4cE5vMWpFQnZZcUhKV21lX2VpemdXWXFpa2lZcTU5LTTSAbABQVVfeXFMUEZhUFFZdlprXzBmVW1RWVRIV05sTzdEVXZYYmF5UmNiSWNYd1hkMy1PWXNhMGJabGxzOWRBdkJ1Y29FM3Q5MVJqMUJCQVdBcnhnRHNmalJlLW5FaS1FQXBja2ZsazI1ZEdJM3NFN3pYTDZ4R05FVWIxUy0xUzZfSjRxbUZOMkluZ3NfcXdaYmQtR1k1YXBiTVgwR290MDlTd3g0aGR5SWlVMnpjSElSQWQ?oc=5"
+      ]
+    },
+    {
+      "section": "politics",
+      "outlets": [
+        "Law Commentary",
+        "Axios",
+        "Nacionale"
+      ],
+      "lines": [
+        "center"
+      ],
+      "titles": [
+        "Can the New Congress Stop Trump’s Renewed War in Iran?",
+        "Trump threatens Iran obliteration as war reignites",
+        "Can Congress stop the new Iran strikes? Democrats take over Sunday, but Trump still holds the veto"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE81UjlxRFVQU0FEbHA3SFRJcjg4Wk0wckVfcmZBLXRkQk9vb2d5TXVDLUt1Z0h1Sk52Z09hby05VXBfMnBVMk8yVXVmY01ZcF8yZm05eXA1cENkUjA0Sm52MjJvWHRlaWlyRk1tX19TeW5YUFRJSElTS25yMA?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcVhES05HN3lHeFBfZWJoQ2UtbHlrS3pOaTI2Qmd3TXpCMVVBRGo0SkNJR3k0ejViY1Y3U2ZTbWxvWXAxbFFKZ21jb2xWd1VkbmlpdTB2cEo1cmNXUE9faHpLdno5SDN1ajdJ?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUV9EUEYwekNSU3UtTU5QcGZ4OFJTeDBnYmRTMGNPM0h5R0hIbDdSNm4ycnhEVVUwVHlmN0xMVmJpMmF2NUNvekVYYlRYbUhxcWh5TXIwQzktX0VZcUZsMDZDWF9wc3pZM2ZQcmt3SmhlU2M1SWNsYU1acjQ1RTBXZzdvMU5TZWpibkZxMmZGbGhySTJjQ0V3eEdkaWpQVW9LNS1LbnRiTFp5ZGhSS0ZKRnE5SVUzN3c?oc=5"
+      ]
+    }
+  ]
 }
